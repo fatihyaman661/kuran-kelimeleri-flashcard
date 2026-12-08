@@ -28,7 +28,7 @@ Kur'an'daki kelimeleri aralıklı tekrarla öğrenin: örnek ayetler, çevrimdı
 ### Tam açıklama (en fazla 4000 karakter)
 
 ```
-Kur'an Kelimeleri, Kur'an-ı Kerim'de geçen 4.858 kelimeyi aralıklı tekrar yöntemiyle öğrenmenizi sağlar. Kelimeler Kur'an'da kaç kez geçtiklerine göre sıralanır: en sık geçen 100 kelime metindeki kelime geçişlerinin yaklaşık %70'ini, ilk 1.000 kelime %93'ünü oluşturur. Böylece her gün birkaç dakikalık çalışmayla okuduğunuz ayetlerde tanıdığınız kelimeler hızla artar.
+Kur'an Kelimeleri, Kur'an-ı Kerim'de geçen yaklaşık 4.700 kelimeyi aralıklı tekrar yöntemiyle öğrenmenizi sağlar. Kelimeler Kur'an'da kaç kez geçtiklerine göre sıralanır: en sık geçen 100 kelime metindeki kelime geçişlerinin yaklaşık %70'ini, ilk 1.000 kelime %93'ünü oluşturur. Böylece her gün birkaç dakikalık çalışmayla okuduğunuz ayetlerde tanıdığınız kelimeler hızla artar.
 
 NASIL ÇALIŞIR
 • Kartın önünde Arapça kelime ve türü yer alır. Önce hatırlamaya çalışır, sonra kartı çevirirsiniz.
@@ -36,10 +36,13 @@ NASIL ÇALIŞIR
 • Tekrar, Zor, İyi ya da Kolay ile cevap verirsiniz. FSRS aralıklı tekrar algoritması her kelimeyi tam unutmak üzereyken yeniden karşınıza çıkarır.
 
 ÖZELLİKLER
-• 4.858 kelime, Kur'an'daki sıklık sırasıyla
+• Yaklaşık 4.700 kelime, Kur'an'daki sıklık sırasıyla
+• Seviye tespiti: daha önce Arapça çalıştıysanız kısa bir test, bildiğiniz kelimeleri yeni kelimeler arasından çıkarır
 • Örnek ayetler: kelime ayette işaretli, altında Elmalılı Hamdi Yazır'ın sadeleştirilmiş meali
 • el-Müfredât: Râğıb el-İsfahânî'nin Kur'an sözlüğünden kelimeyle ilgili bölüm ve Türkçe çevirisi
 • Çekim tabloları, kök ve Kur'an'da geçme sayıları
+• Istılahat: kart türlerini ve gramer terimlerini açıklayan aranabilir sözlük
+• Nasıl kullanılır: aralıklı tekrarı ve ekranları adım adım anlatan rehber
 • İlerleme: öğrenilen kelime yüzdesi, metin kapsamı, son 30 günün grafiği ve çalışma serisi
 • İstatistik: miladi ve hicrî aylarla çalışma takvimi, önümüzdeki 30 günün tekrar tahmini ve tahmini bitiş tarihi
 • Bildiğiniz kelimeleri askıya alma
@@ -90,6 +93,17 @@ görüntüler başlıklı 1080×1920 çerçevelere yerleştirildi.
 Senkron (Google ile giriş) yayına alınırsa veri güvenliği formu ve gizlilik politikası yeniden doldurulmalı.
 
 ## Sürüm notları
+
+### 1.1.0 (versionCode 7) — ilk üretim sürümü
+
+```
+İlk sürüm:
+• Kur'an'daki yaklaşık 4.700 kelime, sıklık sırasıyla ve FSRS aralıklı tekrarla
+• Örnek ayetler ve mealleri, el-Müfredât, çekim tabloları
+• Seviye tespiti, Nasıl kullanılır rehberi ve Istılahat
+• İlerleme ve istatistik ekranları, açık ve koyu tema
+• Çevrimdışı çalışır, hesap gerekmez
+```
 
 ### 1.1.0 (versionCode 3)
 
