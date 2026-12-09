@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.HorizontalDivider
@@ -74,7 +75,7 @@ fun WordBack(
 ) {
     Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         if (showHeader) {
-            Text(word.vocalized, style = ArabicStyles.Headword, color = PrimaryMint)
+            Headword(word.vocalized, details.audio)
             Text(word.category, style = MaterialTheme.typography.bodyMedium, color = OnSurfaceMuted, textAlign = TextAlign.Center)
         }
 
@@ -106,6 +107,16 @@ fun WordBack(
             SectionDivider()
             MufredatSection(it, mufredatExpanded)
         }
+    }
+}
+
+/** Harekeli kelime ve yanında telaffuz düğmesi; kelime ortada kalsın diye öbür yana eşit boşluk konur. */
+@Composable
+fun Headword(vocalized: String, audio: String?) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        if (audio != null) Spacer(Modifier.width(48.dp))
+        Text(vocalized, style = ArabicStyles.Headword, color = PrimaryMint)
+        PronounceButton(audio)
     }
 }
 

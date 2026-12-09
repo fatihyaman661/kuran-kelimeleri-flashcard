@@ -69,6 +69,22 @@ Betik `data/deck.db.gz` (gzip'li SQLite) ve `data/deck-version.json` dosyaların
 uygulamalar yeni sürümü kendileri indirir (açılışta en fazla 12 saatte bir, ya da Ayarlar → Deste → Güncellemeleri kontrol et);
 yeni bir derleme de aynı dosyayı APK'nın içine koyar, ilk açılışta internet gerekmez. Not GUID'leri sabit kalmalı; ilerleme bunlara bağlı.
 
+### Telaffuz sesleri
+
+Kelimelerin telaffuzu Google Cloud Text-to-Speech ile kartın harekeli yazılışından üretilir ve `data/audio/` altında MP3 olarak durur
+(`data/audio/index.json` hangi kartın hangi dosyayı kullandığını tutar). Uygulama sesi ilk dinlemede buradan indirip önbelleğe koyar.
+Ekler ve tek harfli edatlar (ـهُ, بِ, وَ…) seslendirilmez.
+
+```bash
+export GOOGLE_TTS_API_KEY=...                           # Cloud Console'da Text-to-Speech API'si açık bir projenin API anahtarı
+python3 scripts/build_audio.py --list-voices            # Arapça sesler
+python3 scripts/build_audio.py --sample                 # birkaç kelime, birkaç sesle → audio-ornek/ (depoya girmez)
+python3 scripts/build_audio.py --voice ar-XA-Wavenet-B  # bütün deste; yarıda kesilirse kaldığı yerden devam eder
+python3 scripts/build_deck.py                           # ses dosyalarının adlarını desteye ekler
+```
+
+Desteye kelime eklenince ya da bir kelimenin yazılışı düzeltilince aynı komut yalnızca değişenleri üretir, kullanılmayan dosyaları siler.
+
 ## Istılahat
 
 Uygulamadaki **Istılahat** menüsü (kart türlerinin ve gramer terimlerinin kısa açıklamaları) [`data/istilahat.md`](data/istilahat.md)

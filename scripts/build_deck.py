@@ -45,7 +45,7 @@ CREATE TABLE words (
     root TEXT,
     frequency INTEGER NOT NULL,
     forms TEXT NOT NULL,            -- çekimlerin Arapçası, boşlukla ayrılmış (arama için)
-    details TEXT NOT NULL           -- JSON: forms, table, examples, mufredat, tags (kartın arka yüzü)
+    details TEXT NOT NULL           -- JSON: forms, table, examples, mufredat, tags, audio (kartın arka yüzü)
 );
 -- Seviye tespiti soru havuzu. Eski uygulamalar bu tabloyu okumaz; biçim numarası değişmez.
 CREATE TABLE placement (
@@ -55,7 +55,7 @@ CREATE TABLE placement (
     options TEXT NOT NULL           -- JSON dizisi: üç çeldirici
 );
 """
-DETAIL_KEYS = ("forms", "table", "examples", "mufredat", "tags")
+DETAIL_KEYS = ("forms", "table", "examples", "mufredat", "tags", "audio")
 NOTE_TYPE = "Kur'an Kelime (TR)"
 FIELDS = ["Kelime", "Tur", "Harekeli", "Tip", "Cekim", "Anlam", "Kok", "Siklik", "Ornekler", "MufAr", "MufTr", "Sira"]
 
@@ -257,6 +257,16 @@ def build_words(db):
     return words
 
 
+def add_audio(words, index_path):
+    """Telaffuz dosyasının adı (scripts/build_audio.py üretir); uygulama data/audio/<ad> adresinden indirir."""
+    if not index_path.exists():
+        return
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    for w in words:
+        if w["id"] in index:
+            w["audio"] = index[w["id"]]
+
+
 def write_db(words, pool, version, path):
     if path.exists():
         path.unlink()
@@ -295,6 +305,7 @@ def main():
         db = open_collection(args.apkg, workdir)
         words = build_words(db)
         db.close()
+        add_audio(words, args.out / "audio" / "index.json")
         pool = placement.build_pool(words, args.out / "placement-exclude.txt")
 
         # Soru havuzu da sürüme girer: havuz değişince uygulamalar desteyi yeniden indirir.

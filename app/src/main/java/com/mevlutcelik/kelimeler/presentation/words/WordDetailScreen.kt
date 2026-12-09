@@ -53,9 +53,9 @@ import com.mevlutcelik.kelimeler.data.study.isLeech
 import com.mevlutcelik.kelimeler.presentation.common.ContentCard
 import com.mevlutcelik.kelimeler.presentation.common.SectionLabel
 import com.mevlutcelik.kelimeler.presentation.common.HeroBackground
+import com.mevlutcelik.kelimeler.presentation.common.Headword
 import com.mevlutcelik.kelimeler.presentation.common.WordBack
 import com.mevlutcelik.kelimeler.presentation.common.metaLine
-import com.mevlutcelik.kelimeler.presentation.theme.ArabicStyles
 import com.mevlutcelik.kelimeler.presentation.common.label
 import com.mevlutcelik.kelimeler.presentation.common.percent
 import com.mevlutcelik.kelimeler.presentation.common.relativeTime
@@ -122,7 +122,7 @@ fun WordDetailScreen(
                         Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 62.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
-                        Text(word.vocalized, style = ArabicStyles.Headword, color = PrimaryMint)
+                        Headword(word.vocalized, details.audio)
                         Text(word.category, style = MaterialTheme.typography.bodyMedium, color = OnSurfaceMuted, textAlign = TextAlign.Center)
                         Spacer(Modifier.height(14.dp))
                         Text(

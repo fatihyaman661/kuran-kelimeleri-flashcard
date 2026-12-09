@@ -22,6 +22,8 @@ data class WordDetails(
     val examples: List<Example> = emptyList(),
     val mufredat: Mufredat? = null,
     val tags: List<String> = emptyList(),
+    /** Telaffuz dosyasının adı (data/audio/ altında); eklerde ve tek harfli edatlarda yok. */
+    val audio: String? = null,
 )
 
 @Serializable

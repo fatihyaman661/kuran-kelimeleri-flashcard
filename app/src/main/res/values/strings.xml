@@ -58,6 +58,8 @@
     <!-- Çalışma -->
     <string name="study_show_answer">Cevabı göster</string>
     <string name="study_tap_to_reveal">Çevirmek için dokun</string>
+    <string name="pronounce_word">Telaffuzu dinle</string>
+    <string name="pronounce_failed">Ses indirilemedi. İnternet bağlantını kontrol et.</string>
     <string name="study_hide_answer">Kartı kapat</string>
     <string name="kind_new">Yeni kelime</string>
     <string name="kind_learning">Öğreniliyor</string>
