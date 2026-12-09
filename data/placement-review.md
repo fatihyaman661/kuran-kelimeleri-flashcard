@@ -91,7 +91,7 @@ Toplam 140 soru.
 | Sıra | Kelime | Tür | Doğru | Çeldiriciler (sıra) |
 |---|---|---|---|---|
 | 409 | ساء | Fiil | **üzmek, kötü gelmek** | koşmak, hızlı yürümek (#553); hazırlamak, hazır etmek (#543); girmek, ateşte yanmak (#743) |
-| 434 | مصير | İsim – mastar-ı mîmî / ism-i zaman-mekân | **dönüş, varış** | öğüt, ibret (#492); arama, isteme, talep (#689); toprak (#609) |
+| 435 | مصير | İsim – mastar-ı mîmî / ism-i zaman-mekân | **dönüş, varış** | öğüt, ibret (#492); arama, isteme, talep (#689); toprak (#609) |
 | 453 | امرأة | İsim | **kadın** | öğüt, ibret (#492); kemikler (#730); sağlam söz, ahid, antlaşma (#473) |
 | 476 | أنثى | İsim | **dişi, kadın** | dönüş, dönüş yeri (#642); karanlık (#494); barınak, sığınak (#516) |
 | 502 | أذاق | Fiil | **tattırmak** | azmak, haddi aşmak (#778); tamamen almak, öldürmek (#478); girmek, tutmak (#774) |
@@ -103,8 +103,8 @@ Toplam 140 soru.
 | 607 | تأويل | İsim – mastar | **yorum, tabir** | eşit, denk, bir (#441); müjde, sevinçli haber (#656); karanlık (#494) |
 | 625 | لبّ | İsim | **akıl** | kavuşma, buluşma (#485); çevre, etraf (#612); gölge (#699) |
 | 635 | سنّة | İsim | **yol, usul, gidişat** | ay (#445); dişi, kadın (#476); toplama (#721) |
-| 658 | حرج | İsim – mastar | **darlık, sıkıntı** | adam, erkek (#419); çamur, balçık (#779); bin (#685) |
-| 685 | ألف | İsim – sayı | **bin** | adam, erkek (#419); yorum, tabir (#607); akıl (#625) |
+| 658 | حرج | İsim – mastar | **darlık, sıkıntı** | adam, erkek (#420); çamur, balçık (#779); bin (#685) |
+| 685 | ألف | İsim – sayı | **bin** | adam, erkek (#420); yorum, tabir (#607); akıl (#625) |
 | 699 | ظلّ | İsim | **gölge** | karın (#605); iyilik, güzel şey (#404); dönüş, dönüş yeri (#642) |
 | 719 | تربّص | Fiil | **beklemek, gözetlemek** | yaymak, açmak (#630); açığa vurmak (#751); tamamen almak, öldürmek (#478) |
 | 735 | مثوى | İsim – ism-i zaman/mekân | **kalınacak yer, durak, konak** | ağaç (#564); iyilik, güzel şey (#404); akıl (#625) |
