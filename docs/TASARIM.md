@@ -109,6 +109,14 @@ Daha önce Arapça çalışmış kullanıcı baştaki bildiği kelimelerle uğra
 - Yalnızca yereldir; sunucuya dokunmaz. Girişliyse senkrondan da çıkılır: çıkılmasaydı diğer cihazlardaki yeni tekrarlar sıfırlanmış cihaza karışırdı. Sunucudaki ilerleme kalır, yeniden giriş yapılınca geri gelir. Hepsini silmek için önce Senkron → Sunucudaki verilerimi sil.
 - Sıfırlamadan önce alınan bir yedek içe aktarılırsa eski ilerleme geri gelir.
 
+## Günlük hatırlatma
+
+- Ayarlar → Hatırlatma: aç/kapa ve saat (varsayılan kapalı, 20:00). Açarken Android 13+ bildirim izni istenir; verilmezse anahtar kapalı kalır ve Android ayarlarına giden düğme gösterilir.
+- Tek seferlik `AlarmManager.setAndAllowWhileIdle` alarmı kurulur; çalınca bildirim gösterilir ve ertesi gün yeniden kurulur. Kesin alarm izni istenmez, birkaç dakika gecikme kabul.
+- Bildirim yalnızca o gün çalışılacak kart (tekrar, öğrenme ya da günlük sınır içindeki yeni kelime) varsa gelir; metinde sayılar yazar. Uygulama açılınca bekleyen bildirim kaldırılır.
+- Alarm, telefon yeniden başlayınca, saat/saat dilimi değişince, uygulama güncellenince ve her açılışta ayara göre yeniden kurulur.
+- Kod: `data/reminder/` (ReminderScheduler, ReminderNotifier, ReminderReceiver).
+
 ## İstatistik
 
 - Yeni veri tutulmaz; hepsi tekrar kayıtlarından ve kart durumlarından hesaplanır (`StatsRepository`).

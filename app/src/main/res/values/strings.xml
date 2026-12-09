@@ -463,4 +463,20 @@
     <string name="placement_settings_title">Seviye tespiti</string>
     <string name="placement_settings_body">Daha önce Arapça çalıştıysan kısa bir testle baştaki bildiğin kelimeleri öğrenilmiş say. Önceki testi buradan geri de alabilirsin.</string>
     <string name="placement_settings_button">Seviye testine gir</string>
+
+    <!-- Hatırlatma -->
+    <string name="section_reminder">Hatırlatma</string>
+    <string name="reminder_toggle">Günlük hatırlatma</string>
+    <string name="reminder_toggle_body">Seçtiğin saatte bildirim gönderir. O günün kartlarını bitirdiysen bildirim gelmez.</string>
+    <string name="reminder_time">Saat</string>
+    <string name="reminder_time_change">Değiştir</string>
+    <string name="reminder_denied">Bildirim izni verilmedi. Hatırlatma için Android ayarlarından bildirimlere izin ver.</string>
+    <string name="reminder_blocked">Bildirimler Android ayarlarından kapalı, hatırlatma gelmez.</string>
+    <string name="reminder_open_settings">Bildirim ayarlarını aç</string>
+    <string name="reminder_channel_name">Günlük hatırlatma</string>
+    <string name="reminder_channel_body">Çalışılacak kart varsa her gün seçtiğin saatte hatırlatır.</string>
+    <string name="reminder_title">Bugünün kelimeleri hazır</string>
+    <string name="reminder_text_both">%1$d tekrar ve %2$d yeni kelime seni bekliyor.</string>
+    <string name="reminder_text_reviews">%1$d tekrar seni bekliyor.</string>
+    <string name="reminder_text_new">%1$d yeni kelime seni bekliyor.</string>
 </resources>

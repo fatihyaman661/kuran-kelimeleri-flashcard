@@ -87,7 +87,7 @@ görüntüler başlıklı 1080×1920 çerçevelere yerleştirildi.
 | Hedef kitle | 13–15, 16–17, 18 ve üzeri (13 yaş altı seçilirse Aileler politikası devreye girer). Çocuklara hitap ediyor mu: hayır. |
 | Haber uygulaması | Hayır |
 | Veri güvenliği | Uygulama kullanıcı verisi toplamıyor ve paylaşmıyor → "Hayır". (Deste güncellemesi isteğe kimlik eklemez; Android yedeği Google'ın hizmetidir, geliştirici toplamaz.) |
-| Reklam kimliği | Kullanmıyor (manifestte `AD_ID` izni yok; tek izin `INTERNET`) |
+| Reklam kimliği | Kullanmıyor (manifestte `AD_ID` izni yok; izinler `INTERNET`, günlük hatırlatma için `POST_NOTIFICATIONS` ve `RECEIVE_BOOT_COMPLETED`) |
 | Devlet uygulaması / Finans / Sağlık | Hayır |
 
 Senkron (Google ile giriş) yayına alınırsa veri güvenliği formu ve gizlilik politikası yeniden doldurulmalı.
