@@ -44,6 +44,8 @@ data class Example(
     /** Vurgulanan kelimenin [başlangıç, bitiş) aralıkları, UTF-16 indeksleriyle. */
     val highlights: List<List<Int>> = emptyList(),
     val tr: String,
+    /** Ayetteki vurgulu kelimenin mealdeki karşılığı, [highlights] gibi UTF-16 aralıkları; çoğu örnekte boş. */
+    val trHighlights: List<List<Int>> = emptyList(),
     val source: String? = null,
     val form: ExampleForm? = null,
 )

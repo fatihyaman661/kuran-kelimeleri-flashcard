@@ -249,9 +249,16 @@ private fun ExampleView(example: Example) {
                 color = LearnCoral,
             )
         }
+        val highlight = KelimelerColors.Highlight
         Text(
             buildAnnotatedString {
                 append(example.tr)
+                // Ayette vurgulanan kelimenin mealdeki karşılığı (yalnızca yapı kelimelerinde işaretli).
+                example.trHighlights.forEach { (start, end) ->
+                    val s = start.coerceIn(0, example.tr.length)
+                    val e = end.coerceIn(s, example.tr.length)
+                    addStyle(SpanStyle(color = highlight), s, e)
+                }
                 example.source?.let {
                     append("  ")
                     withStyle(SpanStyle(color = AccentGold, fontSize = 12.sp)) { append("($it)") }
