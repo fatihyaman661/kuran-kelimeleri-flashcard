@@ -138,6 +138,29 @@ def parse_verse(node):
     return "".join(parts), highlights
 
 
+HL_START, HL_END = "\ue000", "\ue001"
+
+
+def parse_translation(node, source):
+    """Meal metni ve vurgulanan karşılığın UTF-16 aralıkları (scripts/apply_tr_highlights.py)."""
+    raw = "".join(
+        (HL_START + child.text() + HL_END) if isinstance(child, Node) and "hl" in child.classes
+        else (child if isinstance(child, str) else child.text())
+        for child in node.children if child is not source
+    )
+    marked = text(raw)
+    plain, highlights, offset, start = [], [], 0, None
+    for char in marked:
+        if char == HL_START:
+            start = offset
+        elif char == HL_END:
+            highlights.append([start, offset])
+        else:
+            plain.append(char)
+            offset += utf16_len(char)
+    return "".join(plain), highlights
+
+
 def parse_examples(fragment):
     examples = []
     for ex in parse_html(fragment).find_all(has_class("ex")):
@@ -147,8 +170,10 @@ def parse_examples(fragment):
             raise ValueError("örnekte ayet ya da meal yok")
         ar, highlights = parse_verse(verse)
         source = next(translation.find_all(has_class("src")), None)
-        tr = text("".join(c if isinstance(c, str) else c.text() for c in translation.children if c is not source))
+        tr, tr_highlights = parse_translation(translation, source)
         item = {"ar": ar.strip(), "highlights": highlights, "tr": tr}
+        if tr_highlights:
+            item["trHighlights"] = tr_highlights
         if source is not None:
             item["source"] = text(source.text()).strip("()")
         form = next(ex.find_all(has_class("pl")), None)
