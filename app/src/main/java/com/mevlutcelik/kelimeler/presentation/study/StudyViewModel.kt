@@ -38,6 +38,8 @@ data class StudyUiState(
     val canAddNew: Boolean = false,
     val newPerDay: Int = 0,
     val bonusNewToday: Int = 0,
+    /** Çalışma gününün sırası; gün sonu görselini seçer. */
+    val today: Long = 0,
 )
 
 @HiltViewModel
@@ -76,6 +78,7 @@ class StudyViewModel @Inject constructor(
                     canAddNew = overview.unseenWords > 0,
                     newPerDay = overview.newPerDay,
                     bonusNewToday = overview.bonusNewToday,
+                    today = clock.dayOf(now),
                 )
             }
             shownAt = System.currentTimeMillis()

@@ -4,11 +4,10 @@ import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -18,22 +17,22 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Undo
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.TouchApp
 import androidx.compose.material.icons.outlined.PauseCircle
@@ -59,13 +58,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -90,6 +89,7 @@ import com.mevlutcelik.kelimeler.presentation.theme.Background
 import com.mevlutcelik.kelimeler.presentation.theme.HardAmber
 import com.mevlutcelik.kelimeler.presentation.theme.KelimelerColors
 import com.mevlutcelik.kelimeler.presentation.theme.LearnCoral
+import com.mevlutcelik.kelimeler.presentation.theme.LocalPalette
 import com.mevlutcelik.kelimeler.presentation.theme.NewBlue
 import com.mevlutcelik.kelimeler.presentation.theme.OnMint
 import com.mevlutcelik.kelimeler.presentation.theme.OnSurface
@@ -387,27 +387,31 @@ private fun Finished(state: StudyUiState, onBack: () -> Unit, onMoreNew: (Int) -
             onDismiss = { askMoreNew = false },
         )
     }
-    val pop = remember { Animatable(0.4f) }
-    LaunchedEffect(Unit) { pop.animateTo(1f, spring(dampingRatio = Spring.DampingRatioMediumBouncy)) }
+    val art = artOfDay(FinishedArts, state.today)
+    val appear = remember { Animatable(0f) }
+    LaunchedEffect(Unit) { appear.animateTo(1f, tween(700, easing = FastOutSlowInEasing)) }
     Box(Modifier.fillMaxSize()) {
         MosqueSkyline(Modifier.matchParentSize(), color = PrimaryMint.copy(alpha = 0.06f), maxHeightFraction = 0.3f)
         Column(
-            Modifier.fillMaxSize().padding(32.dp),
+            Modifier.fillMaxSize().padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center,
         ) {
-            Box(
-                Modifier
-                    .scale(pop.value)
-                    .size(96.dp)
-                    .background(PrimaryMint.copy(alpha = 0.15f), CircleShape),
-                contentAlignment = Alignment.Center,
-            ) {
-                Box(Modifier.size(64.dp).background(PrimaryMint, CircleShape), contentAlignment = Alignment.Center) {
-                    Icon(Icons.Filled.Check, contentDescription = null, tint = OnMint, modifier = Modifier.size(36.dp))
-                }
-            }
-            Spacer(Modifier.height(24.dp))
+            // Kenarları saydamlaşarak zemine karışır; kısa ekranda yazılara ve düğmelere yer bırakıp küçülür.
+            Image(
+                painterResource(if (LocalPalette.current.isDark) art.dark else art.light),
+                contentDescription = null,
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .heightIn(max = 400.dp)
+                    .aspectRatio(8f / 9f)
+                    .graphicsLayer {
+                        alpha = appear.value
+                        scaleX = 0.94f + 0.06f * appear.value
+                        scaleY = scaleX
+                    },
+            )
+            Spacer(Modifier.height(8.dp))
             Text(stringResource(R.string.study_finished_title), style = MaterialTheme.typography.titleLarge.copy(fontSize = 28.sp))
             Spacer(Modifier.height(8.dp))
             Text(stringResource(R.string.study_finished_body), color = OnSurfaceMuted, textAlign = TextAlign.Center)
