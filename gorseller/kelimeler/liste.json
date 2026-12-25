@@ -1,0 +1,415 @@
+[
+ {
+  "id": 6,
+  "ar": "مِنْ",
+  "tr": "-den/-dan (başlangıç); bazısı (teb'îz); türünden (beyan); hiçbir (nefyde istiğrak)",
+  "dosya": "6.webp",
+  "surum": "6-den-a-21"
+ },
+ {
+  "id": 13,
+  "ar": "فِي",
+  "tr": "-de, içinde; hakkında; -e (yönelme); sebebiyle",
+  "dosya": "13.webp",
+  "surum": "13-icinde-a-11"
+ },
+ {
+  "id": 18,
+  "ar": "عَلَى",
+  "tr": "üzerine, üstünde; -e karşı, aleyhine; -e rağmen; gereği",
+  "dosya": "18.webp",
+  "surum": "18-ustunde-a-11"
+ },
+ {
+  "id": 28,
+  "ar": "إِلَى",
+  "tr": "-e, -a doğru; -e kadar",
+  "dosya": "28.webp",
+  "surum": "28-dogru-a-11"
+ },
+ {
+  "id": 60,
+  "ar": "سَمَاء",
+  "tr": "gök, gökyüzü; yağmur; bir şeyin üstü",
+  "dosya": "60.webp",
+  "surum": "60-gokyuzu-a-11"
+ },
+ {
+  "id": 72,
+  "ar": "بَيْنَ",
+  "tr": "arasında; (بَيْنَ يَدَيْهِ) önünde, önceki",
+  "dosya": "72.webp",
+  "surum": "72-arasinda-a-61"
+ },
+ {
+  "id": 74,
+  "ar": "كِتَاب",
+  "tr": "kitap, yazı; mektup; (ilahi) hüküm, farz; amel defteri",
+  "dosya": "74.webp",
+  "surum": "74-kitap-a-21"
+ },
+ {
+  "id": 86,
+  "ar": "عِنْدَ",
+  "tr": "yanında, katında; nezdinde, -e göre",
+  "dosya": "86.webp",
+  "surum": "86-yaninda-a-12"
+ },
+ {
+  "id": 90,
+  "ar": "أَنْزَلَ",
+  "tr": "indirmek; (nimet, azap) göndermek; konuk etmek",
+  "dosya": "90.webp",
+  "surum": "90-indirmek-a-52"
+ },
+ {
+  "id": 97,
+  "ar": "مَعَ",
+  "tr": "ile, beraber; yanında (yardım ve destek)",
+  "dosya": "97.webp",
+  "surum": "97-beraber-a-11"
+ },
+ {
+  "id": 122,
+  "ar": "أَرْسَلَ",
+  "tr": "göndermek; salıvermek, serbest bırakmak; (rüzgâr, yağmur) salmak",
+  "dosya": "122.webp",
+  "surum": "122-gondermek-a-12"
+ },
+ {
+  "id": 140,
+  "ar": "وَجَدَ",
+  "tr": "bulmak; (bir hâlde) bulmak, görmek; elde edebilmek",
+  "dosya": "140.webp",
+  "surum": "140-bulmak-a-11"
+ },
+ {
+  "id": 145,
+  "ar": "أَخْرَجَ",
+  "tr": "çıkarmak; (yurdundan) sürmek; (bitki) bitirmek, var etmek",
+  "dosya": "145.webp",
+  "surum": "145-cikarmak-a-12"
+ },
+ {
+  "id": 150,
+  "ar": "أَكَلَ",
+  "tr": "yemek; (malı) haksız yere yemek, tüketmek",
+  "dosya": "150.webp",
+  "surum": "150-yemek-a-11"
+ },
+ {
+  "id": 168,
+  "ar": "لَيْلٌ",
+  "tr": "gece",
+  "dosya": "168.webp",
+  "surum": "168-gece-a-12"
+ },
+ {
+  "id": 178,
+  "ar": "رَجَعَ",
+  "tr": "dönmek; döndürmek, geri çevirmek",
+  "dosya": "178.webp",
+  "surum": "178-donmek-a-11"
+ },
+ {
+  "id": 186,
+  "ar": "دَخَلَ",
+  "tr": "girmek; (bir kadınla) gerdeğe girmek",
+  "dosya": "186.webp",
+  "surum": "186-girmek-a-23"
+ },
+ {
+  "id": 196,
+  "ar": "كَثِير",
+  "tr": "çok, bol; birçok",
+  "dosya": "196.webp",
+  "surum": "196-cok-a-11"
+ },
+ {
+  "id": 204,
+  "ar": "أَلْقَى",
+  "tr": "atmak, bırakmak; (söz, sevgi) iletmek; (vahiy) indirmek; (kulak) vermek",
+  "dosya": "204.webp",
+  "surum": "204-atmak-a-11"
+ },
+ {
+  "id": 208,
+  "ar": "قَلِيل",
+  "tr": "az, azıcık; kısa (süre); değersiz (dünya metaı)",
+  "dosya": "208.webp",
+  "surum": "208-az-a-52"
+ },
+ {
+  "id": 216,
+  "ar": "بَيْت",
+  "tr": "ev, oda; (البيت) Kâbe; ev halkı",
+  "dosya": "216.webp",
+  "surum": "216-ev-a-11"
+ },
+ {
+  "id": 229,
+  "ar": "مَاء",
+  "tr": "su; (bazen) meni",
+  "dosya": "229.webp",
+  "surum": "229-su-a-22"
+ },
+ {
+  "id": 244,
+  "ar": "جَرَى",
+  "tr": "akmak; (gemi, güneş vb.) akıp gitmek, seyretmek",
+  "dosya": "244.webp",
+  "surum": "244-akmak-a-11"
+ },
+ {
+  "id": 247,
+  "ar": "قَرْيَة",
+  "tr": "kasaba, şehir, yerleşim yeri; (oranın) halkı",
+  "dosya": "247.webp",
+  "surum": "247-kasaba-a-12"
+ },
+ {
+  "id": 248,
+  "ar": "نَهَارٌ",
+  "tr": "gündüz",
+  "dosya": "248.webp",
+  "surum": "248-gunduz-a-12"
+ },
+ {
+  "id": 256,
+  "ar": "ضَرَبَ",
+  "tr": "vurmak; (misal) getirmek; yolculuğa çıkmak; (perde, zillet) germek, kaplamak",
+  "dosya": "256.webp",
+  "surum": "256-vurmak-a-12"
+ },
+ {
+  "id": 259,
+  "ar": "نَهَرٌ",
+  "tr": "ırmak, nehir",
+  "dosya": "259.webp",
+  "surum": "259-nehir-a-12"
+ },
+ {
+  "id": 261,
+  "ar": "خَرَجَ",
+  "tr": "çıkmak; ayrılmak; (sefere/savaşa) çıkmak",
+  "dosya": "261.webp",
+  "surum": "261-cikmak-a-11"
+ },
+ {
+  "id": 270,
+  "ar": "تَحْتَ",
+  "tr": "alt, altında",
+  "dosya": "270.webp",
+  "surum": "270-altinda-a-22"
+ },
+ {
+  "id": 281,
+  "ar": "كَتَبَ",
+  "tr": "yazmak; farz kılmak; takdir etmek, hükmetmek",
+  "dosya": "281.webp",
+  "surum": "281-yazmak-a-22"
+ },
+ {
+  "id": 312,
+  "ar": "نُورٌ",
+  "tr": "nur, ışık, aydınlık; hidayet",
+  "dosya": "312.webp",
+  "surum": "312-isik-a-11"
+ },
+ {
+  "id": 322,
+  "ar": "بَحْر",
+  "tr": "deniz; büyük su",
+  "dosya": "322.webp",
+  "surum": "322-deniz-a-12"
+ },
+ {
+  "id": 323,
+  "ar": "حَمَلَ",
+  "tr": "taşımak, yüklenmek; (bir şeye) bindirmek; gebe kalmak",
+  "dosya": "323.webp",
+  "surum": "323-tasimak-a-11"
+ },
+ {
+  "id": 327,
+  "ar": "فَوْق",
+  "tr": "üst, üstünde; -den fazla; üstün (hâkim)",
+  "dosya": "327.webp",
+  "surum": "327-ust-taraf-a-21"
+ },
+ {
+  "id": 340,
+  "ar": "كَبِير",
+  "tr": "büyük; yaşlı; büyük (günah); reis, ulu",
+  "dosya": "340.webp",
+  "surum": "340-buyuk-a-22"
+ },
+ {
+  "id": 345,
+  "ar": "جَبَل",
+  "tr": "dağ",
+  "dosya": "345.webp",
+  "surum": "345-dag-a-21"
+ },
+ {
+  "id": 387,
+  "ar": "شَمْس",
+  "tr": "güneş; güneş ışığı",
+  "dosya": "387.webp",
+  "surum": "387-gunes-a-11"
+ },
+ {
+  "id": 389,
+  "ar": "قَامَ",
+  "tr": "kalkmak, ayakta durmak; (bir işe) girişmek; (kıyamet) kopmak",
+  "dosya": "389.webp",
+  "surum": "389-kalkmak-a-22"
+ },
+ {
+  "id": 421,
+  "ar": "رِيح",
+  "tr": "rüzgâr; koku; güç, devlet (رِيحُكُمْ)",
+  "dosya": "421.webp",
+  "surum": "421-ruzgar-a-11"
+ },
+ {
+  "id": 426,
+  "ar": "أَصْبَحَ",
+  "tr": "sabahlamak, sabaha çıkmak; …hâline gelmek, olmak",
+  "dosya": "426.webp",
+  "surum": "426-sabah-a-12"
+ },
+ {
+  "id": 427,
+  "ar": "أَصْلَحَ",
+  "tr": "düzeltmek, ıslah etmek; arayı bulmak; iyi davranmak",
+  "dosya": "427.webp",
+  "surum": "427-duzeltmek-a-21"
+ },
+ {
+  "id": 439,
+  "ar": "بَاب",
+  "tr": "kapı; (bir şeye) giriş yolu, vesile",
+  "dosya": "439.webp",
+  "surum": "439-kapi-a-21"
+ },
+ {
+  "id": 445,
+  "ar": "قَمَر",
+  "tr": "ay",
+  "dosya": "445.webp",
+  "surum": "445-ay-a-11"
+ },
+ {
+  "id": 460,
+  "ar": "قَرِيب",
+  "tr": "yakın (mekân, zaman, akrabalık); (dualara) yakın olan",
+  "dosya": "460.webp",
+  "surum": "460-yakin-a-21"
+ },
+ {
+  "id": 465,
+  "ar": "بَعِيد",
+  "tr": "uzak; (sapıklık) derin, dönüşü zor",
+  "dosya": "465.webp",
+  "surum": "465-uzak-a-23"
+ },
+ {
+  "id": 481,
+  "ar": "طَعَام",
+  "tr": "yemek, yiyecek; yedirme, doyurma",
+  "dosya": "481.webp",
+  "surum": "481-yiyecek-a-11"
+ },
+ {
+  "id": 486,
+  "ar": "وَرَاء",
+  "tr": "arka, geri; ön (karşı taraf); ötesi, -den başkası",
+  "dosya": "486.webp",
+  "surum": "486-arkasinda-a-12"
+ },
+ {
+  "id": 494,
+  "ar": "ظُلْمَة",
+  "tr": "karanlık; (mecazen) cehalet, şirk, sapıklık",
+  "dosya": "494.webp",
+  "surum": "494-karanlik-a-41"
+ },
+ {
+  "id": 496,
+  "ar": "فُلْك",
+  "tr": "gemi, gemiler",
+  "dosya": "496.webp",
+  "surum": "496-gemi-a-11"
+ },
+ {
+  "id": 506,
+  "ar": "جَمَعَ",
+  "tr": "toplamak, bir araya getirmek; (mal) biriktirmek",
+  "dosya": "506.webp",
+  "surum": "506-toplamak-a-21"
+ },
+ {
+  "id": 534,
+  "ar": "مَشَى",
+  "tr": "yürümek; (bir işe) devam etmek, gitmek",
+  "dosya": "534.webp",
+  "surum": "534-yurumek-a-43"
+ },
+ {
+  "id": 564,
+  "ar": "شَجَرَة",
+  "tr": "ağaç",
+  "dosya": "564.webp",
+  "surum": "564-agac-a-11"
+ },
+ {
+  "id": 566,
+  "ar": "طَيْر",
+  "tr": "kuşlar, kuş",
+  "dosya": "566.webp",
+  "surum": "566-kus-a-21"
+ },
+ {
+  "id": 636,
+  "ar": "فَتَحَ",
+  "tr": "açmak; fethetmek, zafer vermek; (arada) hükmetmek",
+  "dosya": "636.webp",
+  "surum": "636-acmak-kapi-a-61"
+ },
+ {
+  "id": 662,
+  "ar": "شَرِبَ",
+  "tr": "içmek",
+  "dosya": "662.webp",
+  "surum": "662-icmek-a-22"
+ },
+ {
+  "id": 829,
+  "ar": "عِنَب",
+  "tr": "üzüm; asma, üzüm bağı",
+  "dosya": "829.webp",
+  "surum": "829-uzum-a-11"
+ },
+ {
+  "id": 1264,
+  "ar": "فَرَّ",
+  "tr": "kaçmak",
+  "dosya": "1264.webp",
+  "surum": "1264-kacmak-a-21"
+ },
+ {
+  "id": 1361,
+  "ar": "ثَقِيل",
+  "tr": "ağır; (söz) ağır, yükü büyük",
+  "dosya": "1361.webp",
+  "surum": "1361-agir-a-22"
+ },
+ {
+  "id": 2509,
+  "ar": "ضَيِّقٌ",
+  "tr": "dar",
+  "dosya": "2509.webp",
+  "surum": "2509-dar-a-33"
+ }
+]
