@@ -462,6 +462,20 @@
   "surum": "940-kenar-a-12"
  },
  {
+  "id": 970,
+  "ar": "قَذَفَ",
+  "tr": "atmak, fırlatmak; (kalbe korku) salmak; (hakkı) indirip çarpmak",
+  "dosya": "970.webp",
+  "surum": "970-firlatmak-a-83"
+ },
+ {
+  "id": 1008,
+  "ar": "ازْدَادَ",
+  "tr": "artmak; (üstüne) ilave etmek",
+  "dosya": "1008.webp",
+  "surum": "1008-dolarak-artmak-a-74"
+ },
+ {
   "id": 1264,
   "ar": "فَرَّ",
   "tr": "kaçmak",
