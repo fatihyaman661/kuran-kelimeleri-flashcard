@@ -1274,6 +1274,13 @@
   "surum": "1384-yesil-yaprak-a-12"
  },
  {
+  "id": 1385,
+  "ar": "خُطْوَة",
+  "tr": "adım; (şeytanın adımları) onun yolu, izi",
+  "dosya": "1385.webp",
+  "surum": "1385-bot-izi2-a-11"
+ },
+ {
   "id": 1395,
   "ar": "زَيْتُون",
   "tr": "zeytin (ağacı)",
@@ -1484,6 +1491,13 @@
   "surum": "1619-hurma-tomurcugu-a-12"
  },
  {
+  "id": 1630,
+  "ar": "عَمَرَ",
+  "tr": "imar etmek, bayındır kılmak; (mescidi) şenlendirmek",
+  "dosya": "1630.webp",
+  "surum": "1630-tamir-aletleri-a-12"
+ },
+ {
   "id": 1634,
   "ar": "عُقْدَة",
   "tr": "düğüm; (nikâh) akdi; dildeki tutukluk",
@@ -1538,6 +1552,356 @@
   "tr": "kandil, lamba; (çoğulu) yıldızlar",
   "dosya": "1697.webp",
   "surum": "1697-nisteki-kandil-a-12"
+ },
+ {
+  "id": 1702,
+  "ar": "نَعْجَة",
+  "tr": "dişi koyun",
+  "dosya": "1702.webp",
+  "surum": "1702-koyun-bas-a-12"
+ },
+ {
+  "id": 1703,
+  "ar": "نَفِدَ",
+  "tr": "tükenmek, bitmek",
+  "dosya": "1703.webp",
+  "surum": "1703-tukenmek-a-11"
+ },
+ {
+  "id": 1712,
+  "ar": "وَقُود",
+  "tr": "yakıt, tutuşturulan odun; (ateşin) alevi",
+  "dosya": "1712.webp",
+  "surum": "1712-odun-a-11"
+ },
+ {
+  "id": 1724,
+  "ar": "نَحَتَ",
+  "tr": "yontmak, oymak",
+  "dosya": "1724.webp",
+  "surum": "1724-kaya-ev-a-12"
+ },
+ {
+  "id": 1767,
+  "ar": "أَضَاءَ",
+  "tr": "aydınlatmak, ışık saçmak; aydınlanmak",
+  "dosya": "1767.webp",
+  "surum": "1767-aydinlatmak-a-11"
+ },
+ {
+  "id": 1768,
+  "ar": "أَطْفَأَ",
+  "tr": "söndürmek",
+  "dosya": "1768.webp",
+  "surum": "1768-sondurmek-a-12"
+ },
+ {
+  "id": 1773,
+  "ar": "أَفَلَ",
+  "tr": "batmak, kaybolmak (yıldız, ay, güneş)",
+  "dosya": "1773.webp",
+  "surum": "1773-gunes-batmak2-a-12"
+ },
+ {
+  "id": 1774,
+  "ar": "أَفْرَغَ",
+  "tr": "boşaltmak, dökmek; (sabır) bol bol vermek",
+  "dosya": "1774.webp",
+  "surum": "1774-bosaltmak2-a-13"
+ },
+ {
+  "id": 1780,
+  "ar": "وَتِدٌ",
+  "tr": "kazık; (ذو الأوتاد) kazıklar sahibi",
+  "dosya": "1780.webp",
+  "surum": "1780-cadir-kazigi-a-12"
+ },
+ {
+  "id": 1785,
+  "ar": "أُجَاج",
+  "tr": "çok tuzlu ve acı (su)",
+  "dosya": "1785.webp",
+  "surum": "1785-tuzlu-su-a-13"
+ },
+ {
+  "id": 1787,
+  "ar": "أُفُق",
+  "tr": "ufuk; (çoğulu) bölgeler, çevreler",
+  "dosya": "1787.webp",
+  "surum": "1787-ufuk-a-13"
+ },
+ {
+  "id": 1794,
+  "ar": "احْتَمَلَ",
+  "tr": "yüklenmek, taşımak; (sel) sürükleyip götürmek",
+  "dosya": "1794.webp",
+  "surum": "1794-yuklenmek-a-13"
+ },
+ {
+  "id": 1795,
+  "ar": "اخْتَلَطَ",
+  "tr": "karışmak, birbirine karışmak",
+  "dosya": "1795.webp",
+  "surum": "1795-karismak-a-12"
+ },
+ {
+  "id": 1802,
+  "ar": "اسْتَمْسَكَ",
+  "tr": "sımsıkı tutunmak, sarılmak",
+  "dosya": "1802.webp",
+  "surum": "1802-simsiki-tutunmak-a-12"
+ },
+ {
+  "id": 1808,
+  "ar": "انْفَضَّ",
+  "tr": "dağılmak, (etrafından) dağılıp gitmek",
+  "dosya": "1808.webp",
+  "surum": "1808-dagilip-gitmek-a-12"
+ },
+ {
+  "id": 1815,
+  "ar": "بَقَر",
+  "tr": "sığırlar, sığır cinsi",
+  "dosya": "1815.webp",
+  "surum": "1815-sigir-surusu-a-13"
+ },
+ {
+  "id": 1818,
+  "ar": "بَهِيمَة",
+  "tr": "dört ayaklı hayvan; (بهيمة الأنعام) evcil hayvanlar: deve, sığır, koyun, keçi",
+  "dosya": "1818.webp",
+  "surum": "1818-evcil-hayvanlar2-a-11"
+ },
+ {
+  "id": 1829,
+  "ar": "لَقِفَ",
+  "tr": "kapıp yutmak, hızla yakalayıp yalayıp yutmak",
+  "dosya": "1829.webp",
+  "surum": "1829-kapip-yutmak-a-12"
+ },
+ {
+  "id": 1832,
+  "ar": "انْتَشَرَ",
+  "tr": "yayılmak, dağılmak (yeryüzüne)",
+  "dosya": "1832.webp",
+  "surum": "1832-yayilmak-a-13"
+ },
+ {
+  "id": 1833,
+  "ar": "نَفَذَ",
+  "tr": "delip geçmek, (sınırları) aşıp çıkmak",
+  "dosya": "1833.webp",
+  "surum": "1833-delip-gecmek2-a-12"
+ },
+ {
+  "id": 1851,
+  "ar": "جِذْع",
+  "tr": "(hurma ağacının) gövdesi",
+  "dosya": "1851.webp",
+  "surum": "1851-hurma-govdesi-a-13"
+ },
+ {
+  "id": 1857,
+  "ar": "حَدِيقَة",
+  "tr": "(etrafı çevrili) bahçe",
+  "dosya": "1857.webp",
+  "surum": "1857-bahce-a-13"
+ },
+ {
+  "id": 1859,
+  "ar": "حَرِير",
+  "tr": "ipek, ipekli kumaş",
+  "dosya": "1859.webp",
+  "surum": "1859-ipek-a-13"
+ },
+ {
+  "id": 1861,
+  "ar": "حَرَّقَ",
+  "tr": "(ateşte) yakmak",
+  "dosya": "1861.webp",
+  "surum": "1861-kagit-yakmak-a-12"
+ },
+ {
+  "id": 1866,
+  "ar": "حَمَأ",
+  "tr": "kara balçık, kokuşmuş kara çamur",
+  "dosya": "1866.webp",
+  "surum": "1866-kara-balcik-a-13"
+ },
+ {
+  "id": 1868,
+  "ar": "حُطَام",
+  "tr": "kırıntı, çerçöp, kuru çöp",
+  "dosya": "1868.webp",
+  "surum": "1868-kuru-cop2-a-13"
+ },
+ {
+  "id": 1871,
+  "ar": "حِمْل",
+  "tr": "yük (sırttaki); günah yükü",
+  "dosya": "1871.webp",
+  "surum": "1871-sirt-yuku-a-13"
+ },
+ {
+  "id": 1880,
+  "ar": "خَطِفَ",
+  "tr": "kapmak, kapıp götürmek; (şimşek gözü) almak",
+  "dosya": "1880.webp",
+  "surum": "1880-kapmak-a-13"
+ },
+ {
+  "id": 1881,
+  "ar": "خَفَّ",
+  "tr": "hafif olmak, hafif gelmek",
+  "dosya": "1881.webp",
+  "surum": "1881-hafif-a-12"
+ },
+ {
+  "id": 1891,
+  "ar": "ذِئْب",
+  "tr": "kurt",
+  "dosya": "1891.webp",
+  "surum": "1891-kurt-a-12"
+ },
+ {
+  "id": 1894,
+  "ar": "رَبَطَ",
+  "tr": "bağlamak; (kalbi) pekiştirmek, sağlamlaştırmak",
+  "dosya": "1894.webp",
+  "surum": "1894-at-baglamak2-a-12"
+ },
+ {
+  "id": 1897,
+  "ar": "رَحْل",
+  "tr": "yük, hayvanın semeri; eşya",
+  "dosya": "1897.webp",
+  "surum": "1897-deve-semeri3-a-14"
+ },
+ {
+  "id": 1902,
+  "ar": "رُمَّان",
+  "tr": "nar",
+  "dosya": "1902.webp",
+  "surum": "1902-nar-a-12"
+ },
+ {
+  "id": 1908,
+  "ar": "زَبَد",
+  "tr": "köpük",
+  "dosya": "1908.webp",
+  "surum": "1908-deniz-kopugu-a-12"
+ },
+ {
+  "id": 1919,
+  "ar": "سَرَّحَ",
+  "tr": "salıvermek, bırakmak; (kadını) boşayıp güzellikle salmak",
+  "dosya": "1919.webp",
+  "surum": "1919-saliverme2-a-11"
+ },
+ {
+  "id": 1921,
+  "ar": "سَلْوَى",
+  "tr": "selvâ, bıldırcın (İsrailoğullarına verilen kuş)",
+  "dosya": "1921.webp",
+  "surum": "1921-bildircin-a-12"
+ },
+ {
+  "id": 1923,
+  "ar": "سَمِين",
+  "tr": "semiz, besili",
+  "dosya": "1923.webp",
+  "surum": "1923-semiz-a-12"
+ },
+ {
+  "id": 1924,
+  "ar": "سَيَّارَة",
+  "tr": "kervan, yolcu kafilesi",
+  "dosya": "1924.webp",
+  "surum": "1924-kervan-kuyu2-a-11"
+ },
+ {
+  "id": 1938,
+  "ar": "صَغِيرٌ",
+  "tr": "küçük; önemsiz, ufak (iş, amel)",
+  "dosya": "1938.webp",
+  "surum": "1938-kucuk-a-12"
+ },
+ {
+  "id": 1941,
+  "ar": "ضِغْثٌ",
+  "tr": "bir tutam (ot, çubuk) demeti; (çoğulu) karmakarışık rüyalar",
+  "dosya": "1941.webp",
+  "surum": "1941-ot-demeti2-a-12"
+ },
+ {
+  "id": 1945,
+  "ar": "طَالَ",
+  "tr": "uzamak, uzun sürmek",
+  "dosya": "1945.webp",
+  "surum": "1945-uzamak-fasulye-a-12"
+ },
+ {
+  "id": 1955,
+  "ar": "عَصْف",
+  "tr": "(ekin) yaprak, saman, kırıntı",
+  "dosya": "1955.webp",
+  "surum": "1955-yenmis-yaprak2-a-13"
+ },
+ {
+  "id": 1956,
+  "ar": "عَمَد",
+  "tr": "direkler, sütunlar",
+  "dosya": "1956.webp",
+  "surum": "1956-sutunlar2-a-11"
+ },
+ {
+  "id": 1961,
+  "ar": "عِير",
+  "tr": "kervan (yük taşıyan develer ve adamları)",
+  "dosya": "1961.webp",
+  "surum": "1961-yuk-kervani2-a-12"
+ },
+ {
+  "id": 1967,
+  "ar": "غَنَم",
+  "tr": "koyun (sürüsü), davar",
+  "dosya": "1967.webp",
+  "surum": "1967-koyun-surusu-a-13"
+ },
+ {
+  "id": 1969,
+  "ar": "غَيْث",
+  "tr": "(bereketli) yağmur",
+  "dosya": "1969.webp",
+  "surum": "1969-bereketli-yagmur-a-13"
+ },
+ {
+  "id": 1972,
+  "ar": "فَارَ",
+  "tr": "kaynamak, coşmak, fışkırmak",
+  "dosya": "1972.webp",
+  "surum": "1972-tasan-sut3-a-11"
+ },
+ {
+  "id": 1975,
+  "ar": "فَتِيل",
+  "tr": "hurma çekirdeğinin yarığındaki ince iplik; zerre kadar şey",
+  "dosya": "1975.webp",
+  "surum": "1975-cekirdek-lifi3-a-13"
+ },
+ {
+  "id": 1976,
+  "ar": "فَجّ",
+  "tr": "geniş yol; iki dağ arasındaki geçit",
+  "dosya": "1976.webp",
+  "surum": "1976-dag-gecidi-a-12"
+ },
+ {
+  "id": 1977,
+  "ar": "فَرْد",
+  "tr": "tek, yalnız, tek başına",
+  "dosya": "1977.webp",
+  "surum": "1977-tek-basina-a-12"
  },
  {
   "id": 2199,
