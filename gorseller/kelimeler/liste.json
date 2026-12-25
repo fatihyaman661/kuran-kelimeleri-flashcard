@@ -427,6 +427,13 @@
   "surum": "514-kapida-a-12"
  },
  {
+  "id": 527,
+  "ar": "اشْتَرَى",
+  "tr": "satın almak; (karşılığında) tercih edip değişmek",
+  "dosya": "527.webp",
+  "surum": "527-karinca-pazar-arabasi-a-44"
+ },
+ {
   "id": 533,
   "ar": "كَتَمَ",
   "tr": "gizlemek, saklamak",
@@ -824,6 +831,13 @@
   "tr": "ağır; (söz) ağır, yükü büyük",
   "dosya": "1361.webp",
   "surum": "1361-agir-a-22"
+ },
+ {
+  "id": 1600,
+  "ar": "شَرَى",
+  "tr": "satmak; (nefsini) feda etmek; satın almak",
+  "dosya": "1600.webp",
+  "surum": "1600-sincap-esnaf-a-21"
  },
  {
   "id": 2509,
