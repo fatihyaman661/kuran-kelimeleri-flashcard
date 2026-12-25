@@ -136,7 +136,7 @@ Desteyi Anki'de kullanmak isteyenler için AnkiWeb'deki paylaşılan deste yayı
 - **Morfoloji verisi:** [Quranic Arabic Corpus](https://corpus.quran.com) — GNU General Public License. Düzeltilmiş ve Arapça harfe çevrilmiş sürümü [mustafa0x/quran-morphology](https://github.com/mustafa0x/quran-morphology) kullanılmıştır.
 - **Meal:** Elmalılı Muhammed Hamdi Yazır, *Hak Dini Kur'an Dili* meali (sadeleştirilmiş). Metin [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) üzerinden (`tur-elmallsadelesti1`) alınmıştır.
 - **Kelime açıklamaları:** Râğıb el-İsfahânî, *el-Müfredât fî Garîbi'l-Kur'ân*, thk. Safvân Adnân ed-Dâvûdî, Dâru'l-Kalem / ed-Dâru'ş-Şâmiyye, Dımaşk–Beyrut, 1412 h.
-- **Kıraat:** Mishary Rashid Alafasy; telifi okuyucusuna aittir, bu deponun lisansına dahil değildir. Kelime zamanları: [quran-align](https://github.com/cpfair/quran-align) (Collin Fair) — CC BY 4.0; [quranlab/quran-audio](https://huggingface.co/datasets/quranlab/quran-audio) üzerinden alınmış, biçimi değiştirilmiştir.
+- **Kıraat:** Mishary Rashid Alafasy (Hafs); kayıtlar [everyayah.com](https://everyayah.com)'dan iner. Telifi okuyucusuna aittir, bu deponun lisansına dahil değildir. Kelime zamanları: [quran-align](https://github.com/cpfair/quran-align) (Collin Fair) — CC BY 4.0; [quranlab/quran-audio](https://huggingface.co/datasets/quranlab/quran-audio) üzerinden alınmış, biçimi değiştirilmiştir.
 - **Fontlar:** Amiri ve Amiri Quran (Khaled Hosny) — SIL Open Font License 1.1. Amiri 1.000 sürümünün tam dosyaları ([aliftype/amiri](https://github.com/aliftype/amiri)) desteye ve uygulamaya gömülmüştür.
 - Kelimelerin Türkçe anlamları, çoğul/çekim bilgileri ve el-Müfredât alıntılarının Türkçe çevirileri yapay zekâ (Claude) ile hazırlanmıştır.
 

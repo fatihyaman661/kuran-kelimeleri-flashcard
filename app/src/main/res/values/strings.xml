@@ -263,7 +263,7 @@
     <string name="source_font">Yazı tipleri: Amiri ve Amiri Quran (Khaled Hosny), SIL Open Font License 1.1.</string>
     <string name="source_fsrs">Zamanlama: FSRS (Free Spaced Repetition Scheduler).</string>
     <string name="source_ai">Türkçe anlamlar, çekim bilgileri ve el-Müfredât çevirileri yapay zekâ (Claude) ile hazırlanmıştır.</string>
-    <string name="source_recitation">Kıraat: Mishary Rashid Alafasy (Hafs); kayıtlar everyayah.com\'dan iner, telifi okuyucusuna aittir. Kelime zamanları: quran-align (Collin Fair), CC BY 4.0.</string>
+    <string name="source_recitation">Kıraat: Kâri Mishary Rashid Alafasy (Hafs); kayıtlar everyayah.com\'dan iner, telifi okuyucusuna aittir. Kelime zamanları: quran-align (Collin Fair), CC BY 4.0.</string>
     <string name="about_license">Uygulama GNU GPLv3 lisanslıdır.</string>
     <string name="about_source_code">Kaynak kodu (GitHub)</string>
     <string name="about_privacy">Gizlilik politikası</string>

@@ -39,6 +39,7 @@ NASIL ÇALIŞIR
 • Yaklaşık 4.700 kelime, Kur'an'daki sıklık sırasıyla
 • Seviye tespiti: daha önce Arapça çalıştıysanız kısa bir test, bildiğiniz kelimeleri yeni kelimeler arasından çıkarır
 • Örnek ayetler: kelime ayette işaretli, altında Elmalılı Hamdi Yazır'ın sadeleştirilmiş meali
+• Kıraat: örnek ayetleri kâri Mishary Rashid Alafasy'den dinleme, okunan kelime ayette işaretlenir; ayet ilk dinleyişte iner, sonra internetsiz de çalar
 • el-Müfredât: Râğıb el-İsfahânî'nin Kur'an sözlüğünden kelimeyle ilgili bölüm ve Türkçe çevirisi
 • Çekim tabloları, kök ve Kur'an'da geçme sayıları
 • Istılahat: kart türlerini ve gramer terimlerini açıklayan aranabilir sözlük
@@ -57,7 +58,7 @@ GİZLİLİK
 Hesap açmanız gerekmez. Reklam, analiz ya da izleme yoktur. Çalışma kayıtlarınız yalnızca telefonunuzda durur.
 
 KAYNAKLAR
-Kur'an metni: Tanzil Project (Uthmani 1.0.2, CC BY-ND 3.0), değiştirilmeden kullanılmıştır. Morfoloji: Quranic Arabic Corpus. Meal: Elmalılı Muhammed Hamdi Yazır, Hak Dini Kur'an Dili (sadeleştirilmiş). Kelime açıklamaları: Râğıb el-İsfahânî, el-Müfredât fî Garîbi'l-Kur'ân. Türkçe anlamlar ve çeviriler yapay zekâ yardımıyla hazırlanmıştır; gördüğünüz hataları bildirirseniz düzeltilir.
+Kur'an metni: Tanzil Project (Uthmani 1.0.2, CC BY-ND 3.0), değiştirilmeden kullanılmıştır. Morfoloji: Quranic Arabic Corpus. Meal: Elmalılı Muhammed Hamdi Yazır, Hak Dini Kur'an Dili (sadeleştirilmiş). Kelime açıklamaları: Râğıb el-İsfahânî, el-Müfredât fî Garîbi'l-Kur'ân. Kıraat: Mishary Rashid Alafasy (Hafs), kayıtlar everyayah.com'dan iner; kelime zamanları quran-align (Collin Fair, CC BY 4.0). Türkçe anlamlar ve çeviriler yapay zekâ yardımıyla hazırlanmıştır; gördüğünüz hataları bildirirseniz düzeltilir.
 
 Uygulama açık kaynaklıdır (GNU GPLv3): github.com/fatihyaman661/kuran-kelimeleri-flashcard
 
@@ -86,7 +87,7 @@ görüntüler başlıklı 1080×1920 çerçevelere yerleştirildi.
 | İçerik derecelendirmesi | Kategori: Referans, Haber veya Eğitim. Şiddet, cinsellik, küfür, uyuşturucu, kumar: hayır. Kullanıcılar arası etkileşim, konum paylaşımı, dijital satın alma: hayır. |
 | Hedef kitle | 13–15, 16–17, 18 ve üzeri (13 yaş altı seçilirse Aileler politikası devreye girer). Çocuklara hitap ediyor mu: hayır. |
 | Haber uygulaması | Hayır |
-| Veri güvenliği | Uygulama kullanıcı verisi toplamıyor ve paylaşmıyor → "Hayır". (Deste güncellemesi isteğe kimlik eklemez; Android yedeği Google'ın hizmetidir, geliştirici toplamaz.) |
+| Veri güvenliği | Uygulama kullanıcı verisi toplamıyor ve paylaşmıyor → "Hayır". (Deste güncellemesi ve everyayah.com'dan inen ayet sesleri isteğe kimlik eklemez; Android yedeği Google'ın hizmetidir, geliştirici toplamaz.) |
 | Reklam kimliği | Kullanmıyor (manifestte `AD_ID` izni yok; tek izin `INTERNET`) |
 | Devlet uygulaması / Finans / Sağlık | Hayır |
 

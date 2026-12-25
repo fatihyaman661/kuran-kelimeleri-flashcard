@@ -123,6 +123,7 @@ Daha önce Arapça çalışmış kullanıcı baştaki bildiği kelimelerle uğra
 - Repo GPLv3. Eklenecek kütüphanelerin lisansı GPLv3 ile uyumlu olmalı (FSRS kütüphaneleri genelde MIT, uyumlu).
 - Tanzil metni (Uthmani 1.0.2) değiştirilmeden kullanılmalı ve kaynak gösterilmeli (CC BY-ND 3.0).
 - Quranic Arabic Corpus verisi GPL; kaynak gösterilmeli.
+- Örnek ayetlerin kıraati Mishary Rashid Alafasy'nindir (Hafs), telifi kendisine aittir. Kayıtlar depoya ya da APK'ya konmaz, everyayah.com'dan iner. Kelime zamanları quran-align'dan (Collin Fair, CC BY 4.0); kaynak gösterilmeli.
 - Destede ayrıca Elmalılı meali (sadeleştirilmiş), el-Müfredât (Safvân ed-Dâvûdî tahkiki) alıntıları ve Amiri / Amiri Quran fontları (SIL OFL 1.1) kullanılıyor; README'deki kaynaklar listesi güncel tutulmalı. Hakkında ekranında da bu kaynaklar gösterilmeli.
 
 ## Çalışma düzeni
