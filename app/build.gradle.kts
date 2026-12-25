@@ -87,7 +87,7 @@ android {
     }
 }
 
-// Uygulamayla gelen deste ve ıstılahat: data/deck.db.gz ile data/istilahat.md derleme sırasında assets'e
+// Uygulamayla gelen deste, ıstılahat ve kıraat zamanları: data/ altındaki dosyalar derleme sırasında assets'e
 // kopyalanır, depoda tek kopya kalır.
 abstract class BundleDeckTask : DefaultTask() {
     @get:InputFile
@@ -97,6 +97,10 @@ abstract class BundleDeckTask : DefaultTask() {
     @get:InputFile
     @get:PathSensitive(PathSensitivity.NONE)
     abstract val glossary: RegularFileProperty
+
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.NONE)
+    abstract val recitationTimings: RegularFileProperty
 
     @get:OutputDirectory
     abstract val outputDir: DirectoryProperty
@@ -108,12 +112,14 @@ abstract class BundleDeckTask : DefaultTask() {
         out.mkdirs()
         deck.get().asFile.copyTo(out.resolve("deck.db.gz"))
         glossary.get().asFile.copyTo(out.resolve("istilahat.md"))
+        recitationTimings.get().asFile.copyTo(out.resolve("kiraat-zamanlari.txt"))
     }
 }
 
 val bundleDeck = tasks.register<BundleDeckTask>("bundleDeck") {
     deck.set(rootProject.layout.projectDirectory.file("data/deck.db.gz"))
     glossary.set(rootProject.layout.projectDirectory.file("data/istilahat.md"))
+    recitationTimings.set(rootProject.layout.projectDirectory.file("data/kiraat-zamanlari.txt"))
 }
 
 androidComponents {

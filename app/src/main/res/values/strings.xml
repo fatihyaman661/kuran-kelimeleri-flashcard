@@ -100,6 +100,10 @@
     <string name="section_examples">Örnekler</string>
     <string name="section_mufredat">el-Müfredât (Râğıb el-İsfahânî)</string>
     <string name="show_all_examples">Bütün örnekler (%1$d)</string>
+    <string name="recite_play">Kıraati dinle</string>
+    <string name="recite_stop">Kıraati durdur</string>
+    <string name="recite_offline">İnternet yok. Bu ayetin kıraati henüz inmediği için çalınamıyor.</string>
+    <string name="recite_failed">Kıraat şu anda indirilemedi. Biraz sonra yeniden dene.</string>
     <string name="show_less">Daha az göster</string>
     <string name="show">Göster</string>
     <string name="hide">Gizle</string>
@@ -259,6 +263,7 @@
     <string name="source_font">Yazı tipleri: Amiri ve Amiri Quran (Khaled Hosny), SIL Open Font License 1.1.</string>
     <string name="source_fsrs">Zamanlama: FSRS (Free Spaced Repetition Scheduler).</string>
     <string name="source_ai">Türkçe anlamlar, çekim bilgileri ve el-Müfredât çevirileri yapay zekâ (Claude) ile hazırlanmıştır.</string>
+    <string name="source_recitation">Kıraat: Mishary Rashid Alafasy (Hafs); kayıtlar everyayah.com\'dan iner, telifi okuyucusuna aittir. Kelime zamanları: quran-align (Collin Fair), CC BY 4.0.</string>
     <string name="about_license">Uygulama GNU GPLv3 lisanslıdır.</string>
     <string name="about_source_code">Kaynak kodu (GitHub)</string>
     <string name="about_privacy">Gizlilik politikası</string>

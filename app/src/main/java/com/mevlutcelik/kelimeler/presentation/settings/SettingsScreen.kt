@@ -476,6 +476,7 @@ private fun AboutSection() {
         Text(stringResource(R.string.about_sources), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
         listOf(
             R.string.source_tanzil, R.string.source_corpus, R.string.source_meal, R.string.source_mufredat,
+            R.string.source_recitation,
             R.string.source_font, R.string.source_fsrs, R.string.source_ai,
         ).forEach {
             Text(stringResource(it), style = MaterialTheme.typography.bodySmall, color = OnSurfaceMuted, modifier = Modifier.padding(top = 4.dp))

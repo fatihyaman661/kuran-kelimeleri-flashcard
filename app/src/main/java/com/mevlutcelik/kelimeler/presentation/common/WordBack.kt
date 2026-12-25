@@ -46,6 +46,9 @@ import com.mevlutcelik.kelimeler.data.deck.TableCell
 import com.mevlutcelik.kelimeler.data.deck.WordDetails
 import com.mevlutcelik.kelimeler.data.deck.WordForm
 import com.mevlutcelik.kelimeler.data.local.WordEntity
+import com.mevlutcelik.kelimeler.data.recitation.Recitation
+import com.mevlutcelik.kelimeler.data.recitation.VerseRef
+import com.mevlutcelik.kelimeler.data.recitation.wordRange
 import com.mevlutcelik.kelimeler.presentation.theme.AccentGold
 import com.mevlutcelik.kelimeler.presentation.theme.ArabicStyles
 import com.mevlutcelik.kelimeler.presentation.theme.KelimelerColors
@@ -218,17 +221,29 @@ private fun Examples(examples: List<Example>, initial: Int) {
     }
 }
 
-/** Örnek ayetin Arapçası, kelime vurgulu. Zorlanan kelimede kartın önünde meal olmadan ipucu olarak da kullanılır. */
+/**
+ * Örnek ayetin Arapçası, kelime vurgulu. Zorlanan kelimede kartın önünde meal olmadan ipucu olarak da kullanılır.
+ * [recitedWord]: kıraatte o an okunan kelimenin sırası; kartın yeşil kelimesiyle karışmasın diye zemini boyanır.
+ */
 @Composable
-fun ExampleVerse(example: Example, modifier: Modifier = Modifier, style: TextStyle = ArabicStyles.Verse) {
+fun ExampleVerse(
+    example: Example,
+    modifier: Modifier = Modifier,
+    style: TextStyle = ArabicStyles.Verse,
+    recitedWord: Int? = null,
+) {
     val highlight = KelimelerColors.Highlight
-    val verse = remember(example, highlight) {
+    val recitedBackground = AccentGold.copy(alpha = 0.28f)
+    val verse = remember(example, highlight, recitedWord, recitedBackground) {
         buildAnnotatedString {
             append(example.ar)
             example.highlights.forEach { (start, end) ->
                 val s = start.coerceIn(0, example.ar.length)
                 val e = end.coerceIn(s, example.ar.length)
                 addStyle(SpanStyle(color = highlight), s, e)
+            }
+            recitedWord?.let { wordRange(example.ar, it) }?.let { range ->
+                addStyle(SpanStyle(background = recitedBackground), range.first, range.last + 1)
             }
         }
     }
@@ -237,8 +252,10 @@ fun ExampleVerse(example: Example, modifier: Modifier = Modifier, style: TextSty
 
 @Composable
 private fun ExampleView(example: Example) {
+    val verse = remember(example) { VerseRef.ofSource(example.source) }
+    val recitation = rememberRecitation(verse)
     Column(Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 6.dp)) {
-        ExampleVerse(example, Modifier.fillMaxWidth())
+        ExampleVerse(example, Modifier.fillMaxWidth(), recitedWord = (recitation as? Recitation.Playing)?.word)
         example.form?.let { form ->
             Text(
                 buildAnnotatedString {
@@ -250,24 +267,27 @@ private fun ExampleView(example: Example) {
             )
         }
         val highlight = KelimelerColors.Highlight
-        Text(
-            buildAnnotatedString {
-                append(example.tr)
-                // Ayette vurgulanan kelimenin mealdeki karşılığı (yalnızca yapı kelimelerinde işaretli).
-                example.trHighlights.forEach { (start, end) ->
-                    val s = start.coerceIn(0, example.tr.length)
-                    val e = end.coerceIn(s, example.tr.length)
-                    addStyle(SpanStyle(color = highlight), s, e)
-                }
-                example.source?.let {
-                    append("  ")
-                    withStyle(SpanStyle(color = AccentGold, fontSize = 12.sp)) { append("($it)") }
-                }
-            },
-            style = MaterialTheme.typography.bodyMedium,
-            color = TranslationColor,
-            modifier = Modifier.padding(top = 2.dp),
-        )
+        Row(Modifier.fillMaxWidth()) {
+            Text(
+                buildAnnotatedString {
+                    append(example.tr)
+                    // Ayette vurgulanan kelimenin mealdeki karşılığı (yalnızca yapı kelimelerinde işaretli).
+                    example.trHighlights.forEach { (start, end) ->
+                        val s = start.coerceIn(0, example.tr.length)
+                        val e = end.coerceIn(s, example.tr.length)
+                        addStyle(SpanStyle(color = highlight), s, e)
+                    }
+                    example.source?.let {
+                        append("  ")
+                        withStyle(SpanStyle(color = AccentGold, fontSize = 12.sp)) { append("($it)") }
+                    }
+                },
+                style = MaterialTheme.typography.bodyMedium,
+                color = TranslationColor,
+                modifier = Modifier.weight(1f).padding(top = 2.dp),
+            )
+            verse?.let { ReciteButton(it, recitation) }
+        }
     }
 }
 

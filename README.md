@@ -9,6 +9,7 @@ Kur'an-ı Kerim'de geçen kelimeleri aralıklı tekrar (spaced repetition) yönt
 - **FSRS zamanlama:** Anki'nin de kullandığı FSRS algoritmasıyla tekrar planlama, hedef hatırlama oranı (desired retention) ayarlanabilir
 - **Tek deste, otomatik güncelleme:** Kelime listesi bu repodan çekilir; liste güncellendiğinde uygulama güncellemesi beklemeden yeni kelimeler gelir, ilerleme korunur
 - **Çevrimdışı çalışma:** Tekrarlar internet olmadan yapılabilir
+- **Kıraat:** Örnek ayetler Mishary Rashid Alafasy'den dinlenir, okunan kelime işaretlenir; ayet ilk dinleyişte iner
 - **Senkron ve yedek:** Google hesabıyla giriş yaparak ilerlemeyi cihazlar arasında senkronlama; ilerlemeyi dosya olarak dışa/içe aktarma
 - **Anki'den geçiş:** Anki'deki çalışma geçmişini içe aktarma
 - **Askıya alma:** Bilinen kelimeyi (ال, و, مِن gibi) çalışmadan çıkarma; ilerlemede bilinen kelime sayılır
@@ -76,6 +77,13 @@ dosyasından gelir. Dosya GitHub'da doğrudan düzenlenebilir; biçim dosyanın 
 değişiklik uygulamalara açılışta (ya da Ayarlar → Deste → Güncellemeleri kontrol et ile) iner, yeni sürüm gerekmez.
 Yeni bir derleme de dosyayı APK'nın içine koyar. `./gradlew :app:testDebugUnitTest` dosyanın düzgün yazıldığını denetler.
 
+## Kıraat
+
+Örnek ayetlerin yanındaki düğme Mishary Rashid Alafasy'nin kıraatini (Hafs, 64 kbps) çalar. Ses dosyaları depoda ya da APK'da
+yoktur: yalnızca dinlenen ayet [everyayah.com](https://everyayah.com)'dan iner, telefonun önbelleğinde en çok 100 MB birikir,
+inmiş ayet internetsiz de çalar. Okunan kelimenin zamanı [`data/kiraat-zamanlari.txt`](data/kiraat-zamanlari.txt) dosyasından
+gelir; dosyayı `scripts/build_recitation.py` üretir (kaynağı betiğin başında).
+
 ## Senkron sunucusu (isteğe bağlı)
 
 Sunucu tanımlanmamış bir derlemede uygulama tamamen çevrimdışı çalışır, Ayarlar'da senkron kapalı görünür.
@@ -128,6 +136,7 @@ Desteyi Anki'de kullanmak isteyenler için AnkiWeb'deki paylaşılan deste yayı
 - **Morfoloji verisi:** [Quranic Arabic Corpus](https://corpus.quran.com) — GNU General Public License. Düzeltilmiş ve Arapça harfe çevrilmiş sürümü [mustafa0x/quran-morphology](https://github.com/mustafa0x/quran-morphology) kullanılmıştır.
 - **Meal:** Elmalılı Muhammed Hamdi Yazır, *Hak Dini Kur'an Dili* meali (sadeleştirilmiş). Metin [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) üzerinden (`tur-elmallsadelesti1`) alınmıştır.
 - **Kelime açıklamaları:** Râğıb el-İsfahânî, *el-Müfredât fî Garîbi'l-Kur'ân*, thk. Safvân Adnân ed-Dâvûdî, Dâru'l-Kalem / ed-Dâru'ş-Şâmiyye, Dımaşk–Beyrut, 1412 h.
+- **Kıraat:** Mishary Rashid Alafasy; telifi okuyucusuna aittir, bu deponun lisansına dahil değildir. Kelime zamanları: [quran-align](https://github.com/cpfair/quran-align) (Collin Fair) — CC BY 4.0; [quranlab/quran-audio](https://huggingface.co/datasets/quranlab/quran-audio) üzerinden alınmış, biçimi değiştirilmiştir.
 - **Fontlar:** Amiri ve Amiri Quran (Khaled Hosny) — SIL Open Font License 1.1. Amiri 1.000 sürümünün tam dosyaları ([aliftype/amiri](https://github.com/aliftype/amiri)) desteye ve uygulamaya gömülmüştür.
 - Kelimelerin Türkçe anlamları, çoğul/çekim bilgileri ve el-Müfredât alıntılarının Türkçe çevirileri yapay zekâ (Claude) ile hazırlanmıştır.
 
