@@ -7,6 +7,13 @@
   "surum": "6-den-a-21"
  },
  {
+  "id": 7,
+  "ar": "اللّٰه",
+  "tr": "Allah: tek ve gerçek ilahın, âlemlerin Rabbinin özel adı",
+  "dosya": "7.webp",
+  "surum": "7-kufi-1"
+ },
+ {
   "id": 13,
   "ar": "فِي",
   "tr": "-de, içinde; hakkında; -e (yönelme); sebebiyle",
@@ -19,6 +26,13 @@
   "tr": "üzerine, üstünde; -e karşı, aleyhine; -e rağmen; gereği",
   "dosya": "18.webp",
   "surum": "18-ustunde-a-11"
+ },
+ {
+  "id": 27,
+  "ar": "رَبّ",
+  "tr": "Rab, terbiye edip yetiştiren; sahip, efendi",
+  "dosya": "27.webp",
+  "surum": "27-kufi-1"
  },
  {
   "id": 28,
@@ -70,11 +84,25 @@
   "surum": "97-beraber-a-11"
  },
  {
+  "id": 98,
+  "ar": "عَلِيم",
+  "tr": "her şeyi bilen (Allah); çok bilgili, bilgin",
+  "dosya": "98.webp",
+  "surum": "98-kufi-1"
+ },
+ {
   "id": 122,
   "ar": "أَرْسَلَ",
   "tr": "göndermek; salıvermek, serbest bırakmak; (rüzgâr, yağmur) salmak",
   "dosya": "122.webp",
   "surum": "122-gondermek-a-12"
+ },
+ {
+  "id": 133,
+  "ar": "رَحِيم",
+  "tr": "çok merhametli, esirgeyici (Rahîm)",
+  "dosya": "133.webp",
+  "surum": "133-kufi-1"
  },
  {
   "id": 140,
@@ -84,6 +112,13 @@
   "surum": "140-bulmak-a-11"
  },
  {
+  "id": 144,
+  "ar": "عَزِيز",
+  "tr": "mutlak galip, yenilmez; değerli; ağır/zor gelen; (Mısır) Azîzi",
+  "dosya": "144.webp",
+  "surum": "144-kufi-1"
+ },
+ {
   "id": 145,
   "ar": "أَخْرَجَ",
   "tr": "çıkarmak; (yurdundan) sürmek; (bitki) bitirmek, var etmek",
@@ -91,11 +126,25 @@
   "surum": "145-cikarmak-a-12"
  },
  {
+  "id": 147,
+  "ar": "حَكِيم",
+  "tr": "hikmet sahibi, her işi yerinde olan; hikmetli (Kur'an); muhkem",
+  "dosya": "147.webp",
+  "surum": "147-kufi-1"
+ },
+ {
   "id": 150,
   "ar": "أَكَلَ",
   "tr": "yemek; (malı) haksız yere yemek, tüketmek",
   "dosya": "150.webp",
   "surum": "150-yemek-a-11"
+ },
+ {
+  "id": 154,
+  "ar": "غَفُور",
+  "tr": "çok bağışlayan (Allah'ın sıfatı)",
+  "dosya": "154.webp",
+  "surum": "154-kufi-1"
  },
  {
   "id": 161,
@@ -175,11 +224,25 @@
   "surum": "229-su-a-22"
  },
  {
+  "id": 235,
+  "ar": "وَاحِد",
+  "tr": "bir, tek; (Allah) Vâhid: bir olan, eşi ve parçası olmayan",
+  "dosya": "235.webp",
+  "surum": "235-kufi-1"
+ },
+ {
   "id": 244,
   "ar": "جَرَى",
   "tr": "akmak; (gemi, güneş vb.) akıp gitmek, seyretmek",
   "dosya": "244.webp",
   "surum": "244-akmak-a-11"
+ },
+ {
+  "id": 245,
+  "ar": "رَحْمٰن",
+  "tr": "Rahmân; rahmeti her şeyi kuşatan (Allah)",
+  "dosya": "245.webp",
+  "surum": "245-kufi-1"
  },
  {
   "id": 247,
@@ -217,6 +280,13 @@
   "surum": "261-cikmak-a-11"
  },
  {
+  "id": 269,
+  "ar": "بَصِير",
+  "tr": "her şeyi gören (Allah); gören, basiretli",
+  "dosya": "269.webp",
+  "surum": "269-kufi-1"
+ },
+ {
   "id": 270,
   "ar": "تَحْتَ",
   "tr": "alt, altında",
@@ -243,6 +313,27 @@
   "tr": "ev, yurt; diyar, memleket; (dünya/ahiret) yurdu",
   "dosya": "286.webp",
   "surum": "286-avlulu-ev-a-12"
+ },
+ {
+  "id": 291,
+  "ar": "سَمِيع",
+  "tr": "işiten, her şeyi işiten (es-Semî')",
+  "dosya": "291.webp",
+  "surum": "291-kufi-1"
+ },
+ {
+  "id": 299,
+  "ar": "خَبِير",
+  "tr": "her şeyden haberdar, işlerin iç yüzünü bilen (Allah)",
+  "dosya": "299.webp",
+  "surum": "299-kufi-1"
+ },
+ {
+  "id": 301,
+  "ar": "قَدِير",
+  "tr": "her şeye gücü yeten, kadir (Allah)",
+  "dosya": "301.webp",
+  "surum": "301-kufi-1"
  },
  {
   "id": 312,
@@ -371,11 +462,25 @@
   "surum": "475-daha-buyuk-a-12"
  },
  {
+  "id": 479,
+  "ar": "حَيّ",
+  "tr": "diri, canlı; (Allah için) ölümü olmayan, el-Hayy",
+  "dosya": "479.webp",
+  "surum": "479-kufi-1"
+ },
+ {
   "id": 481,
   "ar": "طَعَام",
   "tr": "yemek, yiyecek; yedirme, doyurma",
   "dosya": "481.webp",
   "surum": "481-yiyecek-a-11"
+ },
+ {
+  "id": 483,
+  "ar": "غَنِيّ",
+  "tr": "zengin; hiçbir şeye muhtaç olmayan (Allah)",
+  "dosya": "483.webp",
+  "surum": "483-kufi-1"
  },
  {
   "id": 486,
@@ -511,6 +616,13 @@
   "surum": "610-meyve-dalda-a-11"
  },
  {
+  "id": 611,
+  "ar": "حَمِيد",
+  "tr": "övülmeye layık, her işi övülen",
+  "dosya": "611.webp",
+  "surum": "611-kufi-1"
+ },
+ {
   "id": 612,
   "ar": "حَوْل",
   "tr": "çevre, etraf (zarf); yıl, sene",
@@ -581,6 +693,13 @@
   "surum": "647-korumak-a-11"
  },
  {
+  "id": 659,
+  "ar": "حَلِيم",
+  "tr": "yumuşak huylu, hilm sahibi; (Allah) cezada acele etmeyen",
+  "dosya": "659.webp",
+  "surum": "659-kufi-1"
+ },
+ {
   "id": 662,
   "ar": "شَرِبَ",
   "tr": "içmek",
@@ -593,6 +712,13 @@
   "tr": "yapmak, imal etmek; işlemek (amel)",
   "dosya": "666.webp",
   "surum": "666-yapmak-a-22"
+ },
+ {
+  "id": 672,
+  "ar": "مَلِك",
+  "tr": "hükümdar, kral; (Allah) mutlak hükümran",
+  "dosya": "672.webp",
+  "surum": "672-kufi-1"
  },
  {
   "id": 692,
@@ -649,6 +775,34 @@
   "tr": "yıldız; gövdesiz bitki (ot)",
   "dosya": "740.webp",
   "surum": "740-yildiz-a-21"
+ },
+ {
+  "id": 746,
+  "ar": "وَاسِع",
+  "tr": "geniş; (Allah) Vâsi': lütfu, kudreti ve ilmi geniş olan",
+  "dosya": "746.webp",
+  "surum": "746-kufi-1"
+ },
+ {
+  "id": 763,
+  "ar": "تَوَّاب",
+  "tr": "tövbeleri çokça kabul eden (Allah); çok tövbe eden (kul)",
+  "dosya": "763.webp",
+  "surum": "763-kufi-1"
+ },
+ {
+  "id": 767,
+  "ar": "حَفِيظ",
+  "tr": "koruyan, gözetleyen; bekçi, sorumlu; (emirleri) koruyan",
+  "dosya": "767.webp",
+  "surum": "767-kufi-1"
+ },
+ {
+  "id": 770,
+  "ar": "خَالِق",
+  "tr": "yaratan (Allah); takdir eden",
+  "dosya": "770.webp",
+  "surum": "770-kufi-1"
  },
  {
   "id": 771,
@@ -721,6 +875,13 @@
   "surum": "809-insa-etmek-a-22"
  },
  {
+  "id": 814,
+  "ar": "رَءُوف",
+  "tr": "çok şefkatli, çok esirgeyici (Allah'ın ismi)",
+  "dosya": "814.webp",
+  "surum": "814-kufi-1"
+ },
+ {
   "id": 817,
   "ar": "شَرَاب",
   "tr": "içecek, şerbet",
@@ -733,6 +894,13 @@
   "tr": "mühürlemek (kalpleri)",
   "dosya": "821.webp",
   "surum": "821-muhurlemek-a-12"
+ },
+ {
+  "id": 826,
+  "ar": "عَلِيّ",
+  "tr": "yüce, çok yüksek (Allah'ın ismi); yüce mertebeli",
+  "dosya": "826.webp",
+  "surum": "826-kufi-1"
  },
  {
   "id": 829,
@@ -749,11 +917,25 @@
   "surum": "830-meyve-sepeti-a-12"
  },
  {
+  "id": 833,
+  "ar": "قَوِيّ",
+  "tr": "güçlü, kuvvetli (Allah'ın ismi)",
+  "dosya": "833.webp",
+  "surum": "833-kufi-1"
+ },
+ {
   "id": 842,
   "ar": "نَخْل",
   "tr": "hurma ağaçları, hurmalık",
   "dosya": "842.webp",
   "surum": "842-hurmalik-a-13"
+ },
+ {
+  "id": 852,
+  "ar": "مُحِيط",
+  "tr": "kuşatan; (ilim ve kudretiyle) her şeyi kuşatan",
+  "dosya": "852.webp",
+  "surum": "852-kufi-1"
  },
  {
   "id": 855,
@@ -994,6 +1176,13 @@
   "surum": "1135-sigmamak-a-11"
  },
  {
+  "id": 1154,
+  "ar": "لَطِيفٌ",
+  "tr": "lütufkâr; ince işleri bilen; latif, şefkatli",
+  "dosya": "1154.webp",
+  "surum": "1154-kufi-1"
+ },
+ {
   "id": 1155,
   "ar": "مَطَرٌ",
   "tr": "yağmur; (azap olarak yağdırılan) taş yağmuru",
@@ -1064,6 +1253,13 @@
   "surum": "1246-golgelik-a-13"
  },
  {
+  "id": 1260,
+  "ar": "فَاطِر",
+  "tr": "(göklerin ve yerin) yaratıcısı, yoktan var eden",
+  "dosya": "1260.webp",
+  "surum": "1260-kufi-1"
+ },
+ {
   "id": 1261,
   "ar": "فَجْر",
   "tr": "tan yeri ağarması, şafak, fecir; sabah (namazı) vakti",
@@ -1097,6 +1293,13 @@
   "tr": "gömlek",
   "dosya": "1271.webp",
   "surum": "1271-gomlek-a-12"
+ },
+ {
+  "id": 1272,
+  "ar": "قَهَّار",
+  "tr": "her şeye galip gelen, kahreden (Allah'ın ismi)",
+  "dosya": "1272.webp",
+  "surum": "1272-kufi-1"
  },
  {
   "id": 1274,
@@ -1197,6 +1400,13 @@
   "surum": "1335-yarismak-kus-a-36"
  },
  {
+  "id": 1340,
+  "ar": "اللّٰهُمَّ",
+  "tr": "Allah'ım!",
+  "dosya": "1340.webp",
+  "surum": "1340-kufi-1"
+ },
+ {
   "id": 1341,
   "ar": "انْشَقَّ",
   "tr": "yarılmak, ikiye ayrılmak",
@@ -1295,6 +1505,20 @@
   "surum": "1396-eslestirmek-a-13"
  },
  {
+  "id": 1423,
+  "ar": "عَفُوّ",
+  "tr": "çok affedici (Allah'ın sıfatı)",
+  "dosya": "1423.webp",
+  "surum": "1423-kufi-1"
+ },
+ {
+  "id": 1428,
+  "ar": "غَفَّار",
+  "tr": "çok çok bağışlayan (Allah)",
+  "dosya": "1428.webp",
+  "surum": "1428-kufi-1"
+ },
+ {
   "id": 1432,
   "ar": "فَرَقَ",
   "tr": "ayırmak, yarmak; (hükmü) ayırıp belirlemek; (فَرِقَ يَفْرَقُ) korkmak",
@@ -1335,6 +1559,13 @@
   "tr": "yükselmek, yukarı çıkmak",
   "dosya": "1485.webp",
   "surum": "1485-yukselmek-a-12"
+ },
+ {
+  "id": 1500,
+  "ar": "أَرْحَم",
+  "tr": "en merhametli",
+  "dosya": "1500.webp",
+  "surum": "1500-kufi-1"
  },
  {
   "id": 1504,
@@ -1384,6 +1615,13 @@
   "tr": "geçmek, aşmak; (birini bir yerden) geçirmek",
   "dosya": "1557.webp",
   "surum": "1557-asmak-a-11"
+ },
+ {
+  "id": 1566,
+  "ar": "حَسِيب",
+  "tr": "hesap gören, hesaba çeken; gözetici, yeterli",
+  "dosya": "1566.webp",
+  "surum": "1566-kufi-1"
  },
  {
   "id": 1567,
@@ -1491,6 +1729,13 @@
   "surum": "1619-hurma-tomurcugu-a-12"
  },
  {
+  "id": 1629,
+  "ar": "عَلَّام",
+  "tr": "(gaybları) hakkıyla bilen, çok iyi bilen",
+  "dosya": "1629.webp",
+  "surum": "1629-kufi-1"
+ },
+ {
   "id": 1630,
   "ar": "عَمَرَ",
   "tr": "imar etmek, bayındır kılmak; (mescidi) şenlendirmek",
@@ -1533,11 +1778,25 @@
   "surum": "1653-yirtmak-a-13"
  },
  {
+  "id": 1668,
+  "ar": "مَجِيدٌ",
+  "tr": "şanı yüce, şerefli, cömertliği bol (Allah); şerefli (Kur'an)",
+  "dosya": "1668.webp",
+  "surum": "1668-kufi-1"
+ },
+ {
   "id": 1673,
   "ar": "مَعِين",
   "tr": "(göz önünde) akan su, pınar suyu",
   "dosya": "1673.webp",
   "surum": "1673-pinar-a-13"
+ },
+ {
+  "id": 1693,
+  "ar": "مُقْتَدِر",
+  "tr": "her şeye gücü yeten, muktedir",
+  "dosya": "1693.webp",
+  "surum": "1693-kufi-1"
  },
  {
   "id": 1696,
@@ -1657,6 +1916,13 @@
   "tr": "dağılmak, (etrafından) dağılıp gitmek",
   "dosya": "1808.webp",
   "surum": "1808-dagilip-gitmek-a-12"
+ },
+ {
+  "id": 1809,
+  "ar": "بَارِئ",
+  "tr": "yoktan var eden, yaratan (Allah)",
+  "dosya": "1809.webp",
+  "surum": "1809-kufi-1"
  },
  {
   "id": 1815,
@@ -1939,6 +2205,13 @@
   "surum": "1993-ev-temeli2-a-12"
  },
  {
+  "id": 1995,
+  "ar": "قَيُّوم",
+  "tr": "her şeyi ayakta tutan, varlığı kendinden olan (Allah)",
+  "dosya": "1995.webp",
+  "surum": "1995-kufi-1"
+ },
+ {
   "id": 1999,
   "ar": "قِرْد",
   "tr": "maymun",
@@ -1967,11 +2240,25 @@
   "surum": "2012-alev-a-13"
  },
  {
+  "id": 2014,
+  "ar": "مَتِينٌ",
+  "tr": "sağlam, çetin, güçlü (tuzak; Allah'ın sıfatı olarak: kuvveti çok sağlam)",
+  "dosya": "2014.webp",
+  "surum": "2014-kufi-1"
+ },
+ {
   "id": 2033,
   "ar": "مِفْتَح",
   "tr": "anahtar; (çoğ.) hazineler, hazine anahtarları",
   "dosya": "2033.webp",
   "surum": "2033-anahtar2-a-13"
+ },
+ {
+  "id": 2063,
+  "ar": "مُنْتَقِم",
+  "tr": "intikam alan, cezalandıran",
+  "dosya": "2063.webp",
+  "surum": "2063-kufi-1"
  },
  {
   "id": 2068,
@@ -2000,6 +2287,13 @@
   "tr": "tartmak; tartıp vermek",
   "dosya": "2091.webp",
   "surum": "2091-mutfak-terazisi-a-13"
+ },
+ {
+  "id": 2094,
+  "ar": "وَهَّاب",
+  "tr": "çok bağışlayan, karşılıksız veren (Allah'ın ismi: el-Vehhâb)",
+  "dosya": "2094.webp",
+  "surum": "2094-kufi-1"
  },
  {
   "id": 2096,
@@ -2056,6 +2350,13 @@
   "tr": "meyve vermek, ürün vermek",
   "dosya": "2159.webp",
   "surum": "2159-limon-agaci-a-12"
+ },
+ {
+  "id": 2161,
+  "ar": "أَحْكَم",
+  "tr": "en iyi hüküm veren, hükmü en sağlam olan",
+  "dosya": "2161.webp",
+  "surum": "2161-kufi-1"
  },
  {
   "id": 2167,
@@ -2126,6 +2427,13 @@
   "tr": "sıyrılmak, soyulup çıkmak; (aylar) çıkıp geçmek",
   "dosya": "2262.webp",
   "surum": "2262-yilan-gomlegi-a-11"
+ },
+ {
+  "id": 2268,
+  "ar": "بَدِيع",
+  "tr": "eşsiz ve örneksiz yaratan; benzersiz",
+  "dosya": "2268.webp",
+  "surum": "2268-kufi-1"
  },
  {
   "id": 2277,
@@ -2233,11 +2541,53 @@
   "surum": "2353-duvar-a-12"
  },
  {
+  "id": 2358,
+  "ar": "حَاسِب",
+  "tr": "hesap gören, hesaplayan",
+  "dosya": "2358.webp",
+  "surum": "2358-kufi-1"
+ },
+ {
+  "id": 2387,
+  "ar": "خَلَّاق",
+  "tr": "çok yaratan, durmadan yaratan (Allah)",
+  "dosya": "2387.webp",
+  "surum": "2387-kufi-1"
+ },
+ {
   "id": 2509,
   "ar": "ضَيِّقٌ",
   "tr": "dar",
   "dosya": "2509.webp",
   "surum": "2509-dar-a-33"
+ },
+ {
+  "id": 2566,
+  "ar": "غَافِر",
+  "tr": "bağışlayan",
+  "dosya": "2566.webp",
+  "surum": "2566-kufi-1"
+ },
+ {
+  "id": 2581,
+  "ar": "فَالِق",
+  "tr": "yaran, (tohumu ve sabahı) yarıp çıkaran",
+  "dosya": "2581.webp",
+  "surum": "2581-kufi-1"
+ },
+ {
+  "id": 2585,
+  "ar": "فَعَّال",
+  "tr": "(dilediğini) mutlaka yapan, çok yapan",
+  "dosya": "2585.webp",
+  "surum": "2585-kufi-1"
+ },
+ {
+  "id": 2599,
+  "ar": "قُدُّوس",
+  "tr": "her türlü eksiklikten münezzeh, tertemiz (Allah)",
+  "dosya": "2599.webp",
+  "surum": "2599-kufi-1"
  },
  {
   "id": 2609,
@@ -2247,11 +2597,60 @@
   "surum": "2609-cok-olmak-a-11"
  },
  {
+  "id": 2688,
+  "ar": "مُجِيب",
+  "tr": "icabet eden, duayı kabul eden",
+  "dosya": "2688.webp",
+  "surum": "2688-kufi-1"
+ },
+ {
+  "id": 2692,
+  "ar": "مُحْيِي",
+  "tr": "dirilten, hayat veren (Allah)",
+  "dosya": "2692.webp",
+  "surum": "2692-kufi-1"
+ },
+ {
+  "id": 2699,
+  "ar": "مُسْتَعَان",
+  "tr": "kendisinden yardım dilenen (Allah)",
+  "dosya": "2699.webp",
+  "surum": "2699-kufi-1"
+ },
+ {
+  "id": 2721,
+  "ar": "مُهَيْمِنٌ",
+  "tr": "gözetip koruyan, denetleyen; (el-Müheymin) Allah'ın ismi",
+  "dosya": "2721.webp",
+  "surum": "2721-kufi-1"
+ },
+ {
+  "id": 2765,
+  "ar": "وَدُود",
+  "tr": "çok seven, sevgisi bol; (Allah) Vedûd: kullarını seven ve sevilen",
+  "dosya": "2765.webp",
+  "surum": "2765-kufi-1"
+ },
+ {
   "id": 3039,
   "ar": "تَزَيَّنَ",
   "tr": "süslenmek, bezenmek (ازَّيَّنَتْ = تَزَيَّنَتْ)",
   "dosya": "3039.webp",
   "surum": "3039-suslenmek-a-11"
+ },
+ {
+  "id": 3543,
+  "ar": "رَزَّاق",
+  "tr": "bol rızık veren (Allah'ın ismi)",
+  "dosya": "3543.webp",
+  "surum": "3543-kufi-1"
+ },
+ {
+  "id": 3773,
+  "ar": "صَمَدٌ",
+  "tr": "Samed: her şeyin kendisine yöneldiği, hiçbir şeye muhtaç olmayan Efendi",
+  "dosya": "3773.webp",
+  "surum": "3773-kufi-1"
  },
  {
   "id": 3903,
@@ -2261,11 +2660,67 @@
   "surum": "3903-kusluk-a-12"
  },
  {
+  "id": 3941,
+  "ar": "فَتَّاح",
+  "tr": "en iyi hükmeden, (hayır kapılarını) açan (Allah)",
+  "dosya": "3941.webp",
+  "surum": "3941-kufi-1"
+ },
+ {
+  "id": 3981,
+  "ar": "قَابِل",
+  "tr": "kabul eden (tövbeyi)",
+  "dosya": "3981.webp",
+  "surum": "3981-kufi-1"
+ },
+ {
   "id": 4003,
   "ar": "قَصِيّ",
   "tr": "uzak (yer)",
   "dosya": "4003.webp",
   "surum": "4003-uzak-yer-a-52"
+ },
+ {
+  "id": 4031,
+  "ar": "كَافٍ",
+  "tr": "yeterli, kâfi gelen",
+  "dosya": "4031.webp",
+  "surum": "4031-kufi-1"
+ },
+ {
+  "id": 4042,
+  "ar": "كَفِيلٌ",
+  "tr": "kefil, güvence veren; şahit tutulan",
+  "dosya": "4042.webp",
+  "surum": "4042-kufi-1"
+ },
+ {
+  "id": 4203,
+  "ar": "مَلِيك",
+  "tr": "mutlak hükümdar, her şeye hâkim melik",
+  "dosya": "4203.webp",
+  "surum": "4203-kufi-1"
+ },
+ {
+  "id": 4263,
+  "ar": "مُتَعَالٍ",
+  "tr": "pek yüce, her şeyin üstünde olan (Allah)",
+  "dosya": "4263.webp",
+  "surum": "4263-kufi-1"
+ },
+ {
+  "id": 4335,
+  "ar": "مُصَوِّرٌ",
+  "tr": "suret veren, şekillendiren (Allah'ın ismi)",
+  "dosya": "4335.webp",
+  "surum": "4335-kufi-1"
+ },
+ {
+  "id": 4370,
+  "ar": "مُقِيت",
+  "tr": "(her şeyi) gözetip koruyan, gücü yeten; rızık veren",
+  "dosya": "4370.webp",
+  "surum": "4370-kufi-1"
  },
  {
   "id": 4500,
