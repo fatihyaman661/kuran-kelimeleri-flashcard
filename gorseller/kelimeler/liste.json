@@ -840,6 +840,13 @@
   "surum": "951-bulut-a-11"
  },
  {
+  "id": 956,
+  "ar": "طَهَّرَ",
+  "tr": "temizlemek, arındırmak",
+  "dosya": "956.webp",
+  "surum": "956-bulasik-a-12"
+ },
+ {
   "id": 970,
   "ar": "قَذَفَ",
   "tr": "atmak, fırlatmak; (kalbe korku) salmak; (hakkı) indirip çarpmak",
@@ -852,6 +859,13 @@
   "tr": "doğurmak; (meçhulü) doğmak",
   "dosya": "982.webp",
   "surum": "982-dogurmak-a-13"
+ },
+ {
+  "id": 986,
+  "ar": "لَعِبَ",
+  "tr": "oynamak, eğlenmek; ciddiyetsiz davranmak",
+  "dosya": "986.webp",
+  "surum": "986-yumakla-oynamak-a-12"
  },
  {
   "id": 990,
@@ -1162,11 +1176,46 @@
   "surum": "1326-bilezikler-a-13"
  },
  {
+  "id": 1332,
+  "ar": "أَوَى",
+  "tr": "sığınmak, barınmak; (bir yere) çekilmek",
+  "dosya": "1332.webp",
+  "surum": "1332-limana-siginmak-a-12"
+ },
+ {
   "id": 1333,
   "ar": "أَوْقَدَ",
   "tr": "(ateş) yakmak, tutuşturmak",
   "dosya": "1333.webp",
   "surum": "1333-ates-yakmak-a-12"
+ },
+ {
+  "id": 1335,
+  "ar": "اسْتَبَقَ",
+  "tr": "yarışmak, koşuşmak",
+  "dosya": "1335.webp",
+  "surum": "1335-yarismak-kus-a-36"
+ },
+ {
+  "id": 1341,
+  "ar": "انْشَقَّ",
+  "tr": "yarılmak, ikiye ayrılmak",
+  "dosya": "1341.webp",
+  "surum": "1341-yarilmak-a-13"
+ },
+ {
+  "id": 1345,
+  "ar": "بَرْق",
+  "tr": "şimşek",
+  "dosya": "1345.webp",
+  "surum": "1345-simsek-a-13"
+ },
+ {
+  "id": 1353,
+  "ar": "تَطَهَّرَ",
+  "tr": "temizlenmek, arınmak; (gusülle) yıkanmak",
+  "dosya": "1353.webp",
+  "surum": "1353-yikanmak-a-12"
  },
  {
   "id": 1361,
@@ -1176,11 +1225,319 @@
   "surum": "1361-agir-a-22"
  },
  {
+  "id": 1362,
+  "ar": "ثَمَر",
+  "tr": "meyve, ürün; (mecazen) kazanılmış mal",
+  "dosya": "1362.webp",
+  "surum": "1362-urun-a-12"
+ },
+ {
+  "id": 1368,
+  "ar": "حَبَّة",
+  "tr": "tane, tek tane (zerre kadar şey)",
+  "dosya": "1368.webp",
+  "surum": "1368-tek-tane-a-13"
+ },
+ {
+  "id": 1369,
+  "ar": "حَرِيق",
+  "tr": "yakıcı ateş, yangın",
+  "dosya": "1369.webp",
+  "surum": "1369-yangin-a-12"
+ },
+ {
+  "id": 1375,
+  "ar": "حِمَار",
+  "tr": "eşek; (حُمُر) yaban eşekleri",
+  "dosya": "1375.webp",
+  "surum": "1375-esek-a-22"
+ },
+ {
+  "id": 1378,
+  "ar": "خَتَمَ",
+  "tr": "mühürlemek; (ağızları) kapatmak; sona erdirmek",
+  "dosya": "1378.webp",
+  "surum": "1378-kup-muhurlemek-a-12"
+ },
+ {
+  "id": 1382,
+  "ar": "خَيْل",
+  "tr": "atlar; atlılar (süvariler)",
+  "dosya": "1382.webp",
+  "surum": "1382-atlar-a-12"
+ },
+ {
+  "id": 1384,
+  "ar": "خُضْر",
+  "tr": "yeşil (renkli) (çoğul)",
+  "dosya": "1384.webp",
+  "surum": "1384-yesil-yaprak-a-12"
+ },
+ {
+  "id": 1395,
+  "ar": "زَيْتُون",
+  "tr": "zeytin (ağacı)",
+  "dosya": "1395.webp",
+  "surum": "1395-zeytin-a-12"
+ },
+ {
+  "id": 1396,
+  "ar": "زَوَّجَ",
+  "tr": "eşleştirmek, evlendirmek; bir araya getirmek",
+  "dosya": "1396.webp",
+  "surum": "1396-eslestirmek-a-13"
+ },
+ {
+  "id": 1432,
+  "ar": "فَرَقَ",
+  "tr": "ayırmak, yarmak; (hükmü) ayırıp belirlemek; (فَرِقَ يَفْرَقُ) korkmak",
+  "dosya": "1432.webp",
+  "surum": "1432-denizin-yarilmasi-a-12"
+ },
+ {
+  "id": 1444,
+  "ar": "كَلْبٌ",
+  "tr": "köpek",
+  "dosya": "1444.webp",
+  "surum": "1444-kopek-a-12"
+ },
+ {
+  "id": 1445,
+  "ar": "كَوْكَبٌ",
+  "tr": "yıldız, gezegen",
+  "dosya": "1445.webp",
+  "surum": "1445-gezegen-a-13"
+ },
+ {
+  "id": 1453,
+  "ar": "مَهْد",
+  "tr": "beşik; döşek gibi hazırlanmış yer",
+  "dosya": "1453.webp",
+  "surum": "1453-besik-a-12"
+ },
+ {
+  "id": 1482,
+  "ar": "رَهِقَ",
+  "tr": "kaplamak, bürümek",
+  "dosya": "1482.webp",
+  "surum": "1482-sarmasik-burumek-a-12"
+ },
+ {
+  "id": 1485,
+  "ar": "عَرَجَ",
+  "tr": "yükselmek, yukarı çıkmak",
+  "dosya": "1485.webp",
+  "surum": "1485-yukselmek-a-12"
+ },
+ {
+  "id": 1504,
+  "ar": "سِلَاح",
+  "tr": "silah",
+  "dosya": "1504.webp",
+  "surum": "1504-silah-a-13"
+ },
+ {
+  "id": 1512,
+  "ar": "كُوبٌ",
+  "tr": "kulpsuz bardak, kadeh",
+  "dosya": "1512.webp",
+  "surum": "1512-kulpsuz-bardak-a-13"
+ },
+ {
+  "id": 1526,
+  "ar": "إِسْتَبْرَق",
+  "tr": "kalın ipek kumaş, atlas brokar",
+  "dosya": "1526.webp",
+  "surum": "1526-atlas-kumas-a-12"
+ },
+ {
+  "id": 1545,
+  "ar": "بُرْج",
+  "tr": "burç (göğün menzilleri); sağlam kale, köşk",
+  "dosya": "1545.webp",
+  "surum": "1545-burc-a-13"
+ },
+ {
+  "id": 1547,
+  "ar": "تَشَابَهَ",
+  "tr": "birbirine benzemek; karışık gelmek",
+  "dosya": "1547.webp",
+  "surum": "1547-benzemek-a-12"
+ },
+ {
+  "id": 1552,
+  "ar": "ثَقُلَ",
+  "tr": "ağır olmak, ağır basmak; ağır gelmek",
+  "dosya": "1552.webp",
+  "surum": "1552-agir-basmak-a-11"
+ },
+ {
+  "id": 1557,
+  "ar": "جَاوَزَ",
+  "tr": "geçmek, aşmak; (birini bir yerden) geçirmek",
+  "dosya": "1557.webp",
+  "surum": "1557-asmak-a-11"
+ },
+ {
+  "id": 1567,
+  "ar": "حَصِيد",
+  "tr": "biçilmiş (ekin); kökünden kesilip yok edilmiş",
+  "dosya": "1567.webp",
+  "surum": "1567-bicilmis-ekin-a-12"
+ },
+ {
+  "id": 1573,
+  "ar": "خَرَقَ",
+  "tr": "delmek, yarmak; (yalan) uydurmak",
+  "dosya": "1573.webp",
+  "surum": "1573-delmek-a-13"
+ },
+ {
+  "id": 1582,
+  "ar": "رَبَا",
+  "tr": "artmak, kabarmak, yükselmek",
+  "dosya": "1582.webp",
+  "surum": "1582-kabarmak-a-12"
+ },
+ {
+  "id": 1589,
+  "ar": "سَرَقَ",
+  "tr": "çalmak, hırsızlık yapmak",
+  "dosya": "1589.webp",
+  "surum": "1589-calmak-a-13"
+ },
+ {
+  "id": 1590,
+  "ar": "سَفِينَة",
+  "tr": "gemi",
+  "dosya": "1590.webp",
+  "surum": "1590-buharli-gemi-a-13"
+ },
+ {
+  "id": 1592,
+  "ar": "سَقْف",
+  "tr": "tavan, dam; (gök) kubbe",
+  "dosya": "1592.webp",
+  "surum": "1592-cati-a-13"
+ },
+ {
+  "id": 1596,
+  "ar": "سُنْبُلَة",
+  "tr": "başak",
+  "dosya": "1596.webp",
+  "surum": "1596-basak-a-13"
+ },
+ {
+  "id": 1597,
+  "ar": "سُوق",
+  "tr": "çarşı, pazar; bacaklar (sâk'ın çoğulu)",
+  "dosya": "1597.webp",
+  "surum": "1597-carsi-a-13"
+ },
+ {
+  "id": 1598,
+  "ar": "سِرَاج",
+  "tr": "kandil, lamba; ışık saçan (güneş)",
+  "dosya": "1598.webp",
+  "surum": "1598-fener-a-13"
+ },
+ {
   "id": 1600,
   "ar": "شَرَى",
   "tr": "satmak; (nefsini) feda etmek; satın almak",
   "dosya": "1600.webp",
   "surum": "1600-sincap-esnaf-a-21"
+ },
+ {
+  "id": 1606,
+  "ar": "شِهَاب",
+  "tr": "alev, ateş parçası; akan yıldız, göktaşı",
+  "dosya": "1606.webp",
+  "surum": "1606-kayan-yildiz-a-13"
+ },
+ {
+  "id": 1609,
+  "ar": "صَبَّ",
+  "tr": "dökmek, akıtmak; (azabı) yağdırmak",
+  "dosya": "1609.webp",
+  "surum": "1609-testiden-dokmek-a-12"
+ },
+ {
+  "id": 1611,
+  "ar": "صَرْح",
+  "tr": "yüksek köşk, kule; saray",
+  "dosya": "1611.webp",
+  "surum": "1611-billur-kosk-a-23"
+ },
+ {
+  "id": 1613,
+  "ar": "صَلْصَالٌ",
+  "tr": "kuru ve tınlayan çamur (balçık)",
+  "dosya": "1613.webp",
+  "surum": "1613-kuru-balcik-a-13"
+ },
+ {
+  "id": 1619,
+  "ar": "طَلْع",
+  "tr": "hurma tomurcuğu, ilk çıkan meyve salkımı",
+  "dosya": "1619.webp",
+  "surum": "1619-hurma-tomurcugu-a-12"
+ },
+ {
+  "id": 1634,
+  "ar": "عُقْدَة",
+  "tr": "düğüm; (nikâh) akdi; dildeki tutukluk",
+  "dosya": "1634.webp",
+  "surum": "1634-dugum-a-11"
+ },
+ {
+  "id": 1637,
+  "ar": "غَمَام",
+  "tr": "bulut (beyaz, ince bulut)",
+  "dosya": "1637.webp",
+  "surum": "1637-ince-bulutlar-a-13"
+ },
+ {
+  "id": 1647,
+  "ar": "قَصْر",
+  "tr": "köşk, saray; (bir görüşe göre) kalın ağaç kütüğü",
+  "dosya": "1647.webp",
+  "surum": "1647-saray-a-13"
+ },
+ {
+  "id": 1649,
+  "ar": "قَلَم",
+  "tr": "kalem; kur'a oku (kur'a çekilen kalem)",
+  "dosya": "1649.webp",
+  "surum": "1649-kalem-a-12"
+ },
+ {
+  "id": 1653,
+  "ar": "قَدَّ",
+  "tr": "(uzunlamasına) yırtmak, yarmak",
+  "dosya": "1653.webp",
+  "surum": "1653-yirtmak-a-13"
+ },
+ {
+  "id": 1673,
+  "ar": "مَعِين",
+  "tr": "(göz önünde) akan su, pınar suyu",
+  "dosya": "1673.webp",
+  "surum": "1673-pinar-a-13"
+ },
+ {
+  "id": 1696,
+  "ar": "مِحْرَاب",
+  "tr": "mihrap; (mabedin) en yüksek yeri, ibadet odası",
+  "dosya": "1696.webp",
+  "surum": "1696-mihrap-a-12"
+ },
+ {
+  "id": 1697,
+  "ar": "مِصْبَاح",
+  "tr": "kandil, lamba; (çoğulu) yıldızlar",
+  "dosya": "1697.webp",
+  "surum": "1697-nisteki-kandil-a-12"
  },
  {
   "id": 2199,
