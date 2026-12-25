@@ -238,6 +238,13 @@
   "surum": "281-yazmak-a-22"
  },
  {
+  "id": 286,
+  "ar": "دَار",
+  "tr": "ev, yurt; diyar, memleket; (dünya/ahiret) yurdu",
+  "dosya": "286.webp",
+  "surum": "286-avlulu-ev-a-12"
+ },
+ {
   "id": 312,
   "ar": "نُورٌ",
   "tr": "nur, ışık, aydınlık; hidayet",
@@ -357,6 +364,13 @@
   "surum": "465-uzak-a-23"
  },
  {
+  "id": 475,
+  "ar": "أَكْبَر",
+  "tr": "daha büyük, en büyük; (çoğulda) ileri gelenler",
+  "dosya": "475.webp",
+  "surum": "475-daha-buyuk-a-12"
+ },
+ {
   "id": 481,
   "ar": "طَعَام",
   "tr": "yemek, yiyecek; yedirme, doyurma",
@@ -399,6 +413,13 @@
   "surum": "508-arkadan-gelen-a-11"
  },
  {
+  "id": 510,
+  "ar": "رَفَعَ",
+  "tr": "kaldırmak, yükseltmek; yüceltmek; (bina) yükseltmek",
+  "dosya": "510.webp",
+  "surum": "510-kaldirmak-a-23"
+ },
+ {
   "id": 514,
   "ar": "لَدَى",
   "tr": "yanında, katında; nezdinde",
@@ -406,11 +427,39 @@
   "surum": "514-kapida-a-12"
  },
  {
+  "id": 533,
+  "ar": "كَتَمَ",
+  "tr": "gizlemek, saklamak",
+  "dosya": "533.webp",
+  "surum": "533-saklamak-sir-a-12"
+ },
+ {
   "id": 534,
   "ar": "مَشَى",
   "tr": "yürümek; (bir işe) devam etmek, gitmek",
   "dosya": "534.webp",
   "surum": "534-yurumek-a-43"
+ },
+ {
+  "id": 549,
+  "ar": "حَمِيم",
+  "tr": "kaynar su; candan dost, yakın akraba",
+  "dosya": "549.webp",
+  "surum": "549-kaynar-su-a-11"
+ },
+ {
+  "id": 552,
+  "ar": "سَبَقَ",
+  "tr": "önüne geçmek, öne geçmek; önceden verilmiş olmak (söz/hüküm)",
+  "dosya": "552.webp",
+  "surum": "552-one-gecmek-a-11"
+ },
+ {
+  "id": 553,
+  "ar": "سَعَى",
+  "tr": "koşmak, hızlı yürümek; çalışıp çabalamak, gayret etmek",
+  "dosya": "553.webp",
+  "surum": "553-kosmak-a-12"
  },
  {
   "id": 564,
@@ -427,11 +476,67 @@
   "surum": "566-kus-a-21"
  },
  {
+  "id": 577,
+  "ar": "أَخْفَى",
+  "tr": "gizlemek, saklamak",
+  "dosya": "577.webp",
+  "surum": "577-gizlemek-a-12"
+ },
+ {
   "id": 590,
   "ar": "عَادَ",
   "tr": "dönmek, geri dönmek; (bir işi) tekrar yapmak; (eski hâle) dönüşmek",
   "dosya": "590.webp",
   "surum": "590-geri-donmek-a-13"
+ },
+ {
+  "id": 598,
+  "ar": "أَحَاطَ",
+  "tr": "kuşatmak, çepeçevre sarmak; (ilmen) tam bilmek",
+  "dosya": "598.webp",
+  "surum": "598-kusatmak-a-13"
+ },
+ {
+  "id": 610,
+  "ar": "ثَمَرَة",
+  "tr": "meyve, ürün; (mecazen) bir şeyin semeresi, verimi",
+  "dosya": "610.webp",
+  "surum": "610-meyve-dalda-a-11"
+ },
+ {
+  "id": 612,
+  "ar": "حَوْل",
+  "tr": "çevre, etraf (zarf); yıl, sene",
+  "dosya": "612.webp",
+  "surum": "612-cevresinde-a-12"
+ },
+ {
+  "id": 623,
+  "ar": "أَتَمَّ",
+  "tr": "tamamlamak, eksiksiz yerine getirmek",
+  "dosya": "623.webp",
+  "surum": "623-tamamlamak-a-11"
+ },
+ {
+  "id": 626,
+  "ar": "أَنْبَتَ",
+  "tr": "bitirmek, yetiştirmek; büyütüp geliştirmek",
+  "dosya": "626.webp",
+  "surum": "626-bitirmek-filiz-a-12"
+ },
+ {
+  "id": 630,
+  "ar": "بَسَطَ",
+  "tr": "yaymak, açmak; (rızkı) genişletmek; (elini) uzatmak",
+  "dosya": "630.webp",
+  "surum": "630-yaymak-a-13"
+ },
+ {
+  "id": 633,
+  "ar": "سَارَ",
+  "tr": "yürümek, gitmek; yola çıkmak",
+  "dosya": "633.webp",
+  "surum": "633-yola-cikmak-a-12"
  },
  {
   "id": 636,
@@ -441,6 +546,34 @@
   "surum": "636-acmak-kapi-a-61"
  },
  {
+  "id": 639,
+  "ar": "قَدَّرَ",
+  "tr": "ölçüp biçmek, takdir etmek; ölçüsünü belirlemek, kaderini tayin etmek; (kurnazca) tasarlamak",
+  "dosya": "639.webp",
+  "surum": "639-olcmek-a-13"
+ },
+ {
+  "id": 640,
+  "ar": "قَرَأَ",
+  "tr": "okumak; (vahyi) okuyup bildirmek",
+  "dosya": "640.webp",
+  "surum": "640-okumak-a-12"
+ },
+ {
+  "id": 645,
+  "ar": "هَاجَرَ",
+  "tr": "hicret etmek, (yurdunu) terk edip göç etmek",
+  "dosya": "645.webp",
+  "surum": "645-goc-etmek-a-13"
+ },
+ {
+  "id": 647,
+  "ar": "وَقَى",
+  "tr": "korumak, esirgemek (kötülükten, azaptan)",
+  "dosya": "647.webp",
+  "surum": "647-korumak-a-11"
+ },
+ {
   "id": 662,
   "ar": "شَرِبَ",
   "tr": "içmek",
@@ -448,11 +581,214 @@
   "surum": "662-icmek-a-22"
  },
  {
+  "id": 666,
+  "ar": "صَنَعَ",
+  "tr": "yapmak, imal etmek; işlemek (amel)",
+  "dosya": "666.webp",
+  "surum": "666-yapmak-a-22"
+ },
+ {
+  "id": 692,
+  "ar": "حَلَّ",
+  "tr": "çözmek; (bir yere) inmek, konmak; helal olmak; (ihramdan) çıkmak",
+  "dosya": "692.webp",
+  "surum": "692-bag-cozmek-a-41"
+ },
+ {
+  "id": 699,
+  "ar": "ظِلّ",
+  "tr": "gölge; (mecazen) himaye, refah",
+  "dosya": "699.webp",
+  "surum": "699-golge-a-13"
+ },
+ {
+  "id": 704,
+  "ar": "كَشَفَ",
+  "tr": "açmak, örtüsünü kaldırmak; (sıkıntı, azap) gidermek",
+  "dosya": "704.webp",
+  "surum": "704-ortuyu-kaldirmak-a-11"
+ },
+ {
+  "id": 716,
+  "ar": "أَطْعَمَ",
+  "tr": "yedirmek, doyurmak, yiyecek vermek",
+  "dosya": "716.webp",
+  "surum": "716-yedirmek-a-21"
+ },
+ {
+  "id": 719,
+  "ar": "تَرَبَّصَ",
+  "tr": "beklemek, gözetlemek (bir şeyin olmasını)",
+  "dosya": "719.webp",
+  "surum": "719-beklemek-a-23"
+ },
+ {
+  "id": 732,
+  "ar": "غَشِيَ",
+  "tr": "örtmek, kaplamak, bürümek; (gece) karanlığıyla örtmek",
+  "dosya": "732.webp",
+  "surum": "732-burumek-a-12"
+ },
+ {
+  "id": 740,
+  "ar": "نَجْم",
+  "tr": "yıldız; gövdesiz bitki (ot)",
+  "dosya": "740.webp",
+  "surum": "740-yildiz-a-21"
+ },
+ {
+  "id": 771,
+  "ar": "خَرَّ",
+  "tr": "düşmek, yıkılmak; (secdeye) kapanmak",
+  "dosya": "771.webp",
+  "surum": "771-yikilmak-a-31"
+ },
+ {
+  "id": 773,
+  "ar": "سَقَى",
+  "tr": "su vermek, içirmek; sulamak",
+  "dosya": "773.webp",
+  "surum": "773-sulamak-a-13"
+ },
+ {
+  "id": 779,
+  "ar": "طِين",
+  "tr": "çamur, balçık",
+  "dosya": "779.webp",
+  "surum": "779-camur-a-21"
+ },
+ {
+  "id": 781,
+  "ar": "فَقِير",
+  "tr": "fakir, yoksul; muhtaç",
+  "dosya": "781.webp",
+  "surum": "781-yoksul-a-22"
+ },
+ {
+  "id": 782,
+  "ar": "قَطَّعَ",
+  "tr": "parça parça kesmek; (bağırsakları) parçalamak; (elbise) biçmek",
+  "dosya": "782.webp",
+  "surum": "782-parcalamak-a-12"
+ },
+ {
+  "id": 784,
+  "ar": "قَطَعَ",
+  "tr": "kesmek, koparmak; (yol) kesmek; (akrabalık bağını) koparmak; kökünü kazımak",
+  "dosya": "784.webp",
+  "surum": "784-kesmek-a-22"
+ },
+ {
+  "id": 786,
+  "ar": "لَحْمٌ",
+  "tr": "et",
+  "dosya": "786.webp",
+  "surum": "786-et-a-12"
+ },
+ {
+  "id": 793,
+  "ar": "وَقَعَ",
+  "tr": "düşmek; vuku bulmak, gerçekleşmek; (söz, azap) hak olmak; kapanmak (secdeye)",
+  "dosya": "793.webp",
+  "surum": "793-dusmek-a-11"
+ },
+ {
+  "id": 807,
+  "ar": "بَدَا",
+  "tr": "görünmek, ortaya çıkmak; (bir fikir) aklına gelmek",
+  "dosya": "807.webp",
+  "surum": "807-ortaya-cikmak-a-12"
+ },
+ {
+  "id": 809,
+  "ar": "بَنَى",
+  "tr": "bina etmek, inşa etmek, yapmak",
+  "dosya": "809.webp",
+  "surum": "809-insa-etmek-a-22"
+ },
+ {
+  "id": 821,
+  "ar": "طَبَعَ",
+  "tr": "mühürlemek (kalpleri)",
+  "dosya": "821.webp",
+  "surum": "821-muhurlemek-a-12"
+ },
+ {
   "id": 829,
   "ar": "عِنَب",
   "tr": "üzüm; asma, üzüm bağı",
   "dosya": "829.webp",
   "surum": "829-uzum-a-11"
+ },
+ {
+  "id": 830,
+  "ar": "فَاكِهَة",
+  "tr": "meyve",
+  "dosya": "830.webp",
+  "surum": "830-meyve-sepeti-a-12"
+ },
+ {
+  "id": 842,
+  "ar": "نَخْل",
+  "tr": "hurma ağaçları, hurmalık",
+  "dosya": "842.webp",
+  "surum": "842-hurmalik-a-13"
+ },
+ {
+  "id": 855,
+  "ar": "أَحْصَى",
+  "tr": "saymak, tek tek sayıp kaydetmek; kuşatmak; (hakkıyla) yapabilmek",
+  "dosya": "855.webp",
+  "surum": "855-saymak-a-12"
+ },
+ {
+  "id": 869,
+  "ar": "حِجَارَة",
+  "tr": "taşlar",
+  "dosya": "869.webp",
+  "surum": "869-taslar-a-12"
+ },
+ {
+  "id": 877,
+  "ar": "سَرِيع",
+  "tr": "hızlı, çabuk; (hesabı/cezası) çabuk olan",
+  "dosya": "877.webp",
+  "surum": "877-hizli-a-11"
+ },
+ {
+  "id": 898,
+  "ar": "لِبَاسٌ",
+  "tr": "elbise, giysi; örtü",
+  "dosya": "898.webp",
+  "surum": "898-giysi-a-12"
+ },
+ {
+  "id": 909,
+  "ar": "نَبَذَ",
+  "tr": "atmak, fırlatıp atmak; (ahdi) bozup yüzüne atmak",
+  "dosya": "909.webp",
+  "surum": "909-ativermek-a-12"
+ },
+ {
+  "id": 910,
+  "ar": "نَزَعَ",
+  "tr": "çekip çıkarmak, söküp almak; (elini) çıkarmak; (mülkü) geri almak",
+  "dosya": "910.webp",
+  "surum": "910-sokmek-a-12"
+ },
+ {
+  "id": 913,
+  "ar": "وَصَلَ",
+  "tr": "birleştirmek, bağlamak (akrabalık bağını gözetmek); ulaşmak; (bir kavme) katılmak, sığınmak",
+  "dosya": "913.webp",
+  "surum": "913-baglamak-a-13"
+ },
+ {
+  "id": 919,
+  "ar": "آوَى",
+  "tr": "barındırmak, sığınak vermek; yanına almak",
+  "dosya": "919.webp",
+  "surum": "919-barindirmak-a-12"
  },
  {
   "id": 940,
