@@ -98,6 +98,13 @@
   "surum": "150-yemek-a-11"
  },
  {
+  "id": 161,
+  "ar": "نَظَرَ",
+  "tr": "bakmak; düşünmek, ibretle incelemek; beklemek, gözlemek",
+  "dosya": "161.webp",
+  "surum": "161-bakmak-a-51"
+ },
+ {
   "id": 168,
   "ar": "لَيْلٌ",
   "tr": "gece",
@@ -110,6 +117,13 @@
   "tr": "dönmek; döndürmek, geri çevirmek",
   "dosya": "178.webp",
   "surum": "178-donmek-a-11"
+ },
+ {
+  "id": 181,
+  "ar": "سَمِعَ",
+  "tr": "işitmek; dinlemek; anlamak; kabul edip itaat etmek",
+  "dosya": "181.webp",
+  "surum": "181-isitmek-a-53"
  },
  {
   "id": 186,
@@ -138,6 +152,13 @@
   "tr": "az, azıcık; kısa (süre); değersiz (dünya metaı)",
   "dosya": "208.webp",
   "surum": "208-az-a-52"
+ },
+ {
+  "id": 214,
+  "ar": "أَنْفَقَ",
+  "tr": "harcamak, infak etmek, (Allah yolunda) vermek",
+  "dosya": "214.webp",
+  "surum": "214-sadaka-tasi-a-51"
  },
  {
   "id": 216,
@@ -203,6 +224,13 @@
   "surum": "270-altinda-a-22"
  },
  {
+  "id": 278,
+  "ar": "زَادَ",
+  "tr": "artırmak; artmak, çoğalmak",
+  "dosya": "278.webp",
+  "surum": "278-artmak-a-51"
+ },
+ {
   "id": 281,
   "ar": "كَتَبَ",
   "tr": "yazmak; farz kılmak; takdir etmek, hükmetmek",
@@ -250,6 +278,13 @@
   "tr": "dağ",
   "dosya": "345.webp",
   "surum": "345-dag-a-21"
+ },
+ {
+  "id": 348,
+  "ar": "مَاتَ",
+  "tr": "ölmek; (yer) kurumak, cansız kalmak",
+  "dosya": "348.webp",
+  "surum": "348-olmek-a-53"
  },
  {
   "id": 387,
@@ -301,6 +336,13 @@
   "surum": "445-ay-a-11"
  },
  {
+  "id": 458,
+  "ar": "زَيَّنَ",
+  "tr": "süslemek; güzel göstermek",
+  "dosya": "458.webp",
+  "surum": "458-suslemek-a-51"
+ },
+ {
   "id": 460,
   "ar": "قَرِيب",
   "tr": "yakın (mekân, zaman, akrabalık); (dualara) yakın olan",
@@ -350,6 +392,20 @@
   "surum": "506-toplamak-a-21"
  },
  {
+  "id": 508,
+  "ar": "خَلْف",
+  "tr": "arka, geri; arkasındaki, sonra gelen",
+  "dosya": "508.webp",
+  "surum": "508-arkadan-gelen-a-11"
+ },
+ {
+  "id": 514,
+  "ar": "لَدَى",
+  "tr": "yanında, katında; nezdinde",
+  "dosya": "514.webp",
+  "surum": "514-kapida-a-12"
+ },
+ {
   "id": 534,
   "ar": "مَشَى",
   "tr": "yürümek; (bir işe) devam etmek, gitmek",
@@ -369,6 +425,13 @@
   "tr": "kuşlar, kuş",
   "dosya": "566.webp",
   "surum": "566-kus-a-21"
+ },
+ {
+  "id": 590,
+  "ar": "عَادَ",
+  "tr": "dönmek, geri dönmek; (bir işi) tekrar yapmak; (eski hâle) dönüşmek",
+  "dosya": "590.webp",
+  "surum": "590-geri-donmek-a-13"
  },
  {
   "id": 636,
@@ -392,6 +455,13 @@
   "surum": "829-uzum-a-11"
  },
  {
+  "id": 940,
+  "ar": "جَانِب",
+  "tr": "yan, taraf, kenar",
+  "dosya": "940.webp",
+  "surum": "940-kenar-a-12"
+ },
+ {
   "id": 1264,
   "ar": "فَرَّ",
   "tr": "kaçmak",
@@ -411,5 +481,40 @@
   "tr": "dar",
   "dosya": "2509.webp",
   "surum": "2509-dar-a-33"
+ },
+ {
+  "id": 2609,
+  "ar": "كَثُرَ",
+  "tr": "çok olmak, çoğalmak",
+  "dosya": "2609.webp",
+  "surum": "2609-cok-olmak-a-11"
+ },
+ {
+  "id": 3039,
+  "ar": "تَزَيَّنَ",
+  "tr": "süslenmek, bezenmek (ازَّيَّنَتْ = تَزَيَّنَتْ)",
+  "dosya": "3039.webp",
+  "surum": "3039-suslenmek-a-11"
+ },
+ {
+  "id": 3903,
+  "ar": "غَدَاء",
+  "tr": "kuşluk yemeği, sabah/öğle yemeği",
+  "dosya": "3903.webp",
+  "surum": "3903-kusluk-a-12"
+ },
+ {
+  "id": 4003,
+  "ar": "قَصِيّ",
+  "tr": "uzak (yer)",
+  "dosya": "4003.webp",
+  "surum": "4003-uzak-yer-a-52"
+ },
+ {
+  "id": 4500,
+  "ar": "مَارَ",
+  "tr": "(ailesine) erzak getirmek, zahire taşımak",
+  "dosya": "4500.webp",
+  "surum": "4500-erzak-a-53"
  }
 ]
