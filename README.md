@@ -79,9 +79,12 @@ Ekler ve tek harfli edatlar (ـهُ, بِ, وَ…) seslendirilmez.
 export GOOGLE_TTS_API_KEY=...                           # Cloud Console'da Text-to-Speech API'si açık bir projenin API anahtarı
 python3 scripts/build_audio.py --list-voices            # Arapça sesler
 python3 scripts/build_audio.py --sample                 # birkaç kelime, birkaç sesle → audio-ornek/ (depoya girmez)
-python3 scripts/build_audio.py --voice ar-XA-Wavenet-B  # bütün deste; yarıda kesilirse kaldığı yerden devam eder
+python3 scripts/build_audio.py                          # eksik kelimeler (ses: Chirp3-HD Algenib); yarıda kesilirse kaldığı yerden devam eder
 python3 scripts/build_deck.py                           # ses dosyalarının adlarını desteye ekler
 ```
+
+Depodaki kayıtlar kelime başına en az üç deneme arasından ölçülerek seçildi; betik var olan dosyalara dokunmaz. Sonradan eklenen
+kelimeler tek denemeyle üretilir, o yüzden dinleyip denetlemek gerekir.
 
 Desteye kelime eklenince ya da bir kelimenin yazılışı düzeltilince aynı komut yalnızca değişenleri üretir, kullanılmayan dosyaları siler.
 

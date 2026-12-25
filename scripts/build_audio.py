@@ -5,6 +5,12 @@ metnin, sesin ve hızın özetidir: yazılış ya da ses değişince yeni dosya 
 dosyayı önbellekten kullanmaya devam etmez. data/audio/index.json hangi kartın hangi dosyayı
 kullandığını tutar; scripts/build_deck.py bunu desteye ekler.
 
+Ses modeline giden metin karttakinden biraz farklıdır (model_text): sondaki harekesiz ünsüze cezm,
+baştaki vasıl elifine okunan hareke eklenir; yoksa model bu sesleri yutuyor. Kartın yazılışı değişmez.
+
+Depodaki ilk kayıtlar kelime başına en az üç deneme arasından ölçülerek seçildi; bu betiği yeniden çalıştırmak
+onları değiştirmez. Yeni eklenen kelimeler tek denemeyle üretilir, dinleyip denetlemek gerekir.
+
 Ekler ve tek harfli edatlar (ـهُ, بِ, وَ…) tek başına anlamlı okunamadığı için seslendirilmez.
 
 Kimlik doğrulama (biri yeter):
@@ -15,7 +21,7 @@ Kimlik doğrulama (biri yeter):
 Kullanım:
   python3 scripts/build_audio.py --list-voices          Arapça sesleri listeler
   python3 scripts/build_audio.py --sample               birkaç kelimeyi birkaç sesle audio-ornek/ altına yazar
-  python3 scripts/build_audio.py --voice ar-XA-Wavenet-B   bütün desteyi üretir (yarıda kesilirse kaldığı yerden devam eder)
+  python3 scripts/build_audio.py                        eksik kelimeleri üretir (var olan dosyalara dokunmaz)
 Sonra:  python3 scripts/build_deck.py
 """
 
@@ -43,7 +49,7 @@ AUDIO = ROOT / "data" / "audio"
 INDEX = AUDIO / "index.json"
 API = "https://texttospeech.googleapis.com/v1"
 LANGUAGE = "ar-XA"
-DEFAULT_VOICE = "ar-XA-Wavenet-B"
+DEFAULT_VOICE = "ar-XA-Chirp3-HD-Algenib"
 DEFAULT_RATE = 0.85
 HAREKELI, SIRA = 2, 11
 
@@ -85,15 +91,39 @@ def list_voices(headers):
     return sorted(voices, key=lambda v: v["name"])
 
 
+def model_text(text):
+    """Ses modeline giden metin. Lafza-i celalde (اللّٰه) elife hareke verilmez."""
+    fatha, damma, kasra, sukun, shadda = "\u064e", "\u064f", "\u0650", "\u0652", "\u0651"
+    vowels = set("\u064b\u064c\u064d\u064e\u064f\u0650\u0652\u0670")
+    # Baştaki vasıl elifi: el- takısı fetha; fiil ve isimlerde 3. harf zammeliyse zamme, değilse kesre.
+    if text[0] in "اٱ" and len(text) > 2 and text[1] not in vowels | {shadda} and not text.startswith(("اللّٰه", "اللَّه", "الله")):
+        rest = text[1:]
+        letters = [i for i, c in enumerate(text) if unicodedata.category(c) == "Lo"]
+        if rest.startswith("ل") and not rest.startswith(("لْتَ", "لْتِ")):
+            text = "ا" + fatha + rest
+        elif rest.startswith("ئْ"):
+            text = "إِي" + rest[2:]
+        elif len(letters) > 2 and damma in text[letters[2] + 1:letters[2] + 3] and not rest.startswith(("مْر", "بْن", "سْم")):
+            text = "أ" + damma + rest
+        else:
+            text = "إ" + rest
+    # Sondaki harekesiz ünsüz: cezm (uzun ünlüyle bitenler hariç).
+    i = len(text)
+    while i and unicodedata.combining(text[i - 1]):
+        i -= 1
+    last, marks = text[i - 1], text[i:]
+    long_vowel = last in "اىآ" or (not marks and (last, text[i - 2]) in (("ي", kasra), ("و", damma)))
+    if not set(marks) & vowels and not long_vowel:
+        text += sukun
+    return text + "."
+
+
 def synthesize(headers, text, voice, rate):
     body = {
-        "input": {"text": text},
+        "input": {"text": model_text(text)},
         "voice": {"languageCode": LANGUAGE, "name": voice},
         "audioConfig": {"audioEncoding": "MP3", "speakingRate": rate},
     }
-    if "Chirp" in voice:
-        # Chirp sesleri hız ayarını desteklemeyebilir; varsayılan hızda okunur.
-        body["audioConfig"].pop("speakingRate")
     return base64.b64decode(call("POST", "/text:synthesize", headers, body)["audioContent"])
 
 
