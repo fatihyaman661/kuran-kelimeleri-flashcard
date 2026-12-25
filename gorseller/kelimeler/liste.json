@@ -637,6 +637,13 @@
   "surum": "732-burumek-a-12"
  },
  {
+  "id": 736,
+  "ar": "مَدَّ",
+  "tr": "uzatmak, yaymak, germek; (göz) dikmek; (azgınlıkta) mühlet verip sürdürmek",
+  "dosya": "736.webp",
+  "surum": "736-peynir-uzamak-a-13"
+ },
+ {
   "id": 740,
   "ar": "نَجْم",
   "tr": "yıldız; gövdesiz bitki (ot)",
@@ -712,6 +719,13 @@
   "tr": "bina etmek, inşa etmek, yapmak",
   "dosya": "809.webp",
   "surum": "809-insa-etmek-a-22"
+ },
+ {
+  "id": 817,
+  "ar": "شَرَاب",
+  "tr": "içecek, şerbet",
+  "dosya": "817.webp",
+  "surum": "817-serbet-duzgun-a-13"
  },
  {
   "id": 821,
@@ -805,11 +819,67 @@
   "surum": "940-kenar-a-12"
  },
  {
+  "id": 948,
+  "ar": "رَمَى",
+  "tr": "atmak, fırlatmak; (zina ile) itham etmek",
+  "dosya": "948.webp",
+  "surum": "948-ok-atmak-a-11"
+ },
+ {
+  "id": 950,
+  "ar": "سَبَب",
+  "tr": "ip; vesile, sebep; yol",
+  "dosya": "950.webp",
+  "surum": "950-halat-kazik-a-65"
+ },
+ {
+  "id": 951,
+  "ar": "سَحَاب",
+  "tr": "bulut",
+  "dosya": "951.webp",
+  "surum": "951-bulut-a-11"
+ },
+ {
   "id": 970,
   "ar": "قَذَفَ",
   "tr": "atmak, fırlatmak; (kalbe korku) salmak; (hakkı) indirip çarpmak",
   "dosya": "970.webp",
   "surum": "970-firlatmak-a-83"
+ },
+ {
+  "id": 982,
+  "ar": "وَلَدَ",
+  "tr": "doğurmak; (meçhulü) doğmak",
+  "dosya": "982.webp",
+  "surum": "982-dogurmak-a-13"
+ },
+ {
+  "id": 990,
+  "ar": "سَارَعَ",
+  "tr": "koşuşmak, yarışırcasına koşmak; acele etmek",
+  "dosya": "990.webp",
+  "surum": "990-kosusmak-a-53"
+ },
+ {
+  "id": 991,
+  "ar": "ضَاعَفَ",
+  "tr": "kat kat artırmak, katlamak",
+  "dosya": "991.webp",
+  "surum": "991-yedi-basak-a-11"
+ },
+ {
+  "id": 997,
+  "ar": "أَبْيَض",
+  "tr": "beyaz, ak; parlak",
+  "dosya": "997.webp",
+  "surum": "997-beyaz-boya-a-12"
+ },
+ {
+  "id": 998,
+  "ar": "أَسْقَى",
+  "tr": "içirmek; içecek (kaynağı) vermek, sulamak",
+  "dosya": "998.webp",
+  "surum": "998-icirmek-a-13"
  },
  {
   "id": 1008,
@@ -819,11 +889,284 @@
   "surum": "1008-dolarak-artmak-a-74"
  },
  {
+  "id": 1016,
+  "ar": "تَفَرَّقَ",
+  "tr": "dağılmak, ayrılığa düşmek, bölünmek",
+  "dosya": "1016.webp",
+  "surum": "1016-dagilmak-a-11"
+ },
+ {
+  "id": 1017,
+  "ar": "ثَوْب",
+  "tr": "elbise, giysi; (mecazen) nefis, kişinin kendisi",
+  "dosya": "1017.webp",
+  "surum": "1017-katli-elbise-a-51"
+ },
+ {
+  "id": 1020,
+  "ar": "خِزَانَة",
+  "tr": "hazine, depo; (Allah'ın) hazineleri, kudret ve lütuf kaynakları",
+  "dosya": "1020.webp",
+  "surum": "1020-depo-a-13"
+ },
+ {
+  "id": 1026,
+  "ar": "ذَهَب",
+  "tr": "altın",
+  "dosya": "1026.webp",
+  "surum": "1026-altin-a-52"
+ },
+ {
+  "id": 1031,
+  "ar": "شِمَال",
+  "tr": "sol, sol taraf",
+  "dosya": "1031.webp",
+  "surum": "1031-solunda-a-13"
+ },
+ {
+  "id": 1032,
+  "ar": "صَاعِقَةٌ",
+  "tr": "yıldırım; helak eden korkunç ses/azap; ölüm getiren çarpma",
+  "dosya": "1032.webp",
+  "surum": "1032-yildirim-a-12"
+ },
+ {
+  "id": 1036,
+  "ar": "طَافَ",
+  "tr": "dolaşmak, etrafında dönmek; (hizmet için) aralarında dolaşmak; (bela) gelip sarmak",
+  "dosya": "1036.webp",
+  "surum": "1036-etrafinda-donmek-a-11"
+ },
+ {
+  "id": 1056,
+  "ar": "مِثْقَال",
+  "tr": "ağırlık, miktar (zerre kadar); tartı birimi",
+  "dosya": "1056.webp",
+  "surum": "1056-tarti-agirliklari-a-13"
+ },
+ {
+  "id": 1080,
+  "ar": "أَفَاضَ",
+  "tr": "akıtmak, dökmek; (kalabalıkla) akın edip ayrılmak (Arafat'tan); (söze) dalmak",
+  "dosya": "1080.webp",
+  "surum": "1080-baraj-a-71"
+ },
+ {
+  "id": 1109,
+  "ar": "حَبّ",
+  "tr": "tane, tahıl (taneleri)",
+  "dosya": "1109.webp",
+  "surum": "1109-tahil-a-54"
+ },
+ {
+  "id": 1110,
+  "ar": "حَبْل",
+  "tr": "ip, urgan; ahid, bağ, (Allah'a ulaştıran) vesile",
+  "dosya": "1110.webp",
+  "surum": "1110-urgan-a-51"
+ },
+ {
+  "id": 1132,
+  "ar": "شَجَر",
+  "tr": "ağaçlar; gövdeli bitkiler",
+  "dosya": "1132.webp",
+  "surum": "1132-agaclar-a-11"
+ },
+ {
+  "id": 1135,
+  "ar": "ضَاقَ",
+  "tr": "daralmak; (göğsü) sıkılmak; (bir şeye) gücü yetmemek",
+  "dosya": "1135.webp",
+  "surum": "1135-sigmamak-a-11"
+ },
+ {
+  "id": 1155,
+  "ar": "مَطَرٌ",
+  "tr": "yağmur; (azap olarak yağdırılan) taş yağmuru",
+  "dosya": "1155.webp",
+  "surum": "1155-yagmur-a-13"
+ },
+ {
+  "id": 1160,
+  "ar": "مِهَاد",
+  "tr": "döşek, yatak; serilip hazırlanmış yer, beşik",
+  "dosya": "1160.webp",
+  "surum": "1160-dosek-a-12"
+ },
+ {
+  "id": 1162,
+  "ar": "نَخِيل",
+  "tr": "hurma ağaçları",
+  "dosya": "1162.webp",
+  "surum": "1162-hurma-agaci-a-12"
+ },
+ {
+  "id": 1165,
+  "ar": "وَادٍ",
+  "tr": "vadi, dere yatağı; (mecazen) konu, üslup alanı",
+  "dosya": "1165.webp",
+  "surum": "1165-vadi-a-12"
+ },
+ {
+  "id": 1173,
+  "ar": "نَقَصَ",
+  "tr": "eksiltmek, azaltmak; eksilmek",
+  "dosya": "1173.webp",
+  "surum": "1173-eksilmek-a-11"
+ },
+ {
+  "id": 1192,
+  "ar": "أَسْفَل",
+  "tr": "en aşağı, daha aşağı; alt (taraf)",
+  "dosya": "1192.webp",
+  "surum": "1192-en-alt-a-11"
+ },
+ {
+  "id": 1205,
+  "ar": "بَقَرَة",
+  "tr": "inek, (tek) sığır",
+  "dosya": "1205.webp",
+  "surum": "1205-inek-a-11"
+ },
+ {
+  "id": 1216,
+  "ar": "حَدِيد",
+  "tr": "demir; keskin (görüş)",
+  "dosya": "1216.webp",
+  "surum": "1216-demir-a-53"
+ },
+ {
+  "id": 1238,
+  "ar": "سِجْن",
+  "tr": "zindan, hapishane",
+  "dosya": "1238.webp",
+  "surum": "1238-zindan-a-13"
+ },
+ {
+  "id": 1246,
+  "ar": "ظُلَّة",
+  "tr": "gölgelik, gölge veren bulut; sayvan, tabaka",
+  "dosya": "1246.webp",
+  "surum": "1246-golgelik-a-13"
+ },
+ {
+  "id": 1261,
+  "ar": "فَجْر",
+  "tr": "tan yeri ağarması, şafak, fecir; sabah (namazı) vakti",
+  "dosya": "1261.webp",
+  "surum": "1261-fecir-a-12"
+ },
+ {
   "id": 1264,
   "ar": "فَرَّ",
   "tr": "kaçmak",
   "dosya": "1264.webp",
   "surum": "1264-kacmak-a-21"
+ },
+ {
+  "id": 1265,
+  "ar": "فَجَّرَ",
+  "tr": "(suyu) fışkırtmak, yarıp akıtmak; (meçhulü) yarılıp taşmak",
+  "dosya": "1265.webp",
+  "surum": "1265-fiskirtmak-a-13"
+ },
+ {
+  "id": 1266,
+  "ar": "فِضَّة",
+  "tr": "gümüş",
+  "dosya": "1266.webp",
+  "surum": "1266-gumus-a-13"
+ },
+ {
+  "id": 1271,
+  "ar": "قَمِيص",
+  "tr": "gömlek",
+  "dosya": "1271.webp",
+  "surum": "1271-gomlek-a-12"
+ },
+ {
+  "id": 1274,
+  "ar": "كَأْس",
+  "tr": "kadeh (içindeki içecekle); içecek",
+  "dosya": "1274.webp",
+  "surum": "1274-kadeh-a-52"
+ },
+ {
+  "id": 1276,
+  "ar": "كَنْزٌ",
+  "tr": "hazine, gömülü/biriktirilmiş mal",
+  "dosya": "1276.webp",
+  "surum": "1276-gomulu-hazine-a-12"
+ },
+ {
+  "id": 1277,
+  "ar": "كَهْفٌ",
+  "tr": "mağara",
+  "dosya": "1277.webp",
+  "surum": "1277-magara-a-11"
+ },
+ {
+  "id": 1280,
+  "ar": "لُؤْلُؤٌ",
+  "tr": "inci",
+  "dosya": "1280.webp",
+  "surum": "1280-inci-a-13"
+ },
+ {
+  "id": 1284,
+  "ar": "مَوْج",
+  "tr": "dalga(lar)",
+  "dosya": "1284.webp",
+  "surum": "1284-dalga-a-13"
+ },
+ {
+  "id": 1290,
+  "ar": "مَلَأَ",
+  "tr": "doldurmak; (edilgen) dolmak, dolup taşmak",
+  "dosya": "1290.webp",
+  "surum": "1290-doldurmak-a-13"
+ },
+ {
+  "id": 1296,
+  "ar": "نَزَلَ",
+  "tr": "inmek; (bir yere) konmak, konaklamak; (azap) gelip çatmak",
+  "dosya": "1296.webp",
+  "surum": "1296-inmek-a-13"
+ },
+ {
+  "id": 1297,
+  "ar": "نَقَضَ",
+  "tr": "bozmak (ahdi, yemini); (ipliği) çözmek",
+  "dosya": "1297.webp",
+  "surum": "1297-orgu-sokmek-a-52"
+ },
+ {
+  "id": 1312,
+  "ar": "أَرْضَعَ",
+  "tr": "emzirmek, süt vermek",
+  "dosya": "1312.webp",
+  "surum": "1312-emzirmek-a-11"
+ },
+ {
+  "id": 1321,
+  "ar": "أَثَارَ",
+  "tr": "(toz, bulut) kaldırmak, savurmak; (toprağı) sürüp altüst etmek",
+  "dosya": "1321.webp",
+  "surum": "1321-toz-kaldirmak-a-13"
+ },
+ {
+  "id": 1326,
+  "ar": "أَسَاوِر",
+  "tr": "bilezikler",
+  "dosya": "1326.webp",
+  "surum": "1326-bilezikler-a-13"
+ },
+ {
+  "id": 1333,
+  "ar": "أَوْقَدَ",
+  "tr": "(ateş) yakmak, tutuşturmak",
+  "dosya": "1333.webp",
+  "surum": "1333-ates-yakmak-a-12"
  },
  {
   "id": 1361,
@@ -838,6 +1181,13 @@
   "tr": "satmak; (nefsini) feda etmek; satın almak",
   "dosya": "1600.webp",
   "surum": "1600-sincap-esnaf-a-21"
+ },
+ {
+  "id": 2199,
+  "ar": "أَكْثَرَ",
+  "tr": "çoğaltmak, çok yapmak",
+  "dosya": "2199.webp",
+  "surum": "2199-tohum-fidanlar-a-54"
  },
  {
   "id": 2509,
