@@ -1904,11 +1904,333 @@
   "surum": "1977-tek-basina-a-12"
  },
  {
+  "id": 1981,
+  "ar": "فُرَات",
+  "tr": "tatlı, içimi hoş (su)",
+  "dosya": "1981.webp",
+  "surum": "1981-tatli-su-a-13"
+ },
+ {
+  "id": 1983,
+  "ar": "فِرَاش",
+  "tr": "döşek, yatak; serilmiş yer (yeryüzü)",
+  "dosya": "1983.webp",
+  "surum": "1983-yatak-a-12"
+ },
+ {
+  "id": 1989,
+  "ar": "قَدِيم",
+  "tr": "eski, köhne; eskiden beri süregelen",
+  "dosya": "1989.webp",
+  "surum": "1989-eski-bisiklet2-a-12"
+ },
+ {
+  "id": 1992,
+  "ar": "قَارُورَة",
+  "tr": "şişe, billur kap (çoğulu: billurlar)",
+  "dosya": "1992.webp",
+  "surum": "1992-sise-a-13"
+ },
+ {
+  "id": 1993,
+  "ar": "قَاعِدَة",
+  "tr": "temel (binanın); (çoğulda) hayız ve evlilikten kesilmiş yaşlı kadınlar",
+  "dosya": "1993.webp",
+  "surum": "1993-ev-temeli2-a-12"
+ },
+ {
+  "id": 1999,
+  "ar": "قِرْد",
+  "tr": "maymun",
+  "dosya": "1999.webp",
+  "surum": "1999-maymun-a-12"
+ },
+ {
+  "id": 2004,
+  "ar": "كَنَزَ",
+  "tr": "(mal) yığıp saklamak, biriktirmek",
+  "dosya": "2004.webp",
+  "surum": "2004-sincap-kovuk-a-13"
+ },
+ {
+  "id": 2009,
+  "ar": "كَوَّرَ",
+  "tr": "dürmek, sarmak; (geceyi gündüze) dolamak; (güneş) dürülüp ışığı sönmek",
+  "dosya": "2009.webp",
+  "surum": "2009-durum-sarmak-a-13"
+ },
+ {
+  "id": 2012,
+  "ar": "لَهَبٌ",
+  "tr": "alev, ateşin yalımı; (Ebû Leheb) künyede geçer",
+  "dosya": "2012.webp",
+  "surum": "2012-alev-a-13"
+ },
+ {
+  "id": 2033,
+  "ar": "مِفْتَح",
+  "tr": "anahtar; (çoğ.) hazineler, hazine anahtarları",
+  "dosya": "2033.webp",
+  "surum": "2033-anahtar2-a-13"
+ },
+ {
+  "id": 2068,
+  "ar": "مِدْرَار",
+  "tr": "bol bol yağan (yağmur)",
+  "dosya": "2068.webp",
+  "surum": "2068-saganak-a-13"
+ },
+ {
+  "id": 2079,
+  "ar": "نَسَفَ",
+  "tr": "savurmak, toz edip dağıtmak; kökünden söküp atmak",
+  "dosya": "2079.webp",
+  "surum": "2079-kumdan-kale2-a-13"
+ },
+ {
+  "id": 2080,
+  "ar": "نَشَرَ",
+  "tr": "yaymak, açmak (sahifeleri); (rahmetini) yaymak; diriltmek",
+  "dosya": "2080.webp",
+  "surum": "2080-tomar-acmak-a-11"
+ },
+ {
+  "id": 2091,
+  "ar": "وَزَنَ",
+  "tr": "tartmak; tartıp vermek",
+  "dosya": "2091.webp",
+  "surum": "2091-mutfak-terazisi-a-13"
+ },
+ {
+  "id": 2096,
+  "ar": "وِعَاء",
+  "tr": "kap, çuval, yük kabı",
+  "dosya": "2096.webp",
+  "surum": "2096-bagli-cuval2-a-11"
+ },
+ {
+  "id": 2107,
+  "ar": "رَكَضَ",
+  "tr": "ayakla vurmak, tepmek; koşarak kaçmak",
+  "dosya": "2107.webp",
+  "surum": "2107-cifte-atmak2-a-13"
+ },
+ {
+  "id": 2111,
+  "ar": "اسْتَخْفَى",
+  "tr": "gizlenmek, saklanmak",
+  "dosya": "2111.webp",
+  "surum": "2111-tavsan-cali-a-13"
+ },
+ {
+  "id": 2114,
+  "ar": "تَشَقَّقَ",
+  "tr": "yarılmak, çatlamak, parça parça ayrılmak",
+  "dosya": "2114.webp",
+  "surum": "2114-kaya-su-a-13"
+ },
+ {
+  "id": 2121,
+  "ar": "لَوَى",
+  "tr": "bükmek, eğmek; (dilini) eğip bükmek; (birine) dönüp bakmak",
+  "dosya": "2121.webp",
+  "surum": "2121-demir-bukmek-a-13"
+ },
+ {
+  "id": 2130,
+  "ar": "سَجَنَ",
+  "tr": "hapsetmek, zindana atmak",
+  "dosya": "2130.webp",
+  "surum": "2130-aslan-kilit-a-13"
+ },
+ {
+  "id": 2157,
+  "ar": "أَثَاث",
+  "tr": "ev eşyası, döşeme; mal-mülk",
+  "dosya": "2157.webp",
+  "surum": "2157-ev-esyasi-a-13"
+ },
+ {
+  "id": 2159,
+  "ar": "أَثْمَرَ",
+  "tr": "meyve vermek, ürün vermek",
+  "dosya": "2159.webp",
+  "surum": "2159-limon-agaci-a-12"
+ },
+ {
+  "id": 2167,
+  "ar": "أَدْلَى",
+  "tr": "(kovayı kuyuya) sarkıtmak; (malı hâkimlere) aracı/rüşvet olarak vermek",
+  "dosya": "2167.webp",
+  "surum": "2167-kova-sarkitmak-a-12"
+ },
+ {
   "id": 2199,
   "ar": "أَكْثَرَ",
   "tr": "çoğaltmak, çok yapmak",
   "dosya": "2199.webp",
   "surum": "2199-tohum-fidanlar-a-54"
+ },
+ {
+  "id": 2201,
+  "ar": "كِمٌّ",
+  "tr": "meyve/tomurcuk kabuğu, çiçek zarfı (hurma salkımı kılıfı)",
+  "dosya": "2201.webp",
+  "surum": "2201-gul-tomurcugu-a-12"
+ },
+ {
+  "id": 2202,
+  "ar": "أَكْمَلَ",
+  "tr": "tamamlamak, kemale erdirmek",
+  "dosya": "2202.webp",
+  "surum": "2202-kemer-tasi3-a-12"
+ },
+ {
+  "id": 2217,
+  "ar": "أَوْعَى",
+  "tr": "kaba doldurup saklamak, yığıp biriktirmek; (kalpte) gizlemek",
+  "dosya": "2217.webp",
+  "surum": "2217-celik-kasa-a-13"
+ },
+ {
+  "id": 2224,
+  "ar": "إِبِل",
+  "tr": "develer, deve sürüsü",
+  "dosya": "2224.webp",
+  "surum": "2224-deve-surusu-a-12"
+ },
+ {
+  "id": 2238,
+  "ar": "اجْتَمَعَ",
+  "tr": "toplanmak, bir araya gelmek",
+  "dosya": "2238.webp",
+  "surum": "2238-penguenler2-a-12"
+ },
+ {
+  "id": 2257,
+  "ar": "اكْتَالَ",
+  "tr": "ölçerek almak (kendisi için)",
+  "dosya": "2257.webp",
+  "surum": "2257-olcek-bugday2-a-12"
+ },
+ {
+  "id": 2258,
+  "ar": "الْتَقَطَ",
+  "tr": "(yerden, yolda) bulup almak; yitik olarak bulup yanına almak",
+  "dosya": "2258.webp",
+  "surum": "2258-saksagan-yuzuk-a-13"
+ },
+ {
+  "id": 2262,
+  "ar": "انْسَلَخَ",
+  "tr": "sıyrılmak, soyulup çıkmak; (aylar) çıkıp geçmek",
+  "dosya": "2262.webp",
+  "surum": "2262-yilan-gomlegi-a-11"
+ },
+ {
+  "id": 2277,
+  "ar": "بَعِير",
+  "tr": "deve (yük devesi)",
+  "dosya": "2277.webp",
+  "surum": "2277-yuk-devesi-a-12"
+ },
+ {
+  "id": 2280,
+  "ar": "بَهِيج",
+  "tr": "iç açıcı, güzel, göz alıcı",
+  "dosya": "2280.webp",
+  "surum": "2280-lale-tarlasi-a-13"
+ },
+ {
+  "id": 2312,
+  "ar": "اصْطَلَى",
+  "tr": "ateşte ısınmak",
+  "dosya": "2312.webp",
+  "surum": "2312-kedi-soba-a-12"
+ },
+ {
+  "id": 2315,
+  "ar": "تَعَاوَنَ",
+  "tr": "yardımlaşmak",
+  "dosya": "2315.webp",
+  "surum": "2315-fareler-peynir2-a-11"
+ },
+ {
+  "id": 2318,
+  "ar": "فَاضَ",
+  "tr": "taşıp akmak (gözyaşı vb.)",
+  "dosya": "2318.webp",
+  "surum": "2318-kuvet-tasmak-a-12"
+ },
+ {
+  "id": 2326,
+  "ar": "مَارَ",
+  "tr": "çalkalanmak, sarsılıp dalgalanmak",
+  "dosya": "2326.webp",
+  "surum": "2326-calkalanmak-a-12"
+ },
+ {
+  "id": 2327,
+  "ar": "التَّنُّور",
+  "tr": "tandır, fırın; (Nûh tufanında) kaynayan tandır / yeryüzü",
+  "dosya": "2327.webp",
+  "surum": "2327-tandir-a-13"
+ },
+ {
+  "id": 2329,
+  "ar": "تَوَارَى",
+  "tr": "gizlenmek, saklanmak, gözden kaybolmak",
+  "dosya": "2329.webp",
+  "surum": "2329-perde-arkasi-a-13"
+ },
+ {
+  "id": 2334,
+  "ar": "صَاحَبَ",
+  "tr": "arkadaşlık etmek, eşlik etmek",
+  "dosya": "2334.webp",
+  "surum": "2334-kedi-kopek2-a-13"
+ },
+ {
+  "id": 2338,
+  "ar": "ثُعْبَان",
+  "tr": "büyük yılan, ejderha",
+  "dosya": "2338.webp",
+  "surum": "2338-koca-yilan-a-13"
+ },
+ {
+  "id": 2341,
+  "ar": "جَرَاد",
+  "tr": "çekirge",
+  "dosya": "2341.webp",
+  "surum": "2341-cekirge-a-12"
+ },
+ {
+  "id": 2348,
+  "ar": "جُبّ",
+  "tr": "kuyu (içi taşla örülmemiş)",
+  "dosya": "2348.webp",
+  "surum": "2348-kuyu-agzi2-a-11"
+ },
+ {
+  "id": 2349,
+  "ar": "جُرُز",
+  "tr": "kupkuru, bitkisiz (toprak)",
+  "dosya": "2349.webp",
+  "surum": "2349-kurak-toprak-a-13"
+ },
+ {
+  "id": 2350,
+  "ar": "جُنَّة",
+  "tr": "kalkan, siper; korunma aracı",
+  "dosya": "2350.webp",
+  "surum": "2350-kalkan-a-12"
+ },
+ {
+  "id": 2353,
+  "ar": "جِدَار",
+  "tr": "duvar",
+  "dosya": "2353.webp",
+  "surum": "2353-duvar-a-12"
  },
  {
   "id": 2509,
