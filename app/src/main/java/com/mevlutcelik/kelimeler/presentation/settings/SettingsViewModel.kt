@@ -21,6 +21,7 @@ import com.mevlutcelik.kelimeler.data.settings.SettingsRepository
 import com.mevlutcelik.kelimeler.data.settings.StudySettings
 import com.mevlutcelik.kelimeler.data.settings.SyncAccount
 import com.mevlutcelik.kelimeler.data.settings.ThemeMode
+import com.mevlutcelik.kelimeler.data.settings.WordImageSettings
 import com.mevlutcelik.kelimeler.data.study.StudyRepository
 import com.mevlutcelik.kelimeler.data.sync.SessionExpiredException
 import com.mevlutcelik.kelimeler.data.sync.SyncRepository
@@ -74,6 +75,13 @@ class SettingsViewModel @Inject constructor(
 
     val display: StateFlow<DisplaySettings> = settings.display
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DisplaySettings())
+
+    val wordImages: StateFlow<WordImageSettings> = settings.wordImages
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), WordImageSettings())
+
+    fun setWordImagesEnabled(value: Boolean) = viewModelScope.launch { settings.setWordImagesEnabled(value) }
+
+    fun showAllWordImages() = viewModelScope.launch { settings.showAllWordImages() }
 
     fun setArabicScale(value: Float) = viewModelScope.launch { settings.setArabicScale(value) }
 
