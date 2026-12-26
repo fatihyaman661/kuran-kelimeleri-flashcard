@@ -82,6 +82,8 @@
     <string name="study_finished_title">Tebrikler!</string>
     <string name="study_finished_body">Bugünlük kartlar bitti.</string>
     <string name="study_session_count">Bu oturumda %1$d kart çalıştın.</string>
+    <string name="study_waiting">%1$d kelime henüz tam oturmadı. Bir sonraki çalışmanda yeniden sorulacak.</string>
+    <string name="study_another_round">Şimdi bir tur daha çalış</string>
     <string name="study_back_home">Ana sayfaya dön</string>
 
     <!-- Süreler -->
@@ -355,7 +357,7 @@
     <string name="guide_daily_start">Bugün ekranında “Çalışmaya başla”ya dokun. O gün gelmesi gereken tekrarlar ve yeni kelimeler sırayla gelir; hepsi bitince “Tebrikler!” ekranı çıkar.</string>
     <string name="guide_daily_new">Her gün en fazla %1$d yeni kelime gelir; bu sayıyı Ayarlar\'dan değiştirebilirsin. Günün kartları bitince istersen “Bugün daha fazla yeni kelime” ile ekleyebilirsin.</string>
     <string name="guide_daily_every_day">Her gün çalış: bir gün atlarsan o günün tekrarları ertesi güne birikir. Az ama her gün çalışmak, haftada bir uzun çalışmaktan çok daha etkilidir.</string>
-    <string name="guide_daily_learning">Yeni öğrendiğin kelimeler dakikalar sonra yeniden gelebilir. Çalışma bittiğinde “Sıradaki öğrenme kartı … sonra açılacak” yazıyorsa biraz sonra tekrar uğra.</string>
+    <string name="guide_daily_learning">Yeni öğrendiğin kelimeler dakikalar sonra yeniden gelebilir. Günün yeni kelimeleri ve tekrarları bittikten sonra “Tekrar” ya da “Zor” dediklerin ise bir sonraki çalışmaya kalır. Çalışma bittiğinde “Sıradaki öğrenme kartı … sonra açılacak” yazıyorsa biraz sonra tekrar uğra.</string>
     <string name="guide_daily_words">Kelimeler sayfasında bütün kelimeleri görebilir, Arapça ya da Türkçe arayabilirsin.</string>
     <string name="guide_daily_sync">Uygulama internetsiz çalışır. Ayarlar\'dan Google ile giriş yaparsan ilerlemen cihazların arasında senkronlanır; ilerlemeni dosya olarak yedekleyebilirsin de.</string>
     <string name="guide_basics_done_title">Temel bilgiler bu kadar!</string>

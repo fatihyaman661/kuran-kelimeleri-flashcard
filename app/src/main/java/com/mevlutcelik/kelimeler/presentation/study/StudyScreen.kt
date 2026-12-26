@@ -129,7 +129,7 @@ fun StudyScreen(
         ) {
             when {
                 state.loading -> CircularProgressIndicator(color = PrimaryMint)
-                card == null -> Finished(state, onBack, viewModel::addNewToday)
+                card == null -> Finished(state, onBack, viewModel::addNewToday, viewModel::anotherRound)
                 else -> key(card.word.id, card.state?.reps) {
                     FlipCard(card, state.revealed, viewModel::reveal, viewModel::hide, viewModel::suspendCurrent)
                 }
@@ -376,7 +376,7 @@ private fun RatingBar(intervals: Map<Rating, Long>, onAnswer: (Rating) -> Unit) 
 }
 
 @Composable
-private fun Finished(state: StudyUiState, onBack: () -> Unit, onMoreNew: (Int) -> Unit) {
+private fun Finished(state: StudyUiState, onBack: () -> Unit, onMoreNew: (Int) -> Unit, onAnotherRound: () -> Unit) {
     val context = LocalContext.current
     var askMoreNew by remember { mutableStateOf(false) }
     if (askMoreNew) {
@@ -418,7 +418,18 @@ private fun Finished(state: StudyUiState, onBack: () -> Unit, onMoreNew: (Int) -
             if (state.reviewedInSession > 0) {
                 Text(stringResource(R.string.study_session_count, state.reviewedInSession), color = OnSurfaceMuted, textAlign = TextAlign.Center)
             }
-            state.nextLearningDue?.let {
+            if (state.waiting > 0) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    stringResource(R.string.study_waiting, state.waiting),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = OnSurfaceMuted,
+                    textAlign = TextAlign.Center,
+                )
+                TextButton(onClick = onAnotherRound) {
+                    Text(stringResource(R.string.study_another_round), color = PrimaryMint)
+                }
+            } else state.nextLearningDue?.let {
                 Spacer(Modifier.height(6.dp))
                 Text(
                     stringResource(R.string.home_next_learning, context.shortDuration(it - System.currentTimeMillis())),
@@ -427,7 +438,7 @@ private fun Finished(state: StudyUiState, onBack: () -> Unit, onMoreNew: (Int) -
                     textAlign = TextAlign.Center,
                 )
             }
-            Spacer(Modifier.height(28.dp))
+            Spacer(Modifier.height(if (state.waiting > 0) 12.dp else 28.dp))
             if (state.canAddNew) {
                 Button(
                     onClick = { askMoreNew = true },

@@ -1,5 +1,6 @@
 package com.mevlutcelik.kelimeler.data.study
 
+import com.mevlutcelik.fsrs.Rating
 import com.mevlutcelik.kelimeler.data.settings.NewOrder
 
 /**
@@ -12,6 +13,22 @@ data class QueueMix(val reviewsSinceNew: Int = 0, val newSinceReview: Int = 0) {
         CardKind.Review -> QueueMix(reviewsSinceNew = reviewsSinceNew + 1, newSinceReview = 0)
         CardKind.Learning -> this
     }
+}
+
+/**
+ * Oturumun son turu: günün yeni kelimeleri ve tekrarları bitmiş, geriye yalnızca öğrenme kartları kalmıştır.
+ * Bu turda "Tekrar" ya da "Zor" denen kelime [waiting]'e girer ve bu oturumda bir daha sorulmaz; yoksa
+ * bilinmeyen birkaç kelime dakikalık adımlarla durmadan döner ve çalışma hiç bitmez. "İyi" kartı bir adım
+ * ilerlettiği için tur her durumda sonlanır. Kartın FSRS durumu değişmez: kelime sonraki oturumda yine gelir.
+ */
+data class LastRound(val waiting: Set<String> = emptySet()) {
+    fun after(wordId: String, rating: Rating, newLeft: Int, reviewsDue: Int): LastRound {
+        val lastRound = newLeft <= 0 && reviewsDue <= 0
+        return if (lastRound && rating <= Rating.Hard) LastRound(waiting + wordId) else this
+    }
+
+    /** Cevabı geri alınan kelime yeniden sorulabilir. */
+    fun undo(wordId: String) = LastRound(waiting - wordId)
 }
 
 /**
