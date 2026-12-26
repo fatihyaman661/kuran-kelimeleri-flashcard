@@ -290,7 +290,7 @@
     <string name="guide_meaning_title">Anlamı</string>
     <string name="guide_meaning_body">Altında kökü ve Kur\'an\'da kaç defa geçtiği yazar. Birçok kelimede hatırlatıcı bir görsel de vardır.</string>
     <string name="guide_verses_title">Kur\'an\'da geçtiği yerler</string>
-    <string name="guide_verses_body">Kelime ayette renkli yazılır. Oynat düğmesiyle ayeti dinleyebilirsin; ilk dinleyişte internet kullanır, sonra telefonda kalır.</string>
+    <string name="guide_verses_body">Kelime ayette renkli yazılır. Oynat düğmesiyle ayeti dinle; ilk seferinde internet kullanır.</string>
     <string name="guide_rate_title">Ne kadar hatırladın?</string>
     <string name="guide_rate_body">Bilemediysen “Tekrar”, zorlandıysan “Zor”, bildiysen “İyi”, hemen bildiysen “Kolay”. Birine dokun.</string>
     <string name="guide_rate_picked">Bu cevapla kelime %1$s sonra yeniden gelir. Her butonun süresi altında yazar.</string>
@@ -308,7 +308,8 @@
     <string name="guide_daily_title">Her gün birkaç dakika</string>
     <string name="guide_daily_start">Bugün ekranındaki kartları her gün bitir. Az ama her gün çalışmak en etkilisidir.</string>
     <string name="guide_daily_new">Günde en fazla %1$d yeni kelime gelir. Sayıyı Ayarlar\'dan değiştirebilirsin.</string>
-    <string name="guide_daily_sync">İnternetsiz de çalışır. Ayarlar\'dan Google ile giriş yaparsan ilerlemen cihazların arasında eşitlenir.</string>
+    <string name="guide_daily_offline">Kelimeleri internetsiz de çalışabilirsin.</string>
+    <string name="guide_daily_sync">Ayarlar\'dan Google ile giriş yaparsan ilerlemen cihazların arasında eşitlenir.</string>
 
     <!-- Seviye tespiti -->
     <string name="guide_placement_title">Daha önce Arapça çalıştın mı?</string>

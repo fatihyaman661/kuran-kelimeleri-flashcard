@@ -32,10 +32,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -56,12 +59,15 @@ import com.mevlutcelik.kelimeler.R
 import com.mevlutcelik.kelimeler.data.deck.Example
 import com.mevlutcelik.kelimeler.data.recitation.Recitation
 import com.mevlutcelik.kelimeler.data.recitation.VerseRef
+import com.mevlutcelik.kelimeler.data.settings.WordImageSettings
 import com.mevlutcelik.kelimeler.presentation.common.ExampleVerse
+import com.mevlutcelik.kelimeler.presentation.common.LocalWordImageControls
 import com.mevlutcelik.kelimeler.presentation.common.MihrabFrame
 import com.mevlutcelik.kelimeler.presentation.common.ReciteButton
 import com.mevlutcelik.kelimeler.presentation.common.SectionLabel
 import com.mevlutcelik.kelimeler.presentation.common.StatusDot
 import com.mevlutcelik.kelimeler.presentation.common.WordImage
+import com.mevlutcelik.kelimeler.presentation.common.WordImageControls
 import com.mevlutcelik.kelimeler.presentation.common.metaLine
 import com.mevlutcelik.kelimeler.presentation.common.rememberRecitation
 import com.mevlutcelik.kelimeler.presentation.theme.ArabicStyles
@@ -237,13 +243,21 @@ private fun CardBack(step: GuideStep) {
             )
             Spacer(Modifier.height(6.dp))
             Text(metaLine(GuideWord), style = MaterialTheme.typography.bodySmall.copy(fontSize = 13.sp), color = OnSurfaceMuted, textAlign = TextAlign.Center)
-            WordImage(GuideWord.id, Modifier.padding(top = 12.dp))
+            GuideImage(Modifier.padding(top = 12.dp))
         }
         Column(Modifier.section(GuideStep.Verses)) {
             SectionLabel(stringResource(R.string.section_examples))
             GuideDetails.examples.forEach { GuideExample(it) }
         }
     }
+}
+
+/** Örnek kelimenin görseli; gizleme düğmesi rehberde denenebilir ama asıl ayarı değiştirmez. */
+@Composable
+private fun GuideImage(modifier: Modifier = Modifier) {
+    var hidden by rememberSaveable { mutableStateOf(false) }
+    val controls = WordImageControls(WordImageSettings(hidden = if (hidden) setOf(GuideWord.id) else emptySet())) { _, hide -> hidden = hide }
+    CompositionLocalProvider(LocalWordImageControls provides controls) { WordImage(GuideWord.id, modifier) }
 }
 
 /** Kartın arkasındaki örnek ayet; dinleme düğmesi burada da gerçekten çalar. */

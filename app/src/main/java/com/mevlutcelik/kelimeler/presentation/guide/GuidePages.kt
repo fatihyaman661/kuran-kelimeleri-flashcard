@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AddCircleOutline
+import androidx.compose.material.icons.filled.CloudOff
 import androidx.compose.material.icons.filled.Sync
 import androidx.compose.material.icons.filled.Today
 import androidx.compose.material3.MaterialTheme
@@ -33,6 +34,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.mevlutcelik.kelimeler.R
 import com.mevlutcelik.kelimeler.data.settings.StudySettings
+import com.mevlutcelik.kelimeler.data.sync.SYNC_CONFIGURED
 import com.mevlutcelik.kelimeler.presentation.common.ContentCard
 import com.mevlutcelik.kelimeler.presentation.common.HeroBackground
 import com.mevlutcelik.kelimeler.presentation.common.IconBadge
@@ -95,7 +97,8 @@ internal fun DailyPage(onPlacement: () -> Unit) {
         GuideHeading(stringResource(R.string.guide_daily_title))
         DailyRow(Icons.Filled.Today, stringResource(R.string.guide_daily_start))
         DailyRow(Icons.Filled.AddCircleOutline, stringResource(R.string.guide_daily_new, StudySettings.DEFAULT_NEW_PER_DAY))
-        DailyRow(Icons.Filled.Sync, stringResource(R.string.guide_daily_sync))
+        DailyRow(Icons.Filled.CloudOff, stringResource(R.string.guide_daily_offline))
+        if (SYNC_CONFIGURED) DailyRow(Icons.Filled.Sync, stringResource(R.string.guide_daily_sync))
         // Daha önce Arapça çalışmış olanlar baştaki bildikleri kelimelerle uğraşmasın.
         ContentCard {
             Text(stringResource(R.string.guide_placement_title), style = MaterialTheme.typography.titleMedium)
