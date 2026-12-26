@@ -52,6 +52,9 @@ sealed interface SyncState {
 
 class SessionExpiredException : IOException("Oturumun süresi doldu")
 
+/** Bu derlemede senkron tanımlı mı; değilse uygulamada senkrondan hiç söz edilmez. */
+val SYNC_CONFIGURED = BuildConfig.SYNC_URL.isNotBlank() && BuildConfig.GOOGLE_CLIENT_ID.isNotBlank()
+
 /**
  * Google hesabıyla giriş ve cihazlar arası senkron (sunucu: server/, Cloudflare Pages Functions + D1).
  *
@@ -68,7 +71,7 @@ class SyncRepository @Inject constructor(
     private val reviewDao: ReviewDao,
     private val study: StudyRepository,
 ) {
-    val isConfigured = BuildConfig.SYNC_URL.isNotBlank() && BuildConfig.GOOGLE_CLIENT_ID.isNotBlank()
+    val isConfigured get() = SYNC_CONFIGURED
 
     private val _state = MutableStateFlow<SyncState>(SyncState.Idle)
     val state: StateFlow<SyncState> = _state.asStateFlow()
