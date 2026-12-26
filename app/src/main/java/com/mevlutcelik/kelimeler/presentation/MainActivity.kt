@@ -24,6 +24,7 @@ import com.mevlutcelik.kelimeler.presentation.theme.Background
 import com.mevlutcelik.kelimeler.presentation.theme.KelimelerTheme
 import com.mevlutcelik.kelimeler.presentation.theme.OnSurface
 import com.mevlutcelik.kelimeler.presentation.theme.TextScales
+import com.mevlutcelik.kelimeler.data.reminder.ReminderNotifier
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 import kotlinx.coroutines.CoroutineScope
@@ -37,6 +38,7 @@ class MainActivity : ComponentActivity() {
     @Inject lateinit var sync: SyncRepository
     @Inject lateinit var settings: SettingsRepository
     @Inject @ApplicationScope lateinit var appScope: CoroutineScope
+    @Inject lateinit var reminder: ReminderNotifier
 
     override fun onCreate(savedInstanceState: Bundle?) {
         applySystemBars(dark = true)
@@ -65,6 +67,11 @@ class MainActivity : ComponentActivity() {
     private fun applySystemBars(dark: Boolean) {
         val style = if (dark) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = style, navigationBarStyle = style)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        reminder.dismiss()
     }
 
     override fun onStop() {
