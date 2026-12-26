@@ -284,7 +284,7 @@
     <string name="guide_meaning_title">Anlamı</string>
     <string name="guide_meaning_body">Altında kökü ve Kur\'an\'da kaç defa geçtiği yazar. Birçok kelimede hatırlatıcı bir görsel de vardır.</string>
     <string name="guide_verses_title">Kur\'an\'da geçtiği yerler</string>
-    <string name="guide_verses_body">Kelime ayette renkli yazılır. Oynat düğmesine dokunup ayeti dinleyebilirsin.</string>
+    <string name="guide_verses_body">Kelime ayette renkli yazılır. Oynat düğmesiyle ayeti dinleyebilirsin; ilk dinleyişte internet kullanır, sonra telefonda kalır.</string>
     <string name="guide_rate_title">Ne kadar hatırladın?</string>
     <string name="guide_rate_body">Bilemediysen “Tekrar”, zorlandıysan “Zor”, bildiysen “İyi”, hemen bildiysen “Kolay”. Birine dokun.</string>
     <string name="guide_rate_picked">Bu cevapla kelime %1$s sonra yeniden gelir. Her butonun süresi altında yazar.</string>
