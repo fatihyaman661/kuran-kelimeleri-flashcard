@@ -150,9 +150,10 @@ interface CardStateDao {
     @Query(
         """SELECT s.* FROM card_states s JOIN words w ON w.id = s.wordId
            WHERE w.retired = 0 AND NOT EXISTS (SELECT 1 FROM suspended x WHERE x.wordId = s.wordId) AND s.phase IN (1, 3) AND s.due <= :until
+           AND s.wordId NOT IN (:except)
            ORDER BY s.due LIMIT 1""",
     )
-    suspend fun nextLearning(until: Long): CardStateEntity?
+    suspend fun nextLearning(until: Long, except: Set<String>): CardStateEntity?
 
     @Query(
         """SELECT MIN(s.due) FROM card_states s JOIN words w ON w.id = s.wordId
@@ -168,9 +169,10 @@ interface CardStateDao {
 
     @Query(
         """SELECT COUNT(*) FROM card_states s JOIN words w ON w.id = s.wordId
-           WHERE w.retired = 0 AND NOT EXISTS (SELECT 1 FROM suspended x WHERE x.wordId = s.wordId) AND s.phase IN (1, 3) AND s.due <= :until""",
+           WHERE w.retired = 0 AND NOT EXISTS (SELECT 1 FROM suspended x WHERE x.wordId = s.wordId) AND s.phase IN (1, 3) AND s.due <= :until
+           AND s.wordId NOT IN (:except)""",
     )
-    suspend fun learningDueCount(until: Long): Int
+    suspend fun learningDueCount(until: Long, except: Set<String>): Int
 
     @Query(
         """SELECT COUNT(*) FROM card_states s JOIN words w ON w.id = s.wordId

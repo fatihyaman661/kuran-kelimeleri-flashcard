@@ -101,7 +101,8 @@ class StudyRepository @Inject constructor(
         return (limit - stateDao.introducedSince(todayStart(now))).coerceAtLeast(0)
     }
 
-    suspend fun overview(now: Long = System.currentTimeMillis()): StudyOverview {
+    /** [waiting]: bu oturumda bir daha sorulmayacak öğrenme kartları (bkz. [LastRound]); sayılmazlar. */
+    suspend fun overview(now: Long = System.currentTimeMillis(), waiting: Set<String> = emptySet()): StudyOverview {
         val learned = stateDao.learned()
         val suspended = suspendedDao.totals()
         val unseen = wordDao.newCount()
@@ -112,7 +113,7 @@ class StudyRepository @Inject constructor(
         val perDay = reviewDao.timesSince(clock.startOfDay(firstDay)).groupingBy { clock.dayOf(it) }.eachCount()
         return StudyOverview(
             newAvailable = minOf(newLeftToday(now), unseen),
-            learningDue = stateDao.learningDueCount(now + LEARN_AHEAD_MS),
+            learningDue = stateDao.learningDueCount(now + LEARN_AHEAD_MS, waiting),
             reviewDue = stateDao.reviewDueCount(now),
             nextLearningDue = stateDao.nextLearningDue(),
             learnedWords = learned.words,
@@ -136,17 +137,21 @@ class StudyRepository @Inject constructor(
      * Sıradaki kart: vakti gelmiş öğrenme adımları her zaman önce (Anki'de de gün içi öğrenme
      * bekletilmez). Sonra vakti gelmiş tekrarlar ile günlük sınır dahilindeki yeni kelimeler ayardaki
      * sıraya göre ([NewOrder], [pickNew]). Hiçbiri yoksa 20 dakika içinde açılacak öğrenme kartı
-     * (Anki'deki "önden öğrenme").
+     * (Anki'deki "önden öğrenme"). [waiting]'deki kelimeler bu oturumda sorulmaz (bkz. [LastRound]).
      */
-    suspend fun nextCard(now: Long = System.currentTimeMillis(), mix: QueueMix = QueueMix()): StudyCard? {
-        stateDao.nextLearning(now)?.let { return load(it.wordId, it, now) }
+    suspend fun nextCard(
+        now: Long = System.currentTimeMillis(),
+        mix: QueueMix = QueueMix(),
+        waiting: Set<String> = emptySet(),
+    ): StudyCard? {
+        stateDao.nextLearning(now, waiting)?.let { return load(it.wordId, it, now) }
         val newLeft = minOf(newLeftToday(now), wordDao.newCount())
         if (pickNew(settings.currentStudy().newOrder, stateDao.reviewDueCount(now), newLeft, mix)) {
             nextNewWord()?.let { return load(it.id, null, now, it) }
         }
         stateDao.nextReview(now)?.let { return load(it.wordId, it, now) }
         if (newLeft > 0) nextNewWord()?.let { return load(it.id, null, now, it) }
-        stateDao.nextLearning(now + LEARN_AHEAD_MS)?.let { return load(it.wordId, it, now) }
+        stateDao.nextLearning(now + LEARN_AHEAD_MS, waiting)?.let { return load(it.wordId, it, now) }
         return null
     }
 

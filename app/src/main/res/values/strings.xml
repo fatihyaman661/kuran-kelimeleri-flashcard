@@ -82,6 +82,8 @@
     <string name="study_finished_title">Tebrikler!</string>
     <string name="study_finished_body">Bugünlük kartlar bitti.</string>
     <string name="study_session_count">Bu oturumda %1$d kart çalıştın.</string>
+    <string name="study_waiting">%1$d kelime henüz tam oturmadı. Bir sonraki çalışmanda yeniden sorulacak.</string>
+    <string name="study_another_round">Şimdi bir tur daha çalış</string>
     <string name="study_back_home">Ana sayfaya dön</string>
 
     <!-- Süreler -->

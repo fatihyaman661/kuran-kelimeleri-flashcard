@@ -7,6 +7,7 @@ import com.mevlutcelik.fsrs.DayClock
 import com.mevlutcelik.fsrs.Phase
 import com.mevlutcelik.fsrs.Rating
 import com.mevlutcelik.kelimeler.R
+import com.mevlutcelik.kelimeler.data.study.LastRound
 import com.mevlutcelik.kelimeler.data.study.QueueMix
 import com.mevlutcelik.kelimeler.data.study.StudyCard
 import com.mevlutcelik.kelimeler.data.study.StudyRepository
@@ -34,6 +35,8 @@ data class StudyUiState(
     /** Bu oturumda geri alınabilecek işlem sayısı (cevaplar ve askıya almalar). */
     val undoable: Int = 0,
     val nextLearningDue: Long? = null,
+    /** Son turda bilinemeyip sonraki çalışmaya bırakılan kelime sayısı (bkz. [LastRound]). */
+    val waiting: Int = 0,
     /** Destede hiç görülmemiş kelime kaldıysa oturum sonunda bugünkü sınır artırılabilir. */
     val canAddNew: Boolean = false,
     val newPerDay: Int = 0,
@@ -57,6 +60,7 @@ class StudyViewModel @Inject constructor(
     private var shownAt = 0L
     private var busy = false
     private var mix = QueueMix()
+    private var lastRound = LastRound()
 
     init {
         loadNext()
@@ -65,8 +69,8 @@ class StudyViewModel @Inject constructor(
     private fun loadNext() {
         viewModelScope.launch {
             val now = System.currentTimeMillis()
-            val card = study.nextCard(now, mix)
-            val overview = study.overview(now)
+            val card = study.nextCard(now, mix, lastRound.waiting)
+            val overview = study.overview(now, lastRound.waiting)
             _state.update {
                 it.copy(
                     loading = false,
@@ -75,6 +79,7 @@ class StudyViewModel @Inject constructor(
                     counts = StudyCounts(overview.newAvailable, overview.learningDue, overview.reviewDue),
                     intervals = card?.let { c -> intervals(c, now) }.orEmpty(),
                     nextLearningDue = overview.nextLearningDue,
+                    waiting = lastRound.waiting.size,
                     canAddNew = overview.unseenWords > 0,
                     newPerDay = overview.newPerDay,
                     bonusNewToday = overview.bonusNewToday,
@@ -107,6 +112,8 @@ class StudyViewModel @Inject constructor(
             val now = System.currentTimeMillis()
             study.answer(card, rating, now, now - shownAt)
             mix = mix.after(card.kind)
+            val counts = _state.value.counts
+            lastRound = lastRound.after(card.word.id, rating, counts.new, counts.review)
             _state.update { it.copy(reviewedInSession = it.reviewedInSession + 1, undoable = it.undoable + 1) }
             loadNext()
         }
@@ -130,8 +137,17 @@ class StudyViewModel @Inject constructor(
         busy = true
         viewModelScope.launch {
             study.addNewToday(amount)
+            lastRound = LastRound()
             loadNext()
         }
+    }
+
+    /** Sonraki çalışmaya bırakılan kelimeleri hemen bir tur daha sorar. */
+    fun anotherRound() {
+        if (busy) return
+        busy = true
+        lastRound = LastRound()
+        loadNext()
     }
 
     fun undo() {
@@ -140,6 +156,7 @@ class StudyViewModel @Inject constructor(
         viewModelScope.launch {
             @StringRes val message = when (val result = study.undoLast()) {
                 is UndoResult.Undone -> {
+                    lastRound = lastRound.undo(result.wordId)
                     _state.update {
                         it.copy(
                             reviewedInSession = if (result.answer) (it.reviewedInSession - 1).coerceAtLeast(0) else it.reviewedInSession,
