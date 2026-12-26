@@ -95,6 +95,25 @@ Senkron (Google ile giriş) yayına alınırsa veri güvenliği formu ve gizlili
 
 ## Sürüm notları
 
+### 1.2.0 (versionCode 9)
+
+```
+• 1015 kelimenin kartında görsel; tek tek ya da Ayarlar'dan tümüyle gizlenebilir.
+• Örnek ayetleri Mishary Rashid Alafasy'nin kıraatiyle dinleyebilirsiniz.
+• Günlük hatırlatma: Ayarlar'dan açılır, saatini siz seçersiniz.
+• Örnek bir kelime üzerinde gösteren daha kısa rehber.
+• Günün kelimeleri bitince çalışmanın bitmemesi sorunu düzeltildi.
+• Gün sonu ekranında yeni görseller, Hz. Sâlih için ayrı kart.
+```
+
+### 1.1.0 (versionCode 8)
+
+```
+• Örnek ayetlerin mealinde, kelimenin Türkçe karşılığı da yeşil vurgulanıyor.
+• Yalnızca cinsiyeti farklı olan dişil kelimeler eril kartlarla birleştirildi.
+• el-Müfredât alıntılarında ve kelime listesinde düzeltmeler.
+```
+
 ### 1.1.0 (versionCode 7) — ilk üretim sürümü
 
 ```

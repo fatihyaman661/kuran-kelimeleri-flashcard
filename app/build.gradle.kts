@@ -35,8 +35,8 @@ android {
         applicationId = "com.mevlutcelik.kelimeler"
         minSdk = 26
         targetSdk = 36
-        versionCode = 7
-        versionName = "1.1.0"
+        versionCode = 9
+        versionName = "1.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "DECK_BASE_URL", "\"https://raw.githubusercontent.com/fatihyaman661/kuran-kelimeleri-flashcard/main/data/\"")
