@@ -9680,12 +9680,92 @@
   "kart": "y<RbVk5mnx"
  },
  {
+  "id": 1430,
+  "ar": "غَلَّ",
+  "tr": "(ganimetten) hıyanet etmek, aşırmak; bukağı vurmak, bağlamak",
+  "dosya": "1430.webp",
+  "surum": "1430-ganimet-asiran-a-11",
+  "kart": "v,k$id7~B("
+ },
+ {
   "id": 1432,
   "ar": "فَرَقَ",
   "tr": "ayırmak, yarmak; (hükmü) ayırıp belirlemek; (فَرِقَ يَفْرَقُ) korkmak",
   "dosya": "1432.webp",
   "surum": "1432-denizin-yarilmasi-a-12",
   "kart": "M)o=c$HcLm"
+ },
+ {
+  "id": 1433,
+  "ar": "فَرَّطَ",
+  "tr": "kusur etmek, ihmal etmek, eksik bırakmak",
+  "dosya": "1433.webp",
+  "surum": "1433-kuruyan-bahce-a-12",
+  "kart": "yF.a~(r(=g"
+ },
+ {
+  "id": 1434,
+  "ar": "فَصَلَ",
+  "tr": "(yerden) ayrılmak, yola çıkmak; (aralarında) hükmetmek, ayırmak",
+  "dosya": "1434.webp",
+  "surum": "1434-iskeleden-ayrilan-a-11",
+  "kart": "DL(o]z5v|o"
+ },
+ {
+  "id": 1435,
+  "ar": "فَوْج",
+  "tr": "bölük, kafile, topluluk",
+  "dosya": "1435.webp",
+  "surum": "1435-atkili-kafileler-a-11",
+  "kart": "lB:2&TWLOe"
+ },
+ {
+  "id": 1436,
+  "ar": "قَائِل",
+  "tr": "söyleyen, diyen",
+  "dosya": "1436.webp",
+  "surum": "1436-kutuda-kurbaga-a-12",
+  "kart": "Cd;|03oIE{"
+ },
+ {
+  "id": 1437,
+  "ar": "قَارِعَة",
+  "tr": "(kapıyı çalarcasına) çarpan felaket; el-Kâria: kıyamet",
+  "dosya": "1437.webp",
+  "surum": "1437-kapiyi-doven-a-11",
+  "kart": "fb#.lJSzi|"
+ },
+ {
+  "id": 1438,
+  "ar": "قَبَضَ",
+  "tr": "avuçlamak, kavramak; (eli) cimrilikle tutmak; daraltmak; (canı/gölgeyi) almak",
+  "dosya": "1438.webp",
+  "surum": "1438-yumrugu-sikisan-a-11",
+  "kart": "P&:o@F8b9&"
+ },
+ {
+  "id": 1440,
+  "ar": "كَافَّةٌ",
+  "tr": "hep birlikte, topyekûn; bütün (insanlara)",
+  "dosya": "1440.webp",
+  "surum": "1440-toplu-foto-a-11",
+  "kart": "c;-]ucf]:~"
+ },
+ {
+  "id": 1441,
+  "ar": "كَذَّاب",
+  "tr": "çok yalancı, yalanı bol",
+  "dosya": "1441.webp",
+  "surum": "1441-arkada-parmak-a-11",
+  "kart": "k31xx>0TMV"
+ },
+ {
+  "id": 1443,
+  "ar": "كَفَّارٌ",
+  "tr": "çok nankör, inkârda ısrarlı",
+  "dosya": "1443.webp",
+  "surum": "1443-sutu-deviren-a-11",
+  "kart": "q7zj`EgaN{"
  },
  {
   "id": 1444,
@@ -9712,12 +9792,180 @@
   "kart": "vAs&aJ<6x<"
  },
  {
+  "id": 1450,
+  "ar": "مَسْئُول",
+  "tr": "sorumlu, sorguya çekilen; istenen",
+  "dosya": "1450.webp",
+  "surum": "1450-sorgudaki-rakun-a-12",
+  "kart": "u:KtJ`n.}r"
+ },
+ {
+  "id": 1451,
+  "ar": "مَكَانَةٌ",
+  "tr": "hal, durum, imkân (gücünüz yettiğince); mevki",
+  "dosya": "1451.webp",
+  "surum": "1451-elinden-gelen-a-11",
+  "kart": "gRQkn!@Q9y"
+ },
+ {
+  "id": 1452,
+  "ar": "مَلُومٌ",
+  "tr": "kınanmış, kınanacak olan, ayıplanan",
+  "dosya": "1452.webp",
+  "surum": "1452-parmakla-gosterilen-a-11",
+  "kart": "d3lTs-TF~,"
+ },
+ {
   "id": 1453,
   "ar": "مَهْد",
   "tr": "beşik; döşek gibi hazırlanmış yer",
   "dosya": "1453.webp",
   "surum": "1453-besik-a-12",
   "kart": "p*oh%&Z5p>"
+ },
+ {
+  "id": 1454,
+  "ar": "مَيْت",
+  "tr": "ölü, cansız; (kalben) ölü, cahil",
+  "dosya": "1454.webp",
+  "surum": "1454-cansiz-balik-a-12",
+  "kart": "hoF0yGahOq"
+ },
+ {
+  "id": 1455,
+  "ar": "مُبْطِل",
+  "tr": "bâtıla sapan, hakkı iptal etmeye çalışan",
+  "dosya": "1455.webp",
+  "surum": "1455-tas-boyayan-a-12",
+  "kart": "qz%QmcoJ6U"
+ },
+ {
+  "id": 1456,
+  "ar": "مُتْرَف",
+  "tr": "nimet içinde şımarmış, refaha dalmış",
+  "dosya": "1456.webp",
+  "surum": "1456-havuzda-simarik-a-12",
+  "kart": "AC&Vc)]Dz;"
+ },
+ {
+  "id": 1457,
+  "ar": "مُخْرَج",
+  "tr": "çıkarılan; (kabirden) çıkarılacak olan",
+  "dosya": "1457.webp",
+  "surum": "1457-havuc-cikaran-a-11",
+  "kart": "tV6_%cO@1="
+ },
+ {
+  "id": 1458,
+  "ar": "مُسْتَضْعَفٌ",
+  "tr": "zayıf düşürülmüş, ezilen (kimse)",
+  "dosya": "1458.webp",
+  "surum": "1458-dev-botun-altinda-a-11",
+  "kart": "AqT~)2Nt??"
+ },
+ {
+  "id": 1459,
+  "ar": "مُصْبِح",
+  "tr": "sabaha giren, sabahleyin (yapan)",
+  "dosya": "1459.webp",
+  "surum": "1459-damda-gerinen-a-12",
+  "kart": "g9_*?-MtcX"
+ },
+ {
+  "id": 1462,
+  "ar": "مُنْذَر",
+  "tr": "uyarılmış olan",
+  "dosya": "1462.webp",
+  "surum": "1462-kapana-karsi-a-12",
+  "kart": "I/[,!b{[v]"
+ },
+ {
+  "id": 1464,
+  "ar": "مُوقِن",
+  "tr": "kesin inanan, yakîn sahibi",
+  "dosya": "1464.webp",
+  "surum": "1464-asma-kopru-kecisi-a-12",
+  "kart": "O$-43MZL=v"
+ },
+ {
+  "id": 1465,
+  "ar": "مِرْيَةٌ",
+  "tr": "şüphe, tereddüt, kuşku",
+  "dosya": "1465.webp",
+  "surum": "1465-buzu-yoklayan-a-12",
+  "kart": "AK+<YKcQJJ"
+ },
+ {
+  "id": 1466,
+  "ar": "مِصْرُ",
+  "tr": "Mısır; (nekre olarak: mısran) herhangi bir şehir",
+  "dosya": "1466.webp",
+  "surum": "1466-nil-yelkenlileri-a-11",
+  "kart": "H{y2y)&[eD"
+ },
+ {
+  "id": 1467,
+  "ar": "نَادِم",
+  "tr": "pişman olan",
+  "dosya": "1467.webp",
+  "surum": "1467-kutukte-pisman-a-11",
+  "kart": "HzxyCMz9el"
+ },
+ {
+  "id": 1468,
+  "ar": "نَصَحَ",
+  "tr": "öğüt vermek, iyiliğini istemek; (Allah ve Resûlüne) samimi/ihlaslı olmak",
+  "dosya": "1468.webp",
+  "surum": "1468-kask-baglayan-a-11",
+  "kart": "eslXuf5{]?"
+ },
+ {
+  "id": 1469,
+  "ar": "نَكِيرٌ",
+  "tr": "inkâr, tepki; (Allah'ın) cezalandırması, şiddetli karşılık",
+  "dosya": "1469.webp",
+  "surum": "1469-mektubu-reddeden-a-12",
+  "kart": "ty^8kQMeln"
+ },
+ {
+  "id": 1473,
+  "ar": "نِكَاح",
+  "tr": "nikâh, evlilik (akdi)",
+  "dosya": "1473.webp",
+  "surum": "1473-nikah-masasi-a-12",
+  "kart": "uV}@Yy[XB7"
+ },
+ {
+  "id": 1474,
+  "ar": "هَلَكَ",
+  "tr": "helâk olmak, ölmek; yok olup gitmek",
+  "dosya": "1474.webp",
+  "surum": "1474-dinozor-iskeleti-a-12",
+  "kart": "rZI?d>UDfa"
+ },
+ {
+  "id": 1475,
+  "ar": "وَازِرَة",
+  "tr": "(günah) yüklenen, yük taşıyan (nefis)",
+  "dosya": "1475.webp",
+  "surum": "1475-kendi-yuku-a-12",
+  "kart": "Q|ZL(O>:`8"
+ },
+ {
+  "id": 1476,
+  "ar": "وَهَنَ",
+  "tr": "zayıflamak, gevşemek, yılmak",
+  "dosya": "1476.webp",
+  "surum": "1476-gucu-tukenen-a-12",
+  "kart": "LLo#|o.TG3"
+ },
+ {
+  "id": 1478,
+  "ar": "بَخَسَ",
+  "tr": "eksiltmek, hakkını eksik vermek",
+  "dosya": "1478.webp",
+  "surum": "1478-teraziye-basan-a-11",
+  "kart": "G&0Q2EQ5kn"
  },
  {
   "id": 1480,
@@ -9728,6 +9976,14 @@
   "kart": "b]UIz;D*)c"
  },
  {
+  "id": 1481,
+  "ar": "رَكَعَ",
+  "tr": "rükû etmek, eğilmek; boyun eğmek",
+  "dosya": "1481.webp",
+  "surum": "1481-takkeli-ruku-a-11",
+  "kart": "z^Or9oEl,b"
+ },
+ {
   "id": 1482,
   "ar": "رَهِقَ",
   "tr": "kaplamak, bürümek",
@@ -9736,12 +9992,60 @@
   "kart": "n-<mnC:/sV"
  },
  {
+  "id": 1483,
+  "ar": "شَفَعَ",
+  "tr": "şefaat etmek, aracı olmak",
+  "dosya": "1483.webp",
+  "surum": "1483-rica-eden-papagan-a-12",
+  "kart": "qH04@j/IJF"
+ },
+ {
+  "id": 1484,
+  "ar": "اعْتَذَرَ",
+  "tr": "özür dilemek, mazeret ileri sürmek",
+  "dosya": "1484.webp",
+  "surum": "1484-cicekle-ozur-a-11",
+  "kart": "rCYYjXDo9="
+ },
+ {
   "id": 1485,
   "ar": "عَرَجَ",
   "tr": "yükselmek, yukarı çıkmak",
   "dosya": "1485.webp",
   "surum": "1485-yukselmek-a-12",
   "kart": "p1s0*^C2H"
+ },
+ {
+  "id": 1486,
+  "ar": "امْتَرَى",
+  "tr": "şüphe etmek, kuşkuya düşmek; (hakkında) çekişmek",
+  "dosya": "1486.webp",
+  "surum": "1486-kararsiz-tavsan-a-11",
+  "kart": "xBvW#[]PVb"
+ },
+ {
+  "id": 1487,
+  "ar": "أَدَّى",
+  "tr": "ödemek, eda etmek; (emaneti) sahibine teslim etmek",
+  "dosya": "1487.webp",
+  "surum": "1487-parasini-odeyen-a-12",
+  "kart": "Hgy1K(lk=o"
+ },
+ {
+  "id": 1488,
+  "ar": "عَمَّرَ",
+  "tr": "uzun ömür vermek, ömrünü uzatmak",
+  "dosya": "1488.webp",
+  "surum": "1488-mumlu-pasta-a-11",
+  "kart": "z`{OJbQcPu"
+ },
+ {
+  "id": 1489,
+  "ar": "أَفْتَى",
+  "tr": "fetva vermek, görüş bildirmek; (rüya) yorumlamak",
+  "dosya": "1489.webp",
+  "surum": "1489-ruya-yorumlayan-a-12",
+  "kart": "P&1Tk4=@[m"
  },
  {
   "id": 1500,
