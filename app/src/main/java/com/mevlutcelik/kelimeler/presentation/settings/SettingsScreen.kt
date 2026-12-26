@@ -1,5 +1,19 @@
 package com.mevlutcelik.kelimeler.presentation.settings
 
+import android.Manifest
+import android.app.TimePickerDialog
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
+import android.provider.Settings
+import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.core.content.ContextCompat
+import androidx.core.app.NotificationManagerCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import com.mevlutcelik.kelimeler.data.settings.ReminderSettings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
@@ -105,6 +119,8 @@ fun SettingsScreen(onOpenPlacement: () -> Unit = {}, viewModel: SettingsViewMode
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             StudySection(state.study, viewModel::setRetention, viewModel::setNewPerDay, viewModel::setNewOrder, onOpenPlacement)
+            val reminder by viewModel.reminder.collectAsStateWithLifecycle()
+            ReminderSection(reminder, viewModel::setReminderEnabled, viewModel::setReminderTime)
             val display by viewModel.display.collectAsStateWithLifecycle()
             DisplaySection(display, viewModel::setTheme, viewModel::setArabicScale, viewModel::setLatinScale, viewModel::resetDisplay)
             DeckSection(state, viewModel)
@@ -199,6 +215,75 @@ private fun StudySection(
         Text(stringResource(R.string.placement_settings_body), style = MaterialTheme.typography.bodySmall, color = OnSurfaceMuted)
         Spacer(Modifier.height(8.dp))
         SecondaryButton(stringResource(R.string.placement_settings_button), onOpenPlacement)
+    }
+}
+
+@Composable
+private fun ReminderSection(reminder: ReminderSettings, onEnabled: (Boolean) -> Unit, onTime: (Int) -> Unit) {
+    val context = LocalContext.current
+    // Bildirim izni ve sistem ayarı, kullanıcı Android ayarlarından dönünce yeniden okunur.
+    var notificationsOn by remember { mutableStateOf(NotificationManagerCompat.from(context).areNotificationsEnabled()) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        notificationsOn = NotificationManagerCompat.from(context).areNotificationsEnabled()
+    }
+    var denied by remember { mutableStateOf(false) }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        notificationsOn = NotificationManagerCompat.from(context).areNotificationsEnabled()
+        denied = !granted
+        if (granted) onEnabled(true)
+    }
+    fun enable() {
+        val needsPermission = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        if (needsPermission) permission.launch(Manifest.permission.POST_NOTIFICATIONS) else onEnabled(true)
+    }
+
+    ContentCard {
+        SectionTitle(Icons.Filled.Notifications, stringResource(R.string.section_reminder))
+        Spacer(Modifier.height(12.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.reminder_toggle), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+                Text(stringResource(R.string.reminder_toggle_body), style = MaterialTheme.typography.bodySmall, color = OnSurfaceMuted)
+            }
+            Spacer(Modifier.width(12.dp))
+            Switch(
+                checked = reminder.enabled,
+                onCheckedChange = { if (it) enable() else onEnabled(false) },
+                colors = SwitchDefaults.colors(checkedTrackColor = PrimaryMint, checkedThumbColor = OnMint),
+            )
+        }
+        if (reminder.enabled) {
+            Spacer(Modifier.height(14.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.reminder_time), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f))
+                Text(
+                    "%02d:%02d".format(reminder.hour, reminder.minute),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = PrimaryMint,
+                    fontWeight = FontWeight.SemiBold,
+                )
+                Spacer(Modifier.width(12.dp))
+                SecondaryButton(stringResource(R.string.reminder_time_change), onClick = {
+                    TimePickerDialog(context, { _, hour, minute -> onTime(hour * 60 + minute) }, reminder.hour, reminder.minute, true).show()
+                })
+            }
+        }
+        val warning = when {
+            reminder.enabled && !notificationsOn -> R.string.reminder_blocked
+            denied && !reminder.enabled -> R.string.reminder_denied
+            else -> null
+        }
+        if (warning != null) {
+            Spacer(Modifier.height(10.dp))
+            Text(stringResource(warning), style = MaterialTheme.typography.bodySmall, color = OnSurfaceMuted)
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(stringResource(R.string.reminder_open_settings), onClick = {
+                context.startActivity(
+                    Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName),
+                )
+            })
+        }
     }
 }
 

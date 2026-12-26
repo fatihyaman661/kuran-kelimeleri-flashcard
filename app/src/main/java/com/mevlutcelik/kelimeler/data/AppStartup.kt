@@ -6,6 +6,7 @@ import com.mevlutcelik.kelimeler.data.deck.DeckChange
 import com.mevlutcelik.kelimeler.data.deck.DeckCheck
 import com.mevlutcelik.kelimeler.data.deck.DeckRepository
 import com.mevlutcelik.kelimeler.data.glossary.GlossaryRepository
+import com.mevlutcelik.kelimeler.data.reminder.ReminderScheduler
 import com.mevlutcelik.kelimeler.data.sync.SyncRepository
 import com.mevlutcelik.kelimeler.di.ApplicationScope
 import java.util.concurrent.atomic.AtomicBoolean
@@ -27,6 +28,7 @@ class AppStartup @Inject constructor(
     private val glossary: GlossaryRepository,
     private val backup: BackupRepository,
     private val sync: SyncRepository,
+    private val reminders: ReminderScheduler,
     @ApplicationScope private val scope: CoroutineScope,
 ) {
     private val started = AtomicBoolean(false)
@@ -40,6 +42,8 @@ class AppStartup @Inject constructor(
 
     fun start() {
         if (!started.compareAndSet(false, true)) return
+        // Alarm bir şekilde düşmüşse (ör. uygulama zorla durdurulmuş) her açılışta yeniden kurulur.
+        reminders.syncInBackground()
         scope.launch {
             try {
                 deck.ensureInstalled()
