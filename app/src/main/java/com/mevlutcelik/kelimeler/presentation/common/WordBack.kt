@@ -81,6 +81,9 @@ fun WordBack(
             Text(word.category, style = MaterialTheme.typography.bodyMedium, color = OnSurfaceMuted, textAlign = TextAlign.Center)
         }
 
+        // Ayrıntı ekranında anlam yukarıdaki kahraman kartında; görsel onun hemen altına gelir.
+        if (!showHeader) WordImage(word.id)
+
         if (details.forms.isNotEmpty()) {
             Spacer(Modifier.height(14.dp))
             FormsBox(details.forms)
@@ -99,6 +102,7 @@ fun WordBack(
             )
             Spacer(Modifier.height(6.dp))
             Text(metaLine(word), style = MaterialTheme.typography.bodySmall.copy(fontSize = 13.sp), color = OnSurfaceMuted, textAlign = TextAlign.Center)
+            WordImage(word.id, Modifier.padding(top = 16.dp))
         }
 
         if (details.examples.isNotEmpty()) {

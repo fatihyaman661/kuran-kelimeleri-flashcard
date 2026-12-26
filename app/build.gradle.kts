@@ -1,3 +1,4 @@
+import groovy.json.JsonSlurper
 import java.util.Properties
 
 plugins {
@@ -87,8 +88,8 @@ android {
     }
 }
 
-// Uygulamayla gelen deste, ıstılahat ve kıraat zamanları: data/ altındaki dosyalar derleme sırasında assets'e
-// kopyalanır, depoda tek kopya kalır.
+// Uygulamayla gelen deste, ıstılahat, kıraat zamanları ve kelime görselleri: data/ ve gorseller/ altındaki dosyalar
+// derleme sırasında assets'e kopyalanır, depoda tek kopya kalır.
 abstract class BundleDeckTask : DefaultTask() {
     @get:InputFile
     @get:PathSensitive(PathSensitivity.NONE)
@@ -102,6 +103,10 @@ abstract class BundleDeckTask : DefaultTask() {
     @get:PathSensitive(PathSensitivity.NONE)
     abstract val recitationTimings: RegularFileProperty
 
+    @get:InputDirectory
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val wordImages: DirectoryProperty
+
     @get:OutputDirectory
     abstract val outputDir: DirectoryProperty
 
@@ -113,6 +118,18 @@ abstract class BundleDeckTask : DefaultTask() {
         deck.get().asFile.copyTo(out.resolve("deck.db.gz"))
         glossary.get().asFile.copyTo(out.resolve("istilahat.md"))
         recitationTimings.get().asFile.copyTo(out.resolve("kiraat-zamanlari.txt"))
+
+        // liste.json'daki "kart" destedeki kelime kimliğidir (Anki GUID'i); uygulama görseli bu dizinden bulur.
+        val source = wordImages.get().asFile
+        val images = out.resolve("kelime-gorselleri").apply { mkdirs() }
+        val list = JsonSlurper().parse(source.resolve("liste.json")) as List<*>
+        images.resolve("dizin.tsv").writeText(
+            list.joinToString("\n", postfix = "\n") { item ->
+                val entry = item as Map<*, *>
+                source.resolve("${entry["dosya"]}").copyTo(images.resolve("${entry["dosya"]}"))
+                "${entry["kart"]}\t${entry["dosya"]}"
+            },
+        )
     }
 }
 
@@ -120,6 +137,7 @@ val bundleDeck = tasks.register<BundleDeckTask>("bundleDeck") {
     deck.set(rootProject.layout.projectDirectory.file("data/deck.db.gz"))
     glossary.set(rootProject.layout.projectDirectory.file("data/istilahat.md"))
     recitationTimings.set(rootProject.layout.projectDirectory.file("data/kiraat-zamanlari.txt"))
+    wordImages.set(rootProject.layout.projectDirectory.dir("gorseller/kelimeler"))
 }
 
 androidComponents {
