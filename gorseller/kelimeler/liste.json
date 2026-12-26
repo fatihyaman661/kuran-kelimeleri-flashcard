@@ -7088,12 +7088,148 @@
   "kart": "C%bZ7iklS4"
  },
  {
+  "id": 1049,
+  "ar": "مَنْفَعَة",
+  "tr": "faydalar, yararlar, menfaatler",
+  "dosya": "1049.webp",
+  "surum": "1049-yararli-agac-a-12",
+  "kart": "pxnkIm8Kuq"
+ },
+ {
+  "id": 1050,
+  "ar": "مَوَدَّة",
+  "tr": "sevgi, muhabbet, dostluk",
+  "dosya": "1050.webp",
+  "surum": "1050-sokulan-at-a-12",
+  "kart": "C)DTQBKnXZ"
+ },
+ {
+  "id": 1051,
+  "ar": "مُتَّكِئ",
+  "tr": "yaslanan, dayanmış, (koltuklara) kurulmuş",
+  "dosya": "1051.webp",
+  "surum": "1051-yaslanan-kedi-a-11",
+  "kart": "N}f5AQcH`E"
+ },
+ {
+  "id": 1053,
+  "ar": "مُدْبِر",
+  "tr": "arkasını dönen, sırt çevirip kaçan",
+  "dosya": "1053.webp",
+  "surum": "1053-sirtini-donen-a-11",
+  "kart": "bCJeB1%t[O"
+ },
+ {
+  "id": 1054,
+  "ar": "مُشْفِق",
+  "tr": "korkan, endişe eden; şefkatli",
+  "dosya": "1054.webp",
+  "surum": "1054-merakli-anne-a-12",
+  "kart": "D56Xu$w}!2"
+ },
+ {
+  "id": 1055,
+  "ar": "مُقَرَّب",
+  "tr": "(Allah'a) yakın kılınmış, mukarreb",
+  "dosya": "1055.webp",
+  "surum": "1055-en-yakin-koltuk-a-11",
+  "kart": "fp/!ZVy>-a"
+ },
+ {
   "id": 1056,
   "ar": "مِثْقَال",
   "tr": "ağırlık, miktar (zerre kadar); tartı birimi",
   "dosya": "1056.webp",
   "surum": "1056-tarti-agirliklari-a-13",
   "kart": "C:X}bpqW5U"
+ },
+ {
+  "id": 1057,
+  "ar": "مِيقَات",
+  "tr": "belirlenmiş vakit; buluşma zamanı; vakit ölçüsü",
+  "dosya": "1057.webp",
+  "surum": "1057-bulusma-saati-a-11",
+  "kart": "z]2[sHkE8w"
+ },
+ {
+  "id": 1058,
+  "ar": "نَفَرَ",
+  "tr": "(savaşa/ilme) çıkmak, sefere koşmak; ürküp kaçmak",
+  "dosya": "1058.webp",
+  "surum": "1058-sefere-kazlar-a-11",
+  "kart": "c6X&SKLuPR"
+ },
+ {
+  "id": 1059,
+  "ar": "نُزُل",
+  "tr": "konuk ağırlaması, ikram (yiyecek); konak",
+  "dosya": "1059.webp",
+  "surum": "1059-misafir-sofrasi-a-12",
+  "kart": "uI|8^@!6X["
+ },
+ {
+  "id": 1060,
+  "ar": "هَمَّ",
+  "tr": "(bir şeye) niyetlenmek, kastetmek, yeltenmek",
+  "dosya": "1060.webp",
+  "surum": "1060-adimini-kaldiran-a-12",
+  "kart": "E48^5HldMT"
+ },
+ {
+  "id": 1061,
+  "ar": "هَوَى",
+  "tr": "(yukarıdan) düşmek, inmek; (هَوِيَ) arzulamak, meyletmek",
+  "dosya": "1061.webp",
+  "surum": "1061-pencereden-saksi-a-12",
+  "kart": "BGi:!`|[=4"
+ },
+ {
+  "id": 1062,
+  "ar": "وَصِيَّة",
+  "tr": "vasiyet; tavsiye, emir",
+  "dosya": "1062.webp",
+  "surum": "1062-vasiyet-veren-a-11",
+  "kart": "z2RaNNU[-4"
+ },
+ {
+  "id": 1063,
+  "ar": "يَئِسَ",
+  "tr": "ümidini kesmek, ümitsizliğe düşmek",
+  "dosya": "1063.webp",
+  "surum": "1063-umitsiz-kopek-a-11",
+  "kart": "bhS!>81p0&"
+ },
+ {
+  "id": 1064,
+  "ar": "طَمِعَ",
+  "tr": "ummak, umut etmek; göz dikmek, tamah etmek",
+  "dosya": "1064.webp",
+  "surum": "1064-tabaga-goz-diken-a-11",
+  "kart": "oY2W@E#pKc"
+ },
+ {
+  "id": 1065,
+  "ar": "يَقِين",
+  "tr": "kesin bilgi, şüphesiz bilgi; ölüm",
+  "dosya": "1065.webp",
+  "surum": "1065-altin-isiran-a-11",
+  "kart": "m2c&AK/_Rj"
+ },
+ {
+  "id": 1066,
+  "ar": "يَمّ",
+  "tr": "deniz, büyük nehir",
+  "dosya": "1066.webp",
+  "surum": "1066-engin-deniz-a-11",
+  "kart": "GUYpA9/T^3"
+ },
+ {
+  "id": 1067,
+  "ar": "انْتَظَرَ",
+  "tr": "beklemek, gözlemek",
+  "dosya": "1067.webp",
+  "surum": "1067-durakta-kopek-a-11",
+  "kart": "QtR6l/&MTv"
  },
  {
   "id": 1068,
@@ -7104,6 +7240,78 @@
   "kart": "M-awcZ7w7v"
  },
  {
+  "id": 1069,
+  "ar": "حَسْرَة",
+  "tr": "hasret, pişmanlık ve iç yarası; (يَا حَسْرَتَنَا) eyvah bize!",
+  "dosya": "1069.webp",
+  "surum": "1069-kirik-vazo-a-11",
+  "kart": "y=}FKHpS;B"
+ },
+ {
+  "id": 1070,
+  "ar": "رِبًا",
+  "tr": "faiz, riba; artsın diye verilen fazlalık",
+  "dosya": "1070.webp",
+  "surum": "1070-buyuyen-borc-a-12",
+  "kart": "l`4k.QmAI_"
+ },
+ {
+  "id": 1071,
+  "ar": "فَتًى",
+  "tr": "genç, delikanlı; genç hizmetçi, uşak; (çoğ.) gençler, yiğitler",
+  "dosya": "1071.webp",
+  "surum": "1071-dagci-genc-a-11",
+  "kart": "K~r^sE$m[2"
+ },
+ {
+  "id": 1072,
+  "ar": "سَابِق",
+  "tr": "öne geçen, öncü; önce gelen",
+  "dosya": "1072.webp",
+  "surum": "1072-onde-tavsan-a-11",
+  "kart": "^U$q^fBr4"
+ },
+ {
+  "id": 1073,
+  "ar": "مُهَاجِرٌ",
+  "tr": "hicret eden, muhacir",
+  "dosya": "1073.webp",
+  "surum": "1073-hicret-kervan-a-11",
+  "kart": "KC9Wog.Np+"
+ },
+ {
+  "id": 1076,
+  "ar": "أَبْقَى",
+  "tr": "daha kalıcı, daha devamlı",
+  "dosya": "1076.webp",
+  "surum": "1076-tas-gul-a-11",
+  "kart": "quifJO$(-x"
+ },
+ {
+  "id": 1077,
+  "ar": "أَثِيم",
+  "tr": "çok günahkâr, günaha batmış",
+  "dosya": "1077.webp",
+  "surum": "1077-kara-cuvallar-a-12",
+  "kart": "G3|AB,hA9T"
+ },
+ {
+  "id": 1078,
+  "ar": "أَشْهَدَ",
+  "tr": "şahit tutmak; (bir şeye) tanık kılmak",
+  "dosya": "1078.webp",
+  "surum": "1078-imza-sahitleri-a-12",
+  "kart": "y|xUpyKKI["
+ },
+ {
+  "id": 1079,
+  "ar": "أَصِيل",
+  "tr": "akşamüstü, ikindi ile akşam arası",
+  "dosya": "1079.webp",
+  "surum": "1079-aksam-traktor-a-12",
+  "kart": "s;thq[q5IP"
+ },
+ {
   "id": 1080,
   "ar": "أَفَاضَ",
   "tr": "akıtmak, dökmek; (kalabalıkla) akın edip ayrılmak (Arafat'tan); (söze) dalmak",
@@ -7112,12 +7320,172 @@
   "kart": "d3]PW_lY]5"
  },
  {
+  "id": 1081,
+  "ar": "أَنْسَى",
+  "tr": "unutturmak; (âyeti) hafızalardan sildirmek",
+  "dosya": "1081.webp",
+  "surum": "1081-unutturan-kelebek-a-12",
+  "kart": "CyV{(ls=gx"
+ },
+ {
+  "id": 1082,
+  "ar": "أَهْدَى",
+  "tr": "daha doğru yolda olan, (yolca) daha doğru",
+  "dosya": "1082.webp",
+  "surum": "1082-daha-dogru-yol-a-12",
+  "kart": "lJ]/lo>xbn"
+ },
+ {
+  "id": 1084,
+  "ar": "أُكُل",
+  "tr": "meyve, yemiş; yenen ürün",
+  "dosya": "1084.webp",
+  "surum": "1084-meyve-yemis-a-12",
+  "kart": "oxwG1HdDi6"
+ },
+ {
   "id": 1085,
   "ar": "أَمْطَرَ",
   "tr": "yağdırmak (çoğunlukla azap olarak taş vb.)",
   "dosya": "1085.webp",
   "surum": "1085-dolu2-a-13",
   "kart": "u*8J@n~PiQ"
+ },
+ {
+  "id": 1086,
+  "ar": "إِخْوَة",
+  "tr": "kardeşler",
+  "dosya": "1086.webp",
+  "surum": "1086-dort-serce-a-12",
+  "kart": "g}I>r#bQk1"
+ },
+ {
+  "id": 1087,
+  "ar": "إِصْلَاحٌ",
+  "tr": "ıslah, düzeltme; barıştırma, arayı bulma",
+  "dosya": "1087.webp",
+  "surum": "1087-baristiran-kopek-a-12",
+  "kart": "P[m]Wg$?*n"
+ },
+ {
+  "id": 1088,
+  "ar": "اثْنَتَانِ",
+  "tr": "iki (müennes); (اثْنَتَا عَشْرَةَ) on iki",
+  "dosya": "1088.webp",
+  "surum": "1088-cift-eldiven-a-12",
+  "kart": "J=U0?9ztMB"
+ },
+ {
+  "id": 1089,
+  "ar": "اخْتِلَاف",
+  "tr": "(gece ile gündüzün) birbiri ardınca gelmesi; farklılık; ihtilaf, anlaşmazlık",
+  "dosya": "1089.webp",
+  "surum": "1089-gece-gunduz-yari-a-11",
+  "kart": "L6Bk}/jU5f"
+ },
+ {
+  "id": 1090,
+  "ar": "اضْطَرَّ",
+  "tr": "zorlamak, mecbur bırakmak; (edilgen) çaresiz kalmak",
+  "dosya": "1090.webp",
+  "surum": "1090-suda-kalan-kedi-a-12",
+  "kart": "Nbj)@LVAcU"
+ },
+ {
+  "id": 1091,
+  "ar": "اعْتَزَلَ",
+  "tr": "ayrılmak, uzak durmak, çekilmek",
+  "dosya": "1091.webp",
+  "surum": "1091-ayrilan-koyun-a-12",
+  "kart": "cS)CPlC2,}"
+ },
+ {
+  "id": 1092,
+  "ar": "افْتَدَى",
+  "tr": "fidye vererek kendini kurtarmak; (bir şeyi) kurtulmalık olarak vermek",
+  "dosya": "1092.webp",
+  "surum": "1092-fidye-kirpi-a-11",
+  "kart": "A7m]iJb!Bb"
+ },
+ {
+  "id": 1093,
+  "ar": "الْتَقَى",
+  "tr": "karşılaşmak, buluşmak; (iki ordu) karşı karşıya gelmek; (iki deniz/su) birleşmek",
+  "dosya": "1093.webp",
+  "surum": "1093-kopru-kecileri-a-12",
+  "kart": "lK]?SkCL=N"
+ },
+ {
+  "id": 1094,
+  "ar": "انْتَصَرَ",
+  "tr": "hakkını almak, kendini savunmak; (zulme karşı) yardım bulmak, üstün gelmek; (Allah) cezalandırmak",
+  "dosya": "1094.webp",
+  "surum": "1094-kovalayan-serce-a-12",
+  "kart": "k`]x%n^G(^"
+ },
+ {
+  "id": 1097,
+  "ar": "بَيْع",
+  "tr": "satış, alışveriş, ticaret",
+  "dosya": "1097.webp",
+  "surum": "1097-manav-satis-a-12",
+  "kart": "u#NuBa[|$o"
+ },
+ {
+  "id": 1098,
+  "ar": "بُعْد",
+  "tr": "uzaklık; (beddua olarak) helâk, rahmetten uzak olsun",
+  "dosya": "1098.webp",
+  "surum": "1098-uzak-ev-a-11",
+  "kart": "ljH0(EuR;^"
+ },
+ {
+  "id": 1099,
+  "ar": "بُكْرَة",
+  "tr": "sabah, sabah erkenden; günün başı",
+  "dosya": "1099.webp",
+  "surum": "1099-sabah-horoz-a-11",
+  "kart": "EEe)rVTV9x"
+ },
+ {
+  "id": 1100,
+  "ar": "بُنْيَان",
+  "tr": "bina, yapı",
+  "dosya": "1100.webp",
+  "surum": "1100-kat-bina-a-12",
+  "kart": "gazRgSoRHg"
+ },
+ {
+  "id": 1101,
+  "ar": "تَبْدِيل",
+  "tr": "değiştirme, değişiklik",
+  "dosya": "1101.webp",
+  "surum": "1101-lastik-degistiren-a-11",
+  "kart": "M#&vOE)HU2"
+ },
+ {
+  "id": 1102,
+  "ar": "تَنَازَعَ",
+  "tr": "çekişmek, anlaşmazlığa düşmek; (kadehi) birbirinden kapışmak",
+  "dosya": "1102.webp",
+  "surum": "1102-cekisen-kopekler-a-11",
+  "kart": "A8RE7{coyV"
+ },
+ {
+  "id": 1103,
+  "ar": "تَنَزَّلَ",
+  "tr": "(peyderpey) inmek",
+  "dosya": "1103.webp",
+  "surum": "1103-parasutlu-civcivler-a-11",
+  "kart": "bls8_(3w>_"
+ },
+ {
+  "id": 1104,
+  "ar": "تَوْبَة",
+  "tr": "tövbe, günahtan dönüş",
+  "dosya": "1104.webp",
+  "surum": "1104-temizlenen-ayi-a-12",
+  "kart": "Gd?zhP=Zd~"
  },
  {
   "id": 1109,
