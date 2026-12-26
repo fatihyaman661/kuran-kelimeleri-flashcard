@@ -181,6 +181,12 @@
     <string name="theme_system">Sistem</string>
     <string name="theme_light">Açık</string>
     <string name="theme_dark">Koyu</string>
+    <string name="images_title">Kelime görselleri</string>
+    <string name="images_body">Kartın arka yüzünde kelimeyi anlatan çizimi gösterir.</string>
+    <string name="images_hidden_count">Tek tek gizlediğin görsel: %1$d</string>
+    <string name="images_show_all">Hepsini geri getir</string>
+    <string name="image_hide">Bu görseli gizle</string>
+    <string name="image_show">Görseli göster</string>
     <string name="display_arabic">Arapça yazı</string>
     <string name="display_arabic_body">Kelimeler, ayetler, çekim tabloları ve el-Müfredât metni.</string>
     <string name="display_latin">Latin harfli yazı</string>

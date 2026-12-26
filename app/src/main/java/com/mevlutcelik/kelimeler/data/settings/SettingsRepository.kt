@@ -8,6 +8,7 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import com.mevlutcelik.fsrs.FsrsParameters
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -81,6 +82,9 @@ data class DisplaySettings(
     }
 }
 
+/** Kelime görselleri: [enabled] hepsini birden açıp kapatır; [hidden] tek tek gizlenen kelimelerin kimlikleri (GUID). */
+data class WordImageSettings(val enabled: Boolean = true, val hidden: Set<String> = emptySet())
+
 data class DeckInfo(val version: String?, val checkedAt: Long)
 
 data class SyncAccount(val token: String, val email: String, val cursor: Long, val lastSyncAt: Long)
@@ -101,6 +105,10 @@ class SettingsRepository @Inject constructor(
 
     val display: Flow<DisplaySettings> = store.data.map {
         DisplaySettings(arabicScale = it[ARABIC_SCALE] ?: 1f, latinScale = it[LATIN_SCALE] ?: 1f, theme = ThemeMode.of(it[THEME]))
+    }
+
+    val wordImages: Flow<WordImageSettings> = store.data.map {
+        WordImageSettings(enabled = it[WORD_IMAGES] ?: true, hidden = it[HIDDEN_IMAGES].orEmpty())
     }
 
     val deck: Flow<DeckInfo> = store.data.map { DeckInfo(it[DECK_VERSION], it[DECK_CHECKED_AT] ?: 0L) }
@@ -158,6 +166,22 @@ class SettingsRepository @Inject constructor(
         }
     }
 
+    suspend fun setWordImagesEnabled(value: Boolean) {
+        store.edit { it[WORD_IMAGES] = value }
+    }
+
+    suspend fun setWordImageHidden(wordId: String, hidden: Boolean) {
+        store.edit {
+            val current = it[HIDDEN_IMAGES].orEmpty()
+            it[HIDDEN_IMAGES] = if (hidden) current + wordId else current - wordId
+        }
+    }
+
+    /** Tek tek gizlenen bütün görselleri geri getirir. */
+    suspend fun showAllWordImages() {
+        store.edit { it.remove(HIDDEN_IMAGES) }
+    }
+
     suspend fun setDeckVersion(version: String, checkedAt: Long) {
         store.edit {
             it[DECK_VERSION] = version
@@ -202,6 +226,8 @@ class SettingsRepository @Inject constructor(
         val ARABIC_SCALE = floatPreferencesKey("arabic_scale")
         val LATIN_SCALE = floatPreferencesKey("latin_scale")
         val THEME = stringPreferencesKey("theme")
+        val WORD_IMAGES = booleanPreferencesKey("word_images")
+        val HIDDEN_IMAGES = stringSetPreferencesKey("hidden_word_images")
         val DECK_VERSION = stringPreferencesKey("deck_version")
         val DECK_CHECKED_AT = longPreferencesKey("deck_checked_at")
         val SYNC_TOKEN = stringPreferencesKey("sync_token")

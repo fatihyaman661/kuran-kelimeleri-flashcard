@@ -9,8 +9,10 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mevlutcelik.kelimeler.data.AppStartup
@@ -19,6 +21,8 @@ import com.mevlutcelik.kelimeler.data.settings.SettingsRepository
 import com.mevlutcelik.kelimeler.data.settings.ThemeMode
 import com.mevlutcelik.kelimeler.data.sync.SyncRepository
 import com.mevlutcelik.kelimeler.di.ApplicationScope
+import com.mevlutcelik.kelimeler.presentation.common.LocalWordImageControls
+import com.mevlutcelik.kelimeler.presentation.common.WordImageControls
 import com.mevlutcelik.kelimeler.presentation.navigation.KelimelerApp
 import com.mevlutcelik.kelimeler.presentation.theme.Background
 import com.mevlutcelik.kelimeler.presentation.theme.KelimelerTheme
@@ -43,8 +47,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         startup.start()
         setContent {
-            // Yazı boyutu ayarı okunana kadar (ilk kare) yalnızca zemin çizilir; yazılar sonradan zıplamaz.
+            // Görünüm ayarları okunana kadar (ilk kare) yalnızca zemin çizilir; yazılar ve görseller sonradan zıplamaz.
             val display by settings.display.collectAsStateWithLifecycle(initialValue = null)
+            val images by settings.wordImages.collectAsStateWithLifecycle(initialValue = null)
             val scales = display?.let { TextScales(it.arabicScale, it.latinScale) }
             val dark = when (display?.theme ?: ThemeMode.Dark) {
                 ThemeMode.System -> isSystemInDarkTheme()
@@ -55,7 +60,14 @@ class MainActivity : ComponentActivity() {
             KelimelerTheme(dark, scales ?: TextScales()) {
                 // Kök yüzey metin ve simgelere açık içerik rengini verir.
                 Surface(Modifier.fillMaxSize(), color = Background, contentColor = OnSurface) {
-                    if (scales != null) KelimelerApp()
+                    images?.takeIf { scales != null }?.let { imageSettings ->
+                        val controls = remember(imageSettings) {
+                            WordImageControls(imageSettings) { wordId, hidden ->
+                                appScope.launch { settings.setWordImageHidden(wordId, hidden) }
+                            }
+                        }
+                        CompositionLocalProvider(LocalWordImageControls provides controls) { KelimelerApp() }
+                    }
                 }
             }
         }
