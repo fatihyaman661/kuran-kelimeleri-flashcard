@@ -12,9 +12,11 @@ import com.mevlutcelik.kelimeler.data.deck.DeckRepository
 import com.mevlutcelik.kelimeler.data.glossary.GlossaryRepository
 import com.mevlutcelik.kelimeler.data.local.ReviewDao
 import com.mevlutcelik.kelimeler.data.local.WordDao
+import com.mevlutcelik.kelimeler.data.reminder.ReminderScheduler
 import com.mevlutcelik.kelimeler.data.settings.DeckInfo
 import com.mevlutcelik.kelimeler.data.settings.DisplaySettings
 import com.mevlutcelik.kelimeler.data.settings.NewOrder
+import com.mevlutcelik.kelimeler.data.settings.ReminderSettings
 import com.mevlutcelik.kelimeler.data.settings.SettingsRepository
 import com.mevlutcelik.kelimeler.data.settings.StudySettings
 import com.mevlutcelik.kelimeler.data.settings.SyncAccount
@@ -56,6 +58,7 @@ class SettingsViewModel @Inject constructor(
     private val backup: BackupRepository,
     private val sync: SyncRepository,
     private val study: StudyRepository,
+    private val reminders: ReminderScheduler,
     wordDao: WordDao,
     reviewDao: ReviewDao,
 ) : ViewModel() {
@@ -79,6 +82,19 @@ class SettingsViewModel @Inject constructor(
     fun setTheme(value: ThemeMode) = viewModelScope.launch { settings.setTheme(value) }
 
     fun resetDisplay() = viewModelScope.launch { settings.resetDisplay() }
+
+    val reminder: StateFlow<ReminderSettings> = settings.reminder
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ReminderSettings(false, ReminderSettings.DEFAULT_MINUTE_OF_DAY))
+
+    fun setReminderEnabled(value: Boolean) = viewModelScope.launch {
+        settings.setReminderEnabled(value)
+        reminders.sync()
+    }
+
+    fun setReminderTime(minuteOfDay: Int) = viewModelScope.launch {
+        settings.setReminderTime(minuteOfDay)
+        reminders.sync()
+    }
 
     private val _deckNotice = MutableStateFlow<Notice?>(null)
     val deckNotice: StateFlow<Notice?> = _deckNotice.asStateFlow()
