@@ -5176,12 +5176,52 @@
   "kart": "hP3>U&zAZ,"
  },
  {
+  "id": 775,
+  "ar": "سِنُونَ",
+  "tr": "yıllar, seneler; kıtlık yılları",
+  "dosya": "775.webp",
+  "surum": "775-yil-halka-a-11",
+  "kart": "wOJnXDe4GV"
+ },
+ {
+  "id": 776,
+  "ar": "صَاحِب",
+  "tr": "arkadaş, yoldaş; sahip, malik",
+  "dosya": "776.webp",
+  "surum": "776-gergedan-kus-a-11",
+  "kart": "z46_)`$Rm0"
+ },
+ {
+  "id": 777,
+  "ar": "صَلَّى",
+  "tr": "namaz kılmak; dua etmek; salât etmek (Allah: rahmet etmek, melek: istiğfar etmek)",
+  "dosya": "777.webp",
+  "surum": "777-sabah-seccade-a-11",
+  "kart": "rLg<i4Ru%K"
+ },
+ {
+  "id": 778,
+  "ar": "طَغَى",
+  "tr": "azmak, haddi aşmak; (su) taşmak; (göz) şaşmak",
+  "dosya": "778.webp",
+  "surum": "778-tencereden-tasan-kopuk-a-12",
+  "kart": "eL$AmSY%64"
+ },
+ {
   "id": 779,
   "ar": "طِين",
   "tr": "çamur, balçık",
   "dosya": "779.webp",
   "surum": "779-camur-a-21",
   "kart": "ziO8ImJlE5"
+ },
+ {
+  "id": 780,
+  "ar": "فَتْح",
+  "tr": "fetih, zafer; hüküm, karar (günü); açılış",
+  "dosya": "780.webp",
+  "surum": "780-acik-kale-a-11",
+  "kart": "dL#{811_5#"
  },
  {
   "id": 781,
@@ -5216,12 +5256,44 @@
   "kart": "J#8.@Fy*Nw"
  },
  {
+  "id": 785,
+  "ar": "كَفُورٌ",
+  "tr": "çok nankör; inkârda ileri giden",
+  "dosya": "785.webp",
+  "surum": "785-kap-deviren-a-12",
+  "kart": "s(WjDw0Mw#"
+ },
+ {
   "id": 786,
   "ar": "لَحْمٌ",
   "tr": "et",
   "dosya": "786.webp",
   "surum": "786-et-a-12",
   "kart": "zV7U/`rNdQ"
+ },
+ {
+  "id": 788,
+  "ar": "مَسْكَن",
+  "tr": "konut, ev, mesken; yurt",
+  "dosya": "788.webp",
+  "surum": "788-kus-evi-a-12",
+  "kart": "c%&n3y(p2"
+ },
+ {
+  "id": 789,
+  "ar": "مَنَعَ",
+  "tr": "engel olmak, alıkoymak; vermemek, esirgemek; korumak",
+  "dosya": "789.webp",
+  "surum": "789-gecit-vermeyen-a-11",
+  "kart": "M{16O[mw.j"
+ },
+ {
+  "id": 791,
+  "ar": "مُعْجِز",
+  "tr": "(Allah'ı) âciz bırakan, elinden kaçıp kurtulabilen",
+  "dosya": "791.webp",
+  "surum": "791-yakalanmayan-fare-a-12",
+  "kart": "Jn>q#ddp1}"
  },
  {
   "id": 793,
@@ -5232,12 +5304,108 @@
   "kart": "?l4QT]-O0"
  },
  {
+  "id": 794,
+  "ar": "وِزْر",
+  "tr": "ağır yük; günah; (savaşın) ağırlıkları, silahları",
+  "dosya": "794.webp",
+  "surum": "794-sirtinda-kaya-a-11",
+  "kart": "MJ>n#I)=j+"
+ },
+ {
+  "id": 795,
+  "ar": "حَذِرَ",
+  "tr": "sakınmak, korkup çekinmek",
+  "dosya": "795.webp",
+  "surum": "795-parmak-ucu-kedi-a-11",
+  "kart": "N28G.V)yA|"
+ },
+ {
+  "id": 796,
+  "ar": "أَنْظَرَ",
+  "tr": "mühlet vermek, ertelemek; (edilgen) mühlet verilmek, göz açtırılmak",
+  "dosya": "796.webp",
+  "surum": "796-kum-ekleyen-a-12",
+  "kart": "c!txd8hXE`"
+ },
+ {
+  "id": 799,
+  "ar": "عَابِد",
+  "tr": "ibadet eden, kulluk eden, tapan",
+  "dosya": "799.webp",
+  "surum": "799-seccade-namaz-a-12",
+  "kart": "e(LHerxg0s"
+ },
+ {
+  "id": 800,
+  "ar": "مُبَارَك",
+  "tr": "mübarek, bereketli, hayırlı",
+  "dosya": "800.webp",
+  "surum": "800-bereketli-agac-a-12",
+  "kart": "D,%rjag,eP"
+ },
+ {
+  "id": 801,
+  "ar": "أَذْهَبَ",
+  "tr": "gidermek, yok etmek, alıp götürmek",
+  "dosya": "801.webp",
+  "surum": "801-leke-yikayan-a-11",
+  "kart": "oX%DR27@69"
+ },
+ {
+  "id": 802,
+  "ar": "أَعْجَبَ",
+  "tr": "hoşa gitmek, beğendirmek, imrendirmek",
+  "dosya": "802.webp",
+  "surum": "802-begenen-papagan-a-11",
+  "kart": "q)W*eY5?tv"
+ },
+ {
+  "id": 803,
+  "ar": "أَنَابَ",
+  "tr": "(Allah'a) yönelmek, tövbe ile dönmek",
+  "dosya": "803.webp",
+  "surum": "803-eve-donen-a-12",
+  "kart": "vi_C}+sm-x"
+ },
+ {
+  "id": 804,
+  "ar": "أَوْلَى",
+  "tr": "daha yakın, daha lâyık, daha hak sahibi; (tehdit) yazıklar olsun",
+  "dosya": "804.webp",
+  "surum": "804-ilk-sira-a-11",
+  "kart": "O_yun#F=Q="
+ },
+ {
+  "id": 805,
+  "ar": "إِبْلِيس",
+  "tr": "İblis; secdeden kaçınıp lânetlenen şeytanların başı",
+  "dosya": "805.webp",
+  "surum": "805-kibirli-alev-a-12",
+  "kart": "K.I9PpPB[-"
+ },
+ {
+  "id": 806,
+  "ar": "إِحْدَى",
+  "tr": "bir (dişil); …lerden biri",
+  "dosya": "806.webp",
+  "surum": "806-mavi-yumurta-a-11",
+  "kart": "g]mMzL|<Vr"
+ },
+ {
   "id": 807,
   "ar": "بَدَا",
   "tr": "görünmek, ortaya çıkmak; (bir fikir) aklına gelmek",
   "dosya": "807.webp",
   "surum": "807-ortaya-cikmak-a-12",
   "kart": "fIfGX<Lx+E"
+ },
+ {
+  "id": 808,
+  "ar": "بَغْي",
+  "tr": "haddi aşma, zulüm, saldırı; kıskançlıktan kaynaklanan taşkınlık",
+  "dosya": "808.webp",
+  "surum": "808-citi-kiran-boga-a-11",
+  "kart": "gIGnl]CR1R"
  },
  {
   "id": 809,
@@ -5248,12 +5416,60 @@
   "kart": "mS*]e<h,u$"
  },
  {
+  "id": 810,
+  "ar": "تَمَتَّعَ",
+  "tr": "faydalanmak, zevk sürmek; (hacda) temettu yapmak",
+  "dosya": "810.webp",
+  "surum": "810-keyif-fok-a-11",
+  "kart": "uUgx3}K.~m"
+ },
+ {
+  "id": 811,
+  "ar": "ثَمَن",
+  "tr": "bedel, fiyat; karşılık (ثَمَنًا قَلِيلًا: az bir bedel)",
+  "dosya": "811.webp",
+  "surum": "811-etiketli-testi-a-11",
+  "kart": "m,hbARxTuF"
+ },
+ {
+  "id": 812,
+  "ar": "حَسْب",
+  "tr": "yeter, kâfi (حَسْبُكَ: sana yeter)",
+  "dosya": "812.webp",
+  "surum": "812-battaniye-kedi-a-12",
+  "kart": "o@XO.acl;("
+ },
+ {
+  "id": 813,
+  "ar": "خِزْي",
+  "tr": "rezillik, zillet, aşağılanma",
+  "dosya": "813.webp",
+  "surum": "813-dusen-horoz-a-11",
+  "kart": "xprB|hO812"
+ },
+ {
   "id": 814,
   "ar": "رَءُوف",
   "tr": "çok şefkatli, çok esirgeyici (Allah'ın ismi)",
   "dosya": "814.webp",
   "surum": "814-kufi-1",
   "kart": "Hcd1O!?^6K"
+ },
+ {
+  "id": 815,
+  "ar": "سَخِرَ",
+  "tr": "alay etmek, eğlenmek (مِنْ ile)",
+  "dosya": "815.webp",
+  "surum": "815-gulen-marti-a-12",
+  "kart": "r#P=xOAONS"
+ },
+ {
+  "id": 816,
+  "ar": "سِرّ",
+  "tr": "sır, gizli söz/şey; gizli",
+  "dosya": "816.webp",
+  "surum": "816-kilitli-defter-a-11",
+  "kart": "E6!3I@i+p^"
  },
  {
   "id": 817,
@@ -5272,6 +5488,22 @@
   "kart": "kM)A2.#.U>"
  },
  {
+  "id": 819,
+  "ar": "شِيعَة",
+  "tr": "taraftar, bir kişiye uyan topluluk; fırka, bölük",
+  "dosya": "819.webp",
+  "surum": "819-taraftar-tribun-a-12",
+  "kart": "xx<,ZZJR5u"
+ },
+ {
+  "id": 820,
+  "ar": "ضِعْفٌ",
+  "tr": "kat, misil; iki katı",
+  "dosya": "820.webp",
+  "surum": "820-iki-kat-dondurma-a-12",
+  "kart": "muj].k#G]4"
+ },
+ {
   "id": 821,
   "ar": "طَبَعَ",
   "tr": "mühürlemek (kalpleri)",
@@ -5280,12 +5512,44 @@
   "kart": "j=e8Cqw_S|"
  },
  {
+  "id": 822,
+  "ar": "عَاهَدَ",
+  "tr": "ahitleşmek, antlaşma yapmak; söz vermek",
+  "dosya": "822.webp",
+  "surum": "822-tokalasma-a-11",
+  "kart": "nxb%[E|{b["
+ },
+ {
+  "id": 823,
+  "ar": "عَدْن",
+  "tr": "Adn; \"cennâtu adn\": ebedî ikamet cennetleri",
+  "dosya": "823.webp",
+  "surum": "823-acik-bahce-a-11",
+  "kart": "tKW&,L4p%o"
+ },
+ {
+  "id": 824,
+  "ar": "عَرَبِيّ",
+  "tr": "Arapça; açık, fasih (dil)",
+  "dosya": "824.webp",
+  "surum": "824-kamis-kalem-a-12",
+  "kart": "icqZ8Y8B>&"
+ },
+ {
   "id": 826,
   "ar": "عَلِيّ",
   "tr": "yüce, çok yüksek (Allah'ın ismi); yüce mertebeli",
   "dosya": "826.webp",
   "surum": "826-kufi-1",
   "kart": "oRcS7%P``d"
+ },
+ {
+  "id": 828,
+  "ar": "عِزَّة",
+  "tr": "izzet, yenilmezlik, şeref; (kötü anlamda) gurur, kibir",
+  "dosya": "828.webp",
+  "surum": "828-zirve-kartal-a-12",
+  "kart": "q>JS:PRoI<"
  },
  {
   "id": 829,
@@ -5304,12 +5568,36 @@
   "kart": "qj2bKy~wo|"
  },
  {
+  "id": 831,
+  "ar": "فَسَاد",
+  "tr": "bozulma, bozgunculuk, fesat",
+  "dosya": "831.webp",
+  "surum": "831-curuk-elma-a-11",
+  "kart": "hYqv%V`QCk"
+ },
+ {
+  "id": 832,
+  "ar": "قَدَر",
+  "tr": "kader, takdir edilmiş ölçü; belirlenmiş vakit/miktar; (bi-kaderin) ölçüyle",
+  "dosya": "832.webp",
+  "surum": "832-olcekli-kap-a-11",
+  "kart": "uD^-zTE;)v"
+ },
+ {
   "id": 833,
   "ar": "قَوِيّ",
   "tr": "güçlü, kuvvetli (Allah'ın ismi)",
   "dosya": "833.webp",
   "surum": "833-kufi-1",
   "kart": "nN@Y6pMdc;"
+ },
+ {
+  "id": 834,
+  "ar": "كَذَبَ",
+  "tr": "yalan söylemek; (gördüğünü) yalanlamak",
+  "dosya": "834.webp",
+  "surum": "834-sosis-saklayan-a-11",
+  "kart": "eA~$C]6lzq"
  },
  {
   "id": 835,
@@ -5320,12 +5608,92 @@
   "kart": "NnZ[%5vJ0_"
  },
  {
+  "id": 836,
+  "ar": "مَجْنُون",
+  "tr": "deli, cinlenmiş, aklı örtülmüş",
+  "dosya": "836.webp",
+  "surum": "836-tencere-keci-a-12",
+  "kart": "J[KW&iD:G#"
+ },
+ {
+  "id": 837,
+  "ar": "مَسِيحٌ",
+  "tr": "Mesîh: Hz. Îsâ'nın lakabı",
+  "dosya": "837.webp",
+  "surum": "837-inen-sofra-a-12",
+  "kart": "D^Z?vzE`]X"
+ },
+ {
+  "id": 838,
+  "ar": "مَشْرِق",
+  "tr": "doğu, güneşin doğduğu yer",
+  "dosya": "838.webp",
+  "surum": "838-dogu-pusula-a-11",
+  "kart": "N`Dp{<Y~Vz"
+ },
+ {
+  "id": 839,
+  "ar": "مُخْلِص",
+  "tr": "ihlaslı, (dini) Allah'a has kılan",
+  "dosya": "839.webp",
+  "surum": "839-bal-suzgec-a-12",
+  "kart": "QK}-GDfx@Q"
+ },
+ {
+  "id": 840,
+  "ar": "نَاصِر",
+  "tr": "yardım eden, yardımcı",
+  "dosya": "840.webp",
+  "surum": "840-kurek-kunduz-a-12",
+  "kart": "Q=U:D_LK3a"
+ },
+ {
+  "id": 841,
+  "ar": "نَجْوَى",
+  "tr": "gizli konuşma, fısıltı; gizlice konuşanlar",
+  "dosya": "841.webp",
+  "surum": "841-uc-serce-a-11",
+  "kart": "eudE/&Wf&L"
+ },
+ {
   "id": 842,
   "ar": "نَخْل",
   "tr": "hurma ağaçları, hurmalık",
   "dosya": "842.webp",
   "surum": "842-hurmalik-a-13",
   "kart": "df`@M;9@67"
+ },
+ {
+  "id": 843,
+  "ar": "نَفْع",
+  "tr": "fayda, yarar",
+  "dosya": "843.webp",
+  "surum": "843-bostan-su-a-12",
+  "kart": "q}5abmzNws"
+ },
+ {
+  "id": 845,
+  "ar": "هَوًى",
+  "tr": "heva, nefsin arzusu; (هَوَاء) boşluk, bomboş (kalp)",
+  "dosya": "845.webp",
+  "surum": "845-havuc-pesinde-a-11",
+  "kart": "Av6s$;*Q4X"
+ },
+ {
+  "id": 846,
+  "ar": "هُزُؤٌ",
+  "tr": "alay, eğlence konusu",
+  "dosya": "846.webp",
+  "surum": "846-palyaco-esek-a-12",
+  "kart": "zeL%QMf^GS"
+ },
+ {
+  "id": 847,
+  "ar": "وَصَّى",
+  "tr": "tavsiye etmek, vasiyet etmek; emretmek",
+  "dosya": "847.webp",
+  "surum": "847-tembihleyen-kanguru-a-11",
+  "kart": "Gxxm~T:>qW"
  },
  {
   "id": 852,
