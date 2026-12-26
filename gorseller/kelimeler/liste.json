@@ -9240,6 +9240,30 @@
   "kart": "x@f,j*3u/W"
  },
  {
+  "id": 1365,
+  "ar": "جَهَرَ",
+  "tr": "açığa vurmak; sesini yükseltmek, açıktan söylemek",
+  "dosya": "1365.webp",
+  "surum": "1365-uluyan-kurt-a-11",
+  "kart": "M~lK1Oy}3]"
+ },
+ {
+  "id": 1366,
+  "ar": "جَهْد",
+  "tr": "zorlanarak harcanan güç; (yeminde) en ağır, en kesin şekli",
+  "dosya": "1366.webp",
+  "surum": "1366-halterci-fare-a-11",
+  "kart": "FJLi6iac[W"
+ },
+ {
+  "id": 1367,
+  "ar": "حَاكِم",
+  "tr": "hükmeden, hâkim, yargıç",
+  "dosya": "1367.webp",
+  "surum": "1367-hakim-tosbaga-a-12",
+  "kart": "P%V}z#~*OS"
+ },
+ {
   "id": 1368,
   "ar": "حَبَّة",
   "tr": "tane, tek tane (zerre kadar şey)",
@@ -9256,12 +9280,36 @@
   "kart": "sy@HChN2X:"
  },
  {
+  "id": 1371,
+  "ar": "حَمَّلَ",
+  "tr": "yüklemek, taşıtmak; (sorumluluk) yüklemek",
+  "dosya": "1371.webp",
+  "surum": "1371-forklift-fil-a-12",
+  "kart": "gex*-8,I]n"
+ },
+ {
   "id": 1372,
   "ar": "حُوت",
   "tr": "(büyük) balık",
   "dosya": "1372.webp",
   "surum": "1372-buyuk-balik-a-11",
   "kart": "osX|@b@|0e"
+ },
+ {
+  "id": 1373,
+  "ar": "حِجْر",
+  "tr": "Hicr (Semûd diyarı); yasaklanmış, haram; akıl",
+  "dosya": "1373.webp",
+  "surum": "1373-kayaya-oyulmus-a-11",
+  "kart": "uPH[Pq!;$m"
+ },
+ {
+  "id": 1374,
+  "ar": "حِلّ",
+  "tr": "helal; (bir yerde) serbest, yerleşik",
+  "dosya": "1374.webp",
+  "surum": "1374-serbest-at-a-12",
+  "kart": "ro(ujisR4#"
  },
  {
   "id": 1375,
@@ -9272,6 +9320,14 @@
   "kart": "eDX5l`^m>>"
  },
  {
+  "id": 1377,
+  "ar": "خَاوِيَة",
+  "tr": "(evler) boş, ıssız; çökmüş (çatıları üstüne yıkılmış)",
+  "dosya": "1377.webp",
+  "surum": "1377-cokmus-ev-a-11",
+  "kart": "wE^wU)/!=X"
+ },
+ {
   "id": 1378,
   "ar": "خَتَمَ",
   "tr": "mühürlemek; (ağızları) kapatmak; sona erdirmek",
@@ -9280,12 +9336,28 @@
   "kart": "bnl]7(x@A+"
  },
  {
+  "id": 1379,
+  "ar": "خَصِيم",
+  "tr": "çok çekişen, hasım; (birinin) savunucusu",
+  "dosya": "1379.webp",
+  "surum": "1379-kabaran-horozlar-a-11",
+  "kart": "EZLTH&5ZWI"
+ },
+ {
   "id": 1382,
   "ar": "خَيْل",
   "tr": "atlar; atlılar (süvariler)",
   "dosya": "1382.webp",
   "surum": "1382-atlar-a-12",
   "kart": "qSF]9,HC}R"
+ },
+ {
+  "id": 1383,
+  "ar": "خُرُوج",
+  "tr": "çıkış; (kabirlerden) çıkış, diriliş",
+  "dosya": "1383.webp",
+  "surum": "1383-gunese-cikan-kostebek-a-12",
+  "kart": "bgpBjh@g56"
  },
  {
   "id": 1384,
@@ -9312,6 +9384,62 @@
   "kart": "o;>/c9LW%A"
  },
  {
+  "id": 1387,
+  "ar": "دَرَسَ",
+  "tr": "okumak, okuyup öğrenmek, ders almak",
+  "dosya": "1387.webp",
+  "surum": "1387-ders-calisan-a-11",
+  "kart": "zIp]AA/-)]"
+ },
+ {
+  "id": 1388,
+  "ar": "دَفَعَ",
+  "tr": "savmak, defetmek; (ilâ ile) teslim etmek, vermek",
+  "dosya": "1388.webp",
+  "surum": "1388-kaleci-penguen-a-12",
+  "kart": "q[mm4cokIf"
+ },
+ {
+  "id": 1390,
+  "ar": "ذَبَحَ",
+  "tr": "boğazlamak, kesmek (kurban vb.)",
+  "dosya": "1390.webp",
+  "surum": "1390-kurban-koc-a-12",
+  "kart": "J`|HZR{fdt"
+ },
+ {
+  "id": 1391,
+  "ar": "رَجَمَ",
+  "tr": "taşlamak, taşla öldürmek; sövmek",
+  "dosya": "1391.webp",
+  "surum": "1391-korkuluk-taslayan-a-12",
+  "kart": "uDj,5JiL[L"
+ },
+ {
+  "id": 1392,
+  "ar": "رَشَد",
+  "tr": "doğruluk, isabet; hayır, yarar",
+  "dosya": "1392.webp",
+  "surum": "1392-isabet-eden-ok-a-12",
+  "kart": "N.i?4`MBxn"
+ },
+ {
+  "id": 1393,
+  "ar": "رَقِيب",
+  "tr": "gözetleyen, gözetici; koruyan",
+  "dosya": "1393.webp",
+  "surum": "1393-nobetci-mirket-a-11",
+  "kart": "nyl:aIZ}T-"
+ },
+ {
+  "id": 1394,
+  "ar": "رُعْب",
+  "tr": "korku, dehşet",
+  "dosya": "1394.webp",
+  "surum": "1394-masa-altinda-kopek-a-11",
+  "kart": "A[:5x>I$x*"
+ },
+ {
   "id": 1395,
   "ar": "زَيْتُون",
   "tr": "zeytin (ağacı)",
@@ -9328,6 +9456,158 @@
   "kart": "mw``Yq9v8w"
  },
  {
+  "id": 1398,
+  "ar": "سَلَم",
+  "tr": "teslimiyet, boyun eğme; barış",
+  "dosya": "1398.webp",
+  "surum": "1398-beyaz-bayrak-a-12",
+  "kart": "sby#_d<a}j"
+ },
+ {
+  "id": 1399,
+  "ar": "سَوِيّ",
+  "tr": "düzgün, tam, kusursuz; doğru (yol)",
+  "dosya": "1399.webp",
+  "surum": "1399-dumduz-tahta-a-12",
+  "kart": "J-#J4LO-v{"
+ },
+ {
+  "id": 1400,
+  "ar": "سَيَّرَ",
+  "tr": "yürütmek, gezdirmek; (dağları) yerinden yürütmek",
+  "dosya": "1400.webp",
+  "surum": "1400-yuruten-ayi-a-11",
+  "kart": "qNOb:e+$PY"
+ },
+ {
+  "id": 1401,
+  "ar": "شَارِب",
+  "tr": "içen",
+  "dosya": "1401.webp",
+  "surum": "1401-pipetli-fil-a-11",
+  "kart": "y6#;_z/e:x"
+ },
+ {
+  "id": 1402,
+  "ar": "شَاعِر",
+  "tr": "şair",
+  "dosya": "1402.webp",
+  "surum": "1402-sair-kedi-a-12",
+  "kart": "PCXW~g;2*^"
+ },
+ {
+  "id": 1403,
+  "ar": "شَرَحَ",
+  "tr": "açmak, genişletmek (göğsü); açıklamak",
+  "dosya": "1403.webp",
+  "surum": "1403-gogsunu-acan-a-12",
+  "kart": "n4[.6I{`/6"
+ },
+ {
+  "id": 1405,
+  "ar": "شُحّ",
+  "tr": "hırslı cimrilik, bencillik",
+  "dosya": "1405.webp",
+  "surum": "1405-findigini-vermeyen-a-11",
+  "kart": "IB<?TyzE#W"
+ },
+ {
+  "id": 1407,
+  "ar": "صَاغِرٌ",
+  "tr": "zelil, hor ve aşağılanmış; küçük düşmüş",
+  "dosya": "1407.webp",
+  "surum": "1407-cop-tenekesinde-a-12",
+  "kart": "i3~(3geo*U"
+ },
+ {
+  "id": 1408,
+  "ar": "صَيْدٌ",
+  "tr": "av; avlanma",
+  "dosya": "1408.webp",
+  "surum": "1408-somon-avi-a-11",
+  "kart": "qH.$9,fJ>;"
+ },
+ {
+  "id": 1409,
+  "ar": "صُبْح",
+  "tr": "sabah, tan vakti",
+  "dosya": "1409.webp",
+  "surum": "1409-sabah-gunesi-oda-a-11",
+  "kart": "n`|#nCEf(L"
+ },
+ {
+  "id": 1410,
+  "ar": "ضَيْفٌ",
+  "tr": "misafir, konuk (tekil ve çoğul için)",
+  "dosya": "1410.webp",
+  "surum": "1410-kapidaki-misafir-a-11",
+  "kart": "KSUZ>PVD#)"
+ },
+ {
+  "id": 1411,
+  "ar": "طَائِر",
+  "tr": "kuş; uğursuzluk, kısmet; (insanın) ameli",
+  "dosya": "1411.webp",
+  "surum": "1411-tukan-kusu-a-11",
+  "kart": "B2b-(cd/t}"
+ },
+ {
+  "id": 1412,
+  "ar": "طَرَف",
+  "tr": "kenar, uç, taraf; (bir topluluğun) bir kısmı",
+  "dosya": "1412.webp",
+  "surum": "1412-masa-kenari-a-11",
+  "kart": "Aq?4v&9aw_"
+ },
+ {
+  "id": 1413,
+  "ar": "طَرِيقَة",
+  "tr": "yol, gidişat; tarz, mezhep; tabaka (gök katları); farklı gruplar",
+  "dosya": "1413.webp",
+  "surum": "1413-tas-patika-a-11",
+  "kart": "l[zqGjA=!E"
+ },
+ {
+  "id": 1414,
+  "ar": "طَعِمَ",
+  "tr": "yemek, tatmak; (su) içmek",
+  "dosya": "1414.webp",
+  "surum": "1414-karpuz-dilimi-a-11",
+  "kart": "BSG;|7->iX"
+ },
+ {
+  "id": 1415,
+  "ar": "طَمَسَ",
+  "tr": "silip yok etmek; (ışığını) söndürmek; (gözleri) kör etmek",
+  "dosya": "1415.webp",
+  "surum": "1415-yarisi-silinen-a-12",
+  "kart": "u!:Yw,;(I/"
+ },
+ {
+  "id": 1416,
+  "ar": "ظَلَّام",
+  "tr": "çok zulmeden, zulümkâr",
+  "dosya": "1416.webp",
+  "surum": "1416-zorba-goril-a-12",
+  "kart": "yhsTRk9<Pi"
+ },
+ {
+  "id": 1417,
+  "ar": "عَتَا",
+  "tr": "azmak, haddi aşmak; (emre karşı) baş kaldırmak, büyüklük taslamak",
+  "dosya": "1417.webp",
+  "surum": "1417-saha-kalkan-a-11",
+  "kart": "Bb@ZFTO$Z$"
+ },
+ {
+  "id": 1418,
+  "ar": "عَجَب",
+  "tr": "şaşılacak şey, hayret; acayip",
+  "dosya": "1418.webp",
+  "surum": "1418-bisikletli-balik-a-11",
+  "kart": "L$ZVD8AW@J"
+ },
+ {
   "id": 1419,
   "ar": "عَجِلَ",
   "tr": "acele etmek, çabuk davranmak",
@@ -9336,12 +9616,60 @@
   "kart": "AIHXSx9v!S"
  },
  {
+  "id": 1420,
+  "ar": "عَجَّلَ",
+  "tr": "çabuklaştırmak, hemen vermek, peşin vermek",
+  "dosya": "1420.webp",
+  "surum": "1420-hizli-kurye-a-12",
+  "kart": "Jt8ADV0a4;"
+ },
+ {
+  "id": 1421,
+  "ar": "عَزْم",
+  "tr": "azim, kararlılık; azmedilecek (önemli) iş",
+  "dosya": "1421.webp",
+  "surum": "1421-azimli-kaplumbaga-a-12",
+  "kart": "r6`>F2[eP0"
+ },
+ {
+  "id": 1422,
+  "ar": "عَطَاء",
+  "tr": "bağış, ihsan, lütuf",
+  "dosya": "1422.webp",
+  "surum": "1422-comert-fil-a-11",
+  "kart": "lXW[*t*L?@"
+ },
+ {
   "id": 1423,
   "ar": "عَفُوّ",
   "tr": "çok affedici (Allah'ın sıfatı)",
   "dosya": "1423.webp",
   "surum": "1423-kufi-1",
   "kart": "E2^hcfj!jM"
+ },
+ {
+  "id": 1424,
+  "ar": "عَقَرَ",
+  "tr": "(deveyi) ayaklarını kesip yere sererek öldürmek, boğazlamak",
+  "dosya": "1424.webp",
+  "surum": "1424-yere-cokmus-deve-a-11",
+  "kart": "z43<,%Wg8*"
+ },
+ {
+  "id": 1426,
+  "ar": "عُسْر",
+  "tr": "zorluk, güçlük, darlık",
+  "dosya": "1426.webp",
+  "surum": "1426-batakta-araba-a-12",
+  "kart": "yPJO[mlSui"
+ },
+ {
+  "id": 1427,
+  "ar": "غَد",
+  "tr": "yarın; yakın gelecek, âhiret",
+  "dosya": "1427.webp",
+  "surum": "1427-yarina-hazir-a-12",
+  "kart": "zZk+krA$&$"
  },
  {
   "id": 1428,
