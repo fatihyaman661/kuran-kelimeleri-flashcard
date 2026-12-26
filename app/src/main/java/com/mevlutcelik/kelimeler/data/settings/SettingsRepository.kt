@@ -85,6 +85,16 @@ data class DisplaySettings(
 /** Kelime görselleri: [enabled] hepsini birden açıp kapatır; [hidden] tek tek gizlenen kelimelerin kimlikleri (GUID). */
 data class WordImageSettings(val enabled: Boolean = true, val hidden: Set<String> = emptySet())
 
+/** Günlük hatırlatma; [minuteOfDay] yerel saatle gece yarısından bu yana dakika. */
+data class ReminderSettings(val enabled: Boolean, val minuteOfDay: Int) {
+    val hour get() = minuteOfDay / 60
+    val minute get() = minuteOfDay % 60
+
+    companion object {
+        const val DEFAULT_MINUTE_OF_DAY = 20 * 60
+    }
+}
+
 data class DeckInfo(val version: String?, val checkedAt: Long)
 
 data class SyncAccount(val token: String, val email: String, val cursor: Long, val lastSyncAt: Long)
@@ -115,6 +125,18 @@ class SettingsRepository @Inject constructor(
 
     val syncAccount: Flow<SyncAccount?> = store.data.map { prefs ->
         prefs[SYNC_TOKEN]?.let { SyncAccount(it, prefs[SYNC_EMAIL].orEmpty(), prefs[SYNC_CURSOR] ?: 0L, prefs[SYNC_AT] ?: 0L) }
+    }
+
+    val reminder: Flow<ReminderSettings> = store.data.map {
+        ReminderSettings(it[REMINDER_ENABLED] ?: false, it[REMINDER_MINUTE] ?: ReminderSettings.DEFAULT_MINUTE_OF_DAY)
+    }
+
+    suspend fun setReminderEnabled(value: Boolean) {
+        store.edit { it[REMINDER_ENABLED] = value }
+    }
+
+    suspend fun setReminderTime(minuteOfDay: Int) {
+        store.edit { it[REMINDER_MINUTE] = minuteOfDay.coerceIn(0, 24 * 60 - 1) }
     }
 
     /** "Nasıl kullanılır" rehberi bir kez gösterildi mi; ilk açılışta uygulama oraya yönlendirir. */
@@ -235,5 +257,7 @@ class SettingsRepository @Inject constructor(
         val SYNC_CURSOR = longPreferencesKey("sync_cursor")
         val SYNC_AT = longPreferencesKey("sync_at")
         val GUIDE_SEEN = booleanPreferencesKey("guide_seen")
+        val REMINDER_ENABLED = booleanPreferencesKey("reminder_enabled")
+        val REMINDER_MINUTE = intPreferencesKey("reminder_minute")
     }
 }
