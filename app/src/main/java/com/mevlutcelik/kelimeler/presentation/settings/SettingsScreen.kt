@@ -32,6 +32,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -87,6 +88,7 @@ import com.mevlutcelik.kelimeler.data.settings.DisplaySettings
 import com.mevlutcelik.kelimeler.data.settings.NewOrder
 import com.mevlutcelik.kelimeler.data.settings.StudySettings
 import com.mevlutcelik.kelimeler.data.settings.ThemeMode
+import com.mevlutcelik.kelimeler.data.settings.WordImageSettings
 import com.mevlutcelik.kelimeler.data.sync.SyncState
 import com.mevlutcelik.kelimeler.presentation.common.ContentCard
 import com.mevlutcelik.kelimeler.presentation.common.ScreenHeader
@@ -122,7 +124,10 @@ fun SettingsScreen(onOpenPlacement: () -> Unit = {}, viewModel: SettingsViewMode
             val reminder by viewModel.reminder.collectAsStateWithLifecycle()
             ReminderSection(reminder, viewModel::setReminderEnabled, viewModel::setReminderTime)
             val display by viewModel.display.collectAsStateWithLifecycle()
-            DisplaySection(display, viewModel::setTheme, viewModel::setArabicScale, viewModel::setLatinScale, viewModel::resetDisplay)
+            val images by viewModel.wordImages.collectAsStateWithLifecycle()
+            DisplaySection(display, viewModel::setTheme, viewModel::setArabicScale, viewModel::setLatinScale, viewModel::resetDisplay) {
+                WordImagesSetting(images, viewModel::setWordImagesEnabled, viewModel::showAllWordImages)
+            }
             DeckSection(state, viewModel)
             SyncSection(state, viewModel)
             BackupSection(viewModel)
@@ -294,6 +299,7 @@ private fun DisplaySection(
     onArabic: (Float) -> Unit,
     onLatin: (Float) -> Unit,
     onReset: () -> Unit,
+    wordImages: @Composable () -> Unit,
 ) {
     // Kaydırırken önizleme anlık değerle çizilir; ayar bırakınca kaydedilir ve bütün uygulamaya yansır.
     var arabic by remember(display.arabicScale) { mutableFloatStateOf(display.arabicScale) }
@@ -304,6 +310,8 @@ private fun DisplaySection(
         Text(stringResource(R.string.display_theme), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
         Spacer(Modifier.height(8.dp))
         ThemePicker(display.theme, onTheme)
+        Spacer(Modifier.height(18.dp))
+        wordImages()
         Spacer(Modifier.height(18.dp))
         ScaleSlider(
             title = stringResource(R.string.display_arabic),
@@ -340,6 +348,40 @@ private fun DisplaySection(
             TextButton(onClick = onReset, contentPadding = PaddingValues(horizontal = 0.dp)) {
                 Text(stringResource(R.string.display_reset), color = PrimaryMint)
             }
+        }
+    }
+}
+
+/** Bütün kelime görsellerini açıp kapatır; tek tek gizlenenler varsa hepsini geri getirmeyi de sunar. */
+@Composable
+private fun WordImagesSetting(images: WordImageSettings, onEnabled: (Boolean) -> Unit, onShowAll: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .toggleable(value = images.enabled, onValueChange = onEnabled, role = Role.Switch),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.images_title), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+            Text(stringResource(R.string.images_body), style = MaterialTheme.typography.bodySmall, color = OnSurfaceMuted)
+        }
+        Spacer(Modifier.width(12.dp))
+        Switch(
+            checked = images.enabled,
+            onCheckedChange = null,
+            colors = SwitchDefaults.colors(checkedTrackColor = PrimaryMint, checkedThumbColor = OnMint),
+        )
+    }
+    if (images.enabled && images.hidden.isNotEmpty()) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                stringResource(R.string.images_hidden_count, images.hidden.size),
+                style = MaterialTheme.typography.bodySmall,
+                color = OnSurfaceMuted,
+                modifier = Modifier.weight(1f),
+            )
+            TextButton(onClick = onShowAll) { Text(stringResource(R.string.images_show_all), color = PrimaryMint) }
         }
     }
 }

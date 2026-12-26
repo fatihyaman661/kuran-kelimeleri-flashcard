@@ -9,7 +9,7 @@ Kur'an-ı Kerim'de geçen kelimeleri aralıklı tekrar (spaced repetition) yönt
 - **FSRS zamanlama:** Anki'nin de kullandığı FSRS algoritmasıyla tekrar planlama, hedef hatırlama oranı (desired retention) ayarlanabilir
 - **Tek deste, otomatik güncelleme:** Kelime listesi bu repodan çekilir; liste güncellendiğinde uygulama güncellemesi beklemeden yeni kelimeler gelir, ilerleme korunur
 - **Çevrimdışı çalışma:** Tekrarlar internet olmadan yapılabilir
-- **Kelime görselleri:** Kartın arka yüzünde kelimeyi akılda tutturan bir çizim; uygulamayla gelir, çevrimdışı görünür
+- **Kelime görselleri:** Kartın arka yüzünde kelimeyi akılda tutturan bir çizim; uygulamayla gelir, çevrimdışı görünür; istenirse tek tek ya da ayarlardan topluca gizlenir
 - **Kıraat:** Örnek ayetler Mishary Rashid Alafasy'den dinlenir, okunan kelime işaretlenir; ayet ilk dinleyişte iner
 - **Senkron ve yedek:** Google hesabıyla giriş yaparak ilerlemeyi cihazlar arasında senkronlama; ilerlemeyi dosya olarak dışa/içe aktarma
 - **Anki'den geçiş:** Anki'deki çalışma geçmişini içe aktarma
