@@ -43,7 +43,7 @@ NASIL ÇALIŞIR
 • el-Müfredât: Râğıb el-İsfahânî'nin Kur'an sözlüğünden kelimeyle ilgili bölüm ve Türkçe çevirisi
 • Çekim tabloları, kök ve Kur'an'da geçme sayıları
 • Istılahat: kart türlerini ve gramer terimlerini açıklayan aranabilir sözlük
-• Nasıl kullanılır: aralıklı tekrarı ve ekranları adım adım anlatan rehber
+• Nasıl kullanılır: uygulamayı örnek bir kelime üzerinde gösteren kısa rehber
 • İlerleme: öğrenilen kelime yüzdesi, metin kapsamı, son 30 günün grafiği ve çalışma serisi
 • İstatistik: miladi ve hicrî aylarla çalışma takvimi, önümüzdeki 30 günün tekrar tahmini ve tahmini bitiş tarihi
 • Bildiğiniz kelimeleri askıya alma
